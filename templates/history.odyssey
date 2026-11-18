@@ -1,0 +1,28 @@
+{% extends "layout.odyssey" %}
+{% block content %}
+<p class="dt-eyebrow">ESPACE DE DÉVELOPPEMENT</p>
+<h1>Historique des requêtes</h1>
+<p class="dt-muted">Inspectez les réponses HTTP, les routes et les mesures de votre application.</p>
+<form class="dt-search" method="get">
+<label for="q">Filtrer par chemin, méthode ou statut</label>
+<div><input id="q" name="q" value="{{ filter }}" placeholder="/notes, GET, 500"><button>Rechercher</button></div>
+</form>
+<div class="dt-table"><table>
+<thead><tr><th>Statut</th><th>Méthode</th><th>Requête</th><th>Durée</th><th>SQL</th><th>Mémoire</th><th>Heure</th></tr></thead>
+<tbody>
+{% if profiles %}
+{% for profile in profiles %}
+<tr>
+<td><span class="dt-badge {{ profile.status_class }}">{{ profile.status }}</span></td>
+<td>{{ profile.method }}</td>
+<td><a href="{{ prefix }}/{{ profile.token }}">{{ profile.path }}</a></td>
+<td>{{ profile.duration_display }} ms</td><td>{{ profile.sql_count }}</td>
+<td>{{ profile.memory_display }} Mo</td><td>{{ profile.time_display }}</td>
+</tr>
+{% endfor %}
+{% else %}
+<tr><td colspan="7">Aucun profil. Visitez une page de votre application en environnement dev.</td></tr>
+{% endif %}
+</tbody></table></div>
+<p class="dt-muted">Historique limité en nombre, en taille et en durée. Les visites de DevTool ne créent pas de profils.</p>
+{% endblock %}

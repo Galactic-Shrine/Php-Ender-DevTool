@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }} · Ender DevTool</title>
+<link rel="stylesheet" href="{{ prefix }}/assets.css">
+</head>
+<body class="dt-page" data-renderer="OdysseyTE">
+<aside class="dt-sidebar">
+<a class="dt-brand" href="{{ prefix }}">E<span>Ender <strong>DevTool</strong></span></a>
+<span class="dt-environment">● Environnement dev</span>
+<nav aria-label="DevTool">
+<a href="{{ prefix }}">Requêtes HTTP</a>
+{% if detail %}
+<a href="#request">Requête et réponse</a><a href="#route">Routage</a><a href="#sql">Requêtes SQL</a><a href="#exceptions">Exceptions</a><a href="#timeline">Mesures</a>
+{% endif %}
+</nav>
+<p class="dt-sidebar-note">⋞Galactic-Shrine⋟<br>EnderFramework</p>
+</aside>
+<main class="dt-main">
+{% block content %}{% endblock %}
+<footer>DevTool · Rendu OdysseyTE · Mesure du traitement HTTP après le démarrage du noyau · PHP {{ php_version }}</footer>
+</main>
+</body>
+</html>

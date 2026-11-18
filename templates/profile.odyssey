@@ -1,0 +1,40 @@
+{% extends "layout.odyssey" %}
+{% block content %}
+<a class="dt-back" href="{{ prefix }}">← Toutes les requêtes</a>
+<p class="dt-eyebrow">PROFIL HTTP</p>
+<h1><span>{{ profile.method }}</span> {{ profile.path }}</h1>
+<p class="dt-muted">Profil {{ profile.token }}</p>
+<div class="dt-metrics">
+<article><span>Réponse</span><strong><span class="dt-badge {{ profile.status_class }}">{{ profile.status }}</span></strong></article>
+<article><span>Durée</span><strong>{{ profile.duration_display }} <small>ms</small></strong></article>
+<article><span>Mémoire maximale</span><strong>{{ profile.memory_display }} <small>Mo</small></strong></article>
+<article><span>Requêtes SQL</span><strong>{{ profile.sql_count }}</strong></article>
+</div>
+<section id="request"><h2>Requête et réponse</h2>
+<dl>
+<dt>Méthode</dt><dd>{{ profile.method }}</dd>
+<dt>Chemin</dt><dd>{{ profile.path }}</dd>
+<dt>Type du corps reçu</dt><dd>{{ profile.request.content_type_display }}</dd>
+<dt>Taille reçue / réponse</dt><dd>{{ profile.request.body_bytes }} / {{ profile.response_bytes }} octets</dd>
+<dt>Clés de query string</dt><dd>{{ profile.request.query_keys_display }}</dd>
+</dl>
+<p class="dt-muted">Les corps, cookies, en-têtes d’autorisation et valeurs de paramètres ne sont pas enregistrés.</p>
+</section>
+<section id="route"><h2>Routage</h2><pre>{{ profile.route_json }}</pre></section>
+<section id="sql">
+<h2>Requêtes SQL</h2>
+<p class="dt-muted">Les valeurs littérales sont masquées et les paramètres liés ne sont jamais collectés.</p>
+{% component "components/spans.odyssey" with sql %}
+</section>
+<section id="exceptions"><h2>Exceptions <span class="dt-count">{{ profile.exception_count }}</span></h2>
+{% if profile.exceptions %}
+{% for error in profile.exceptions %}
+<h3>{{ error.class }}</h3><p>{{ error.file }}:{{ error.line }}</p><pre>{{ error.trace_json }}</pre>
+{% endfor %}
+<p class="dt-muted">Messages bruts et arguments exclus. Consultez le journal privé de l’application pour le détail.</p>
+{% else %}<p>Aucune exception interceptée.</p>{% endif %}
+</section>
+<section id="timeline"><h2>Mesures personnalisées</h2>
+{% component "components/spans.odyssey" with custom %}
+</section>
+{% endblock %}

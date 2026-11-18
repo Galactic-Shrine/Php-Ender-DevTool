@@ -1,0 +1,10 @@
+<link rel="stylesheet" href="{{ prefix }}/assets.css">
+<aside class="ender-devtool-bar" aria-label="Ender DevTool" data-renderer="OdysseyTE">
+<a class="ender-devtool-brand" href="{{ prefix }}/{{ profile.token }}">Ender <strong>DevTool</strong></a>
+<a href="{{ prefix }}/{{ profile.token }}#request"><span class="dt-badge {{ profile.status_class }}">{{ profile.status }}</span> {{ profile.method }}</a>
+<a href="{{ prefix }}/{{ profile.token }}#timeline">{{ profile.duration_display }} ms</a>
+<a href="{{ prefix }}/{{ profile.token }}#request">{{ profile.memory_display }} Mo</a>
+<a href="{{ prefix }}/{{ profile.token }}#sql">SQL {{ profile.sql_count }}</a>
+<a href="{{ prefix }}/{{ profile.token }}#exceptions">Exceptions {{ profile.exception_count }}</a>
+<a href="{{ prefix }}">Historique →</a>
+</aside>

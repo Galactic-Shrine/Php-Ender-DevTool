@@ -1,0 +1,6 @@
+{% extends "layout.odyssey" %}
+{% block content %}
+<h1>Profil introuvable</h1>
+<p>Il a pu expirer ou sortir de la limite de conservation.</p>
+<a href="{{ prefix }}">Retour à l’historique</a>
+{% endblock %}

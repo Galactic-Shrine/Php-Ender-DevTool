@@ -1,0 +1,17 @@
+{
+    "name": "ender/devtool",
+    "description": "Ender development toolbar and request profiler using the selected configuration storage.",
+    "type": "library",
+    "license": "BSD-3-Clause",
+    "require": {
+        "php": "^8.4",
+        "ender/application": "^0.1",
+        "ender/http-kernel": "^0.1",
+        "galactic-shrine/odyssey": "^0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "GalacticShrine\\Ender\\DevTool\\": "src/"
+        }
+    }
+}

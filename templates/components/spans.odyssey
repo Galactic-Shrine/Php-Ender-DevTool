@@ -1,0 +1,9 @@
+{% if rows %}
+<div class="dt-table"><table>
+<thead><tr><th>Opération</th><th>Durée</th><th>Résultat</th></tr></thead>
+<tbody>
+{% for span in rows %}
+<tr><td><code>{{ span.label }}</code></td><td>{{ span.duration_display }} ms</td><td>{% if span.success %}OK{% else %}Erreur{% endif %}</td></tr>
+{% endfor %}
+</tbody></table></div>
+{% else %}<p>{{ empty }}</p>{% endif %}
