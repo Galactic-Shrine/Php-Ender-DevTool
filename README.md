@@ -11,3 +11,5 @@ Tests depuis Php-Ender-QualityAssurance :
     php vendor/bin/phpunit --configuration phpunit.xml --filter DevToolTest
 
 L’interface complète, y compris la barre, est rendue par **OdysseyTE** à partir du dossier templates. Le contrôleur prépare uniquement les données des vues ; les tests vérifient le rendu Odyssey et l’échappement automatique.
+
+La barre propose « Replier » puis « Ouvrir DevTool », à la souris ou au clavier (Entrée/Espace). Elle réserve un espace dans la page pour rendre le pied de page accessible jusqu'en bas. Le contrôle utilise les éléments HTML natifs `details`/`summary`, sans JavaScript, et s'ouvre par défaut à chaque navigation. Sur une fenêtre étroite, les liens de la barre défilent horizontalement.

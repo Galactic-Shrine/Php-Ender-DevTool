@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Erreur de développement — Ender</title></head>
+<body>
+<main>
+<h1>Erreur de développement</h1>
+<p><strong>{{ error.class }}</strong></p>
+<p>Fichier : <code>{{ error.file }}</code> — ligne <strong>{{ error.line }}</strong></p>
+<h2>Pile d’appels</h2>
+<ol>
+{% for frame in error.trace %}
+<li><code>{{ frame.call }}</code> — {{ frame.file }} : {{ frame.line }}</li>
+{% endfor %}
+</ol>
+<p>Diagnostic local de développement. Les arguments et données de connexion ne sont pas affichés.</p>
+</main>
+</body>
+</html>

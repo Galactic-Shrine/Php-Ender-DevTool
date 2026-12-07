@@ -32,6 +32,11 @@ final class DevToolModule implements ModuleInterface
         }, 1000);
         $Events->AddListener(RouteMatchedEvent::class, static fn ($Event) => $Recorder->Route($Event->Route));
         $Events->AddListener(KernelExceptionEvent::class, static fn ($Event) => $Recorder->Exception($Event->Error));
+        $Events->AddListener(KernelExceptionEvent::class, static function ($Event) use ($Configuration): void {
+            if ($Event->Response !== null && $Event->Response->StatusCode < 500) { return; }
+            $Response = DevelopmentErrors::Response($Event->Error, $Event->Request, $Configuration->Environment);
+            if ($Response !== null) { $Event->Response = $Response; }
+        }, -1000);
         $Events->AddListener(ResponseCreatedEvent::class, static function ($Event) use ($Recorder, $Repository, $Dashboard, $Prefix, $Configuration): void {
             $Profile = $Recorder->Finish($Event->Response);
             if ($Profile === null) { return; }

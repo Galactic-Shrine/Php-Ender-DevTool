@@ -1,4 +1,7 @@
 <link rel="stylesheet" href="{{ prefix }}/assets.css">
+<div class="ender-devtool-reserve" aria-hidden="true"></div>
+<details class="ender-devtool-shell" open>
+<summary class="ender-devtool-toggle"><span class="ender-devtool-hide">Replier</span><span class="ender-devtool-show">Ouvrir DevTool</span></summary>
 <aside class="ender-devtool-bar" aria-label="Ender DevTool" data-renderer="OdysseyTE">
 <a class="ender-devtool-brand" href="{{ prefix }}/{{ profile.token }}">Ender <strong>DevTool</strong></a>
 <a href="{{ prefix }}/{{ profile.token }}#request"><span class="dt-badge {{ profile.status_class }}">{{ profile.status }}</span> {{ profile.method }}</a>
@@ -8,3 +11,4 @@
 <a href="{{ prefix }}/{{ profile.token }}#exceptions">Exceptions {{ profile.exception_count }}</a>
 <a href="{{ prefix }}">Historique →</a>
 </aside>
+</details>
