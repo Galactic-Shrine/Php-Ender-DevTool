@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="vi" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>Mục tiêu nhập hồ sơ đã có.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>Lịch sử hồ sơ đã thay đổi khi nó đang được đọc.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>Dòng hồ sơ đã có.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>Cấu hình dòng hồ sơ đã thay đổi.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>Xuất khẩu phân tích yêu cầu một đích đến mới và có thể ghi.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>Xuất khẩu không đầy đủ, lưu trữ dữ liệu về nguồn.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>Không có dữ liệu phân tích để xuất khẩu.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>Không thể kiểm tra dữ liệu phân tích nhập khẩu. Giữ lại dữ liệu nguồn.</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>Bảng phát triển không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>Bộ nhận diện hồ sơ không hợp lệ hoặc đã sao chép.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>Một hồ sơ phân tích chứa một danh sách không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>Thành tích phân tích không đầy đủ hoặc đòi hỏi sự cải đạo.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>Việc cất giữ đã cấu hình không hỗ trợ thao tác phát triển này.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>Một hồ sơ phân tích có cấu trúc không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>Cung cấp xuất khẩu hồ sơ có thể đọc được ở số {limit} MiB.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>Xuất khẩu không tương thích với hồ sơ phát triển đã chọn.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>Một phép đo phân tích có một trạng thái không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>Việc phân tích kho không hỗ trợ cơ sở dữ liệu đã chọn.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>Phiên bản sửa đổi nhập khẩu phải dương tính.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>Không thể ghi đè một hồ sơ phân tích hiện có.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>Một phép đo phân tích có một khoảng thời gian không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>Một hồ sơ phân tích chứa một số đếm hoặc nhãn thời gian không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>Hồ sơ phân tích chứa một trường văn bản không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>Thiết lập nhớ phân tích không hợp lệ.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>Cần phải khởi tạo kho phân tích trước khi dùng.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>Bố trí lưu trữ bị mâu thuẫn với bố trí đã mong đợi.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>Cần phải có một hoạt động độc lập.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>Bản sửa đổi phân tích lưu không hợp lệ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

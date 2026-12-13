@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ha" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>Profile Import Target ya ce.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>The profile history shi shi ne a lokacin da ya ce.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>The profile stream ya ce.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>The profile stream review has changed.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>The profiling export requires a new, kayayyakin da kayayyakin.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>The profiling export is incomplete. Tsarin kayan data.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>Yana da wani profiling data a kan export.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>The impored profiling data could not be verified. Tsarin kayan data.</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>The development panel path ne mai amfani.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>A profiling record identifier ne mai kyau ko mai kyau.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>A profiling record yana da wani invalid list.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>The profiling record is incomplete ko ya ce a cikin ƙarfin.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>The configured kayan aiki don sa&#x27;an aiki a wannan development.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>A profiling record has a invalid structure.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>Sauke a kan tsarewa profily da kuma mai kyau {limit} MiB.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>Sauke ne mai sauke da sauke da sauke da sauke.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>A profilling matsa ne a cikin wani invalid status.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>The profiling kayan aiki don sauri don sauri database.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>Sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>Ya&#x27;yan profiling kayan aiki ne ka iya sauke.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>A profilling ta hanyar da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>A profiling record yana da wani invalid count ko timestamp.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>A profiling record yana da kayan kayan kayan kayan kayan.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>The profiling tafiya da aka tsayawa.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>The profiling kayayyakin za a iya kafa a kan amfani.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>The profiling kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>Profiling kayayyakin za a iya aiki a kan da kayayyakin.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>The kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

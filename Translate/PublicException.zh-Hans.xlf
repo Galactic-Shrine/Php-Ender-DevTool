@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="zh-Hans" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>配置文件导入目标已经存在。</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>在阅读时,简介历史有所改变。</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>配置流已经存在。</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>剖面流修订有变.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>剖析导出需要一个新的、可写入的目的地。</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>剖析导出不完整。 保留源数据。</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>没有可导出的剖面数据。</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>无法校验所导入的剖析数据。 保留源数据。</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>开发面板路径无效。</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>剖面记录标识符无效或重复。</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>剖析记录包含无效列表。</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>剖面记录不完整或需要转换。</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>配置的存储不支持此开发操作。</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>剖面记录的结构无效.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>请提供不超过 {limit} MiB 的可读诊断记录导出文件。</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>导出与所选的开发配置不相容。</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>剖面测量是无效的。</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>剖析存储不支持所选数据库.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>进口的特征分析修订必须具有积极意义。</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>现有的剖面记录不能被覆盖。</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>剖面测量的期限无效。</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>剖面记录包含无效的计数或时间戳.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>剖析记录包含一个无效的文本字段。</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>剖析保留设置无效。</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>配置存储在使用前必须初始化.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>剖面存储布局与预期布局相冲突.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>剖析存储需要独立的操作.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>保存的剖析修订无效。</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">La destination d’import des profils existe déjà.</text>
+  <text key="ender.storage.profile_history_changed">L’historique des profils a changé pendant sa lecture.</text>
+  <text key="ender.storage.profile_stream_exists">Le flux de profils existe déjà.</text>
+  <text key="ender.storage.profile_revision_conflict">La révision du flux de profils a changé.</text>
+  <text key="ender.devtool.export_destination_invalid">L’exportation de profilage nécessite une nouvelle destination accessible en écriture.</text>
+  <text key="ender.devtool.export_incomplete">L’exportation de profilage est incomplète. Conservez les données source.</text>
+  <text key="ender.devtool.export_source_missing">Il n’y a aucune donnée de profilage à exporter.</text>
+  <text key="ender.devtool.import_verification_failed">Les données de profilage importées n’ont pas pu être vérifiées. Conservez les données source.</text>
+  <text key="ender.devtool.path_invalid">Le chemin du panneau de développement est invalide.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Un identifiant d’enregistrement de profilage est invalide ou dupliqué.</text>
+  <text key="ender.devtool.profile_list_invalid">Un enregistrement de profilage contient une liste invalide.</text>
+  <text key="ender.devtool.profile_schema_invalid">L’enregistrement de profilage est incomplet ou nécessite une conversion.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Le stockage configuré ne permet pas cette opération de développement.</text>
+  <text key="ender.devtool.profile_structure_invalid">La structure d’un enregistrement de profilage est invalide.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Fournissez une exportation de profils lisible de {limit} Mio au maximum.</text>
+  <text key="ender.devtool.snapshot_incompatible">L’exportation est incompatible avec le profil de développement sélectionné.</text>
+  <text key="ender.devtool.span_status_invalid">Une mesure de profilage a un statut invalide.</text>
+  <text key="ender.devtool.database_incompatible">Le stockage de profilage ne prend pas en charge la base de données sélectionnée.</text>
+  <text key="ender.devtool.import_revision_invalid">La révision de profilage importée doit être positive.</text>
+  <text key="ender.devtool.profile_already_exists">Un enregistrement de profilage existant ne peut pas être écrasé.</text>
+  <text key="ender.devtool.profile_duration_invalid">Une mesure de profilage a une durée invalide.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Un enregistrement de profilage contient un nombre ou un horodatage invalide.</text>
+  <text key="ender.devtool.profile_text_invalid">Un enregistrement de profilage contient un champ de texte invalide.</text>
+  <text key="ender.devtool.retention_invalid">Les paramètres de conservation des données de profilage sont invalides.</text>
+  <text key="ender.devtool.storage_initialization_required">Le stockage de profilage doit être initialisé avant utilisation.</text>
+  <text key="ender.devtool.storage_layout_conflict">L’organisation du stockage de profilage ne correspond pas à celle attendue.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Le stockage de profilage nécessite une opération indépendante.</text>
+  <text key="ender.devtool.stream_revision_invalid">La révision de profilage enregistrée est invalide.</text>
+</translations>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="gd" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>Tha e a tha thu fìor mu dàimh na fìor mu dàimh.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>Tha an profile a tha mi a dèanamh a tha a tha a read.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>Tha e profile a tha e.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>Tha an profile stream review àm.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>Tha e a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>The profileing export is incomplete.Dàtachachachachachachachachachachachachachachacha.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>Tha e a dèanamh data a tha export.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>Tha na h-Profiling data a tha thu fìor.Retain the source data.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>An profiling record identifier is invalid or duplicate.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>Tha an profiling record a tha an invalid list.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>The profile record is incomplete or requires conversion.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>Tha e a dèanamh a &#x27;profiling record an invalid structure.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>Export is incompatible with the selected development profile.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>Tha an profiling a tha an invalid status.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>The profileing storage does not support the selected database.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>Tha e a &#x27;revising a&#x27; na h-profiling a tha e a &#x27;revising.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>Tha e a dèanamh profiles a tha e a dèanamh profiles.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>Tha an profiling a tha an invalid duration.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>Tha an profiling record a tha an invalid count or timestamp.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>Tha an profiling record a tha an invalid text field.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>The profile retention settings are invalid.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>Tha e a dèanamh na h-Scooter a tha e a dèanamh na h-Scooter.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>The profileing storage layout is conflicts with the expected layout.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>Tha an t-àireamh-fòrs an t-àireamh-fòrs an t-àireamh-fòrs.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

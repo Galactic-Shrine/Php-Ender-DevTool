@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">O obxectivo de importación de perfil xa existe.</text>
+  <text key="ender.storage.profile_history_changed">A historia cambiou mentres se estaba lendo.</text>
+  <text key="ender.storage.profile_stream_exists">O perfil xa existe.</text>
+  <text key="ender.storage.profile_revision_conflict">A revisión do perfil cambiou.</text>
+  <text key="ender.devtool.export_destination_invalid">A exportación de perfís require un novo destino útil.</text>
+  <text key="ender.devtool.export_incomplete">A exportación de perfís está incompleta, incluíndo os datos fonte.</text>
+  <text key="ender.devtool.export_source_missing">Non hai datos de perfil para exportar.</text>
+  <text key="ender.devtool.import_verification_failed">Os datos de perfil importados non se poden verificar.Reteña os datos fonte.</text>
+  <text key="ender.devtool.path_invalid">O camiño do panel de desenvolvemento é inválido.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Un identificador de rexistro de perfil é inválido ou duplicado.</text>
+  <text key="ender.devtool.profile_list_invalid">Un rexistro de perfil contén unha lista inválida.</text>
+  <text key="ender.devtool.profile_schema_invalid">O rexistro de perfilado é incompleto ou require conversión.</text>
+  <text key="ender.devtool.profile_storage_incompatible">O almacenamento non soporta esta operación de desenvolvemento.</text>
+  <text key="ender.devtool.profile_structure_invalid">Un rexistro de perfil ten unha estrutura inválida.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Ofrecer unha exportación de perfil lexible de como máximo {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">A exportación é incompatible co perfil de desenvolvemento seleccionado.</text>
+  <text key="ender.devtool.span_status_invalid">A medición de perfís ten un estado inválido.</text>
+  <text key="ender.devtool.database_incompatible">O almacenamento de perfís non soporta a base de datos seleccionada.</text>
+  <text key="ender.devtool.import_revision_invalid">A revisión de perfís debe ser positiva.</text>
+  <text key="ender.devtool.profile_already_exists">Un rexistro de perfil existente non pode ser sobreescrito.</text>
+  <text key="ender.devtool.profile_duration_invalid">A medición de perfís ten unha duración inválida.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Un rexistro de perfil contén unha conta inválida ou un axuste de tempo.</text>
+  <text key="ender.devtool.profile_text_invalid">Un rexistro de perfil contén un campo de texto non válido.</text>
+  <text key="ender.devtool.retention_invalid">As opcións de retención de perfís son inválidas.</text>
+  <text key="ender.devtool.storage_initialization_required">O almacenamento de perfís debe ser inicializado antes do uso.</text>
+  <text key="ender.devtool.storage_layout_conflict">O deseño de almacenamento de perfís entra en conflito co esquema esperado.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">O almacenamento require unha operación independente.</text>
+  <text key="ender.devtool.stream_revision_invalid">A revisión de perfís gardados é inválida.</text>
+</translations>

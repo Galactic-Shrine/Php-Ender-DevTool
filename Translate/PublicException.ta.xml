@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">முன்பதிவு செய்வதற்கான இலக்கு இப்போது உள்ளது.</text>
+  <text key="ender.storage.profile_history_changed">முகவரி வரலாறு அது படிக்க போது மாற்றப்பட்டது.</text>
+  <text key="ender.storage.profile_stream_exists">முன்பதிவு முன்பதிவு இப்போது உள்ளது.</text>
+  <text key="ender.storage.profile_revision_conflict">profile stream மாற்றம் செய்யப்பட்டது.</text>
+  <text key="ender.devtool.export_destination_invalid">ஆங்கிலத்தில் இதை Single Orgasm, Multiple Orgasm என்று கூறுகிறார்கள்.</text>
+  <text key="ender.devtool.export_incomplete">பின் Personal Information,Contact Information னை நிரப்பவும் .</text>
+  <text key="ender.devtool.export_source_missing">அதைவிடவரைமுறை விளக்கமும், Technical information உம் பயனுள்ளவை.</text>
+  <text key="ender.devtool.import_verification_failed">பின் Personal Information,Contact Information னை நிரப்பவும் .</text>
+  <text key="ender.devtool.path_invalid">The development panel path is invalid என்பார்கள்.</text>
+  <text key="ender.devtool.profile_identifier_invalid">• இறுதியாக, Reportable status ஐ தேர்ந்தெடுக்கவும் அதாவது Reportable அல்லது Non reportable அல்லது All ஐ தேர்ந்தெடுக்கவும்.</text>
+  <text key="ender.devtool.profile_list_invalid">ஒரு Profile பதிவு ஒரு தவறான பட்டியலை உள்ளது.</text>
+  <text key="ender.devtool.profile_schema_invalid">• இறுதியாக, Reportable status ஐ தேர்ந்தெடுக்கவும் அதாவது Reportable அல்லது Non reportable அல்லது All ஐ தேர்ந்தெடுக்கவும்.</text>
+  <text key="ender.devtool.profile_storage_incompatible">இந்த வடிவமைப்பு செயல்பாடுகளை ஆதரிப்பதில்லை இந்த கட்டமைக்கப்பட்ட சேமிப்பு.</text>
+  <text key="ender.devtool.profile_structure_invalid">ஒரு கணக்கெடுப்பு பதிவு ஒரு தவறான கட்டமைப்பு உள்ளது.</text>
+  <text key="ender.devtool.snapshot_file_invalid">{limit} MiB க்கு ஒரு வாசிக்க முடியும் வடிவமைப்பு வெளியீடு வழங்குங்கள்.</text>
+  <text key="ender.devtool.snapshot_incompatible">விபத்துகள், பிரச்சனைகள் தான் முதல் பக்கச் செய்தியாக்கப்பட்டு, exceptions are standardized!</text>
+  <text key="ender.devtool.span_status_invalid">ஒரு கணக்கெடுப்பின் நிலை தவறான நிலை உள்ளது.</text>
+  <text key="ender.devtool.database_incompatible">மெனுவில் தோன்றும், Staff details ஐ Click செய்யவும்.</text>
+  <text key="ender.devtool.import_revision_invalid">ஆங்கிலத்தில் இதை Single Orgasm, Multiple Orgasm என்றும் கூறுகிறார்கள்.</text>
+  <text key="ender.devtool.profile_already_exists">ஒரு நிலையான கணக்கெடுப்பு பதிவு எழுத முடியாது.</text>
+  <text key="ender.devtool.profile_duration_invalid">ஒரு Profile Measurement ஒரு தவறான காலம் உள்ளது.</text>
+  <text key="ender.devtool.profile_numbers_invalid">ஒரு கணக்கெடுப்பு பதிவு ஒரு தவறான கணக்கெடுப்பு அல்லது மணி அட்டவணை உள்ளது.</text>
+  <text key="ender.devtool.profile_text_invalid">A profile record contains an invalid text field என்பதன் சுருக்கமாகும்.</text>
+  <text key="ender.devtool.retention_invalid">Profiling retention அமைப்புகள் தவறானவை.</text>
+  <text key="ender.devtool.storage_initialization_required">முன்மொழிந்து , வழிமொழிந்துவிட்டால் அதற்குத்தானே first priority.</text>
+  <text key="ender.devtool.storage_layout_conflict">The profile storage layout conflicts with the expected layout.தொடர்ந்து படிக்கவும்</text>
+  <text key="ender.devtool.storage_transaction_incompatible">மெனுவில் தோன்றும், Staff details ஐ Click செய்யவும்.</text>
+  <text key="ender.devtool.stream_revision_invalid">பதிவிறக்கம் செய்க Profile Revision is invalid.</text>
+</translations>

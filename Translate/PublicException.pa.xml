@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ</text>
+  <text key="ender.storage.profile_history_changed">ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰੋਫਾਈਲ ਦੇ ਪ੍ਰ</text>
+  <text key="ender.storage.profile_stream_exists">ਪ੍ਰੋਫਾਈਲ ਲੰਬਾਈ ਹੈ.</text>
+  <text key="ender.storage.profile_revision_conflict">ਪ੍ਰੋਫਾਈਲ ਸਰੀਰ ਦੀ ਨਿਗਰਾਨੀ ਤਬਦੀਲ ਕੀਤਾ ਗਿਆ ਹੈ.</text>
+  <text key="ender.devtool.export_destination_invalid">ਪ੍ਰੋਫਾਈਲਿੰਗ ਨਿਰਯਾਤ ਨੂੰ ਇੱਕ ਨਵ, ਕਾਪੀਰਾਈਟ ਕਰਨ ਲਈ ਲੋੜ ਹੈ.</text>
+  <text key="ender.devtool.export_incomplete">ਪ੍ਰੋਫਾਈਲਿੰਗ ਨਿਰਯਾਤ ਨੁਕਸਾਨ ਹੈ. ਫਾਇਲ ਡਾਟਾ ਰੱਖੋ.</text>
+  <text key="ender.devtool.export_source_missing">ਉਤਪਾਦਨ ਕਰਨ ਲਈ ਪ੍ਰੋਫਾਈਲ ਡਾਟਾ ਨਹੀਂ ਹੈ.</text>
+  <text key="ender.devtool.import_verification_failed">ਆਯੋਜਿਤ ਪ੍ਰੋਫਾਈਲਿੰਗ ਡਾਟਾ ਨੂੰ ਕੰਟਰੋਲ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ. ਆਯੋਜਿਤ ਸਰਟੀਫਿਕੇਟ ਡਾਟਾ ਨੂੰ ਕੰਟਰੋਲ ਕਰੋ.</text>
+  <text key="ender.devtool.path_invalid">ਵਿਕਾਸ ਪੈਨਲ ਲਾਈਨ ਨਹੀ ਹੈ.</text>
+  <text key="ender.devtool.profile_identifier_invalid">ਇੱਕ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ ਪ੍ਰੋਫਾਈਲ</text>
+  <text key="ender.devtool.profile_list_invalid">ਇੱਕ ਪ੍ਰੋਫਾਈਲਿੰਗ ਰਜਿਸਟਮ ਇੱਕ ਨੁਕਸਾਨ ਰਜਿਸਟਮ ਹੈ.</text>
+  <text key="ender.devtool.profile_schema_invalid">ਪ੍ਰੋਫਾਈਲਿੰਗ ਰੈਸ਼ਰ ਨੁਕਸਾਨ ਹੈ ਜ ਤਬਦੀਲ ਕਰਨ ਦੀ ਲੋੜ ਹੈ.</text>
+  <text key="ender.devtool.profile_storage_incompatible">ਕਾਪੀਰਾਈਟ ਕਾਪੀਰਾਈਟ ਕਾਪੀਰਾਈਟ ਕਲਾ ਦੇ ਵਿਚਾਰ</text>
+  <text key="ender.devtool.profile_structure_invalid">ਇੱਕ ਪ੍ਰੋਫਾਈਲਿੰਗ ਰਜਿਸਟਮ ਨੂੰ ਇੱਕ ਨੁਕਸਾਨ ਸਿਸਟਮ ਹੈ.</text>
+  <text key="ender.devtool.snapshot_file_invalid">ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ {limit} MiB</text>
+  <text key="ender.devtool.snapshot_incompatible">ਉਤਪਾਦਨ ਦੇ ਵਿਕਾਸ ਪ੍ਰੋਫਾਈਲ ਦੇ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ.</text>
+  <text key="ender.devtool.span_status_invalid">ਇੱਕ ਪ੍ਰੋਫਾਈਲਿੰਗ ਮਦਦ ਇੱਕ ਨਹੀ ਸਥਿਤੀ ਹੈ.</text>
+  <text key="ender.devtool.database_incompatible">ਪ੍ਰੋਫਾਈਲ ਦੀ ਸਟੋਰੇਜ਼ ਚੁਣੌਤੀ ਡਾਟਾ ਦੀ ਸਹਿਯੋਗ ਨਹੀਂ ਕਰਦਾ ਹੈ.</text>
+  <text key="ender.devtool.import_revision_invalid">ਉਤਪਾਦਨ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ</text>
+  <text key="ender.devtool.profile_already_exists">ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀਚਰ ਨੂੰ ਪ੍ਰੋਫਾਈਲ ਰੀ</text>
+  <text key="ender.devtool.profile_duration_invalid">ਇੱਕ ਪ੍ਰੋਫਾਈਲਿੰਗ ਮਦਦ ਨੂੰ ਇੱਕ ਨੁਕਸਾਨ ਲੰਬਾਈ ਹੈ.</text>
+  <text key="ender.devtool.profile_numbers_invalid">ਇੱਕ ਪ੍ਰੋਫਾਈਲਿੰਗ ਰਜਿਸਟਮ &#x27;ਤੇ ਇੱਕ invalid count ਜ timestamp ਸ਼ਾਮਲ ਹੈ.</text>
+  <text key="ender.devtool.profile_text_invalid">ਇੱਕ ਪ੍ਰੋਫਾਈਲਿੰਗ ਫੇਸਬੁੱਕ &#x27;ਤੇ ਇੱਕ ਨੁਕਸਾਨ ਟਿੱਪਣੀ ਫੇਸਬੁੱਕ ਹੈ.</text>
+  <text key="ender.devtool.retention_invalid">ਪ੍ਰੋਫਾਈਲ ਰੈਸਟਿੰਗ ਸਿਸਟਮ ਨਹੀ ਹੈ.</text>
+  <text key="ender.devtool.storage_initialization_required">ਪ੍ਰੋਫਾਈਲਿੰਗ ਸਟੋਰੇਜ਼ ਨੂੰ ਵਰਤਣ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ੁਰੂ ਕਰਨ ਦੀ ਲੋੜ ਹੈ.</text>
+  <text key="ender.devtool.storage_layout_conflict">ਪ੍ਰੋਫਾਈਲਿੰਗ ਸਟੋਰੇਜ਼ ਡਿਜ਼ਾਈਨ ਪ੍ਰੋਫਾਈਲਿੰਗ ਡਿਜ਼ਾਈਨ ਪ੍ਰੋਫਾਈਲਿੰਗ ਡਿਜ਼ਾਈਨ ਪ੍ਰੋਫਾਈਲਿੰਗ ਡਿਜ਼ਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫਾਈਨ ਪ੍ਰੋਫ</text>
+  <text key="ender.devtool.storage_transaction_incompatible">ਪ੍ਰੋਫਾਈਲ ਸਟੋਰੇਜ਼ ਇੱਕ स्वतंत्र ਕਾਰਵਾਈ ਦੀ ਲੋੜ ਹੈ.</text>
+  <text key="ender.devtool.stream_revision_invalid">ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ ਪ੍ਰਾਈਵੇਟ</text>
+</translations>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profil na-import na-import na-import.</text>
+  <text key="ender.storage.profile_history_changed">Lelo ya profili ya mabwa wakati ya ilala.</text>
+  <text key="ender.storage.profile_stream_exists">Profi ya ya ya ya.</text>
+  <text key="ender.storage.profile_revision_conflict">Profile Stream revizyon ya mabango.</text>
+  <text key="ender.devtool.export_destination_invalid">Profiling na-eksport na-eksport na-eksport na-eksport na-eksport.</text>
+  <text key="ender.devtool.export_incomplete">Profiling na-export na- incomplete. Tango ya data.</text>
+  <text key="ender.devtool.export_source_missing">Na na na na na na na na na na na na na na</text>
+  <text key="ender.devtool.import_verification_failed">Tango ya Tango ya Tango ya Tango ya Tango ya Tango ya Tango</text>
+  <text key="ender.devtool.path_invalid">Paneli ya paneli ya ukuta ya mabango ya mabango.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Profiling rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi.</text>
+  <text key="ender.devtool.profile_list_invalid">Profiling rekodi ya rekodi ya rekodi ya rekodi ya rekodi.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profiling rekodi ya makolinhot na makolinhot na makolinhot na makolinhot na makolinhot.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Moko ya Moko ya Moko ya Moko ya Moko ya Moko ya Moko ya Moko ya Moko ya Moko ya Moko ya Moko.</text>
+  <text key="ender.devtool.profile_structure_invalid">Profiling rekodi ya makolinhot.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Penza ya profili ya kabambe ya {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Na na na na na na na na na na na na na na na na na na</text>
+  <text key="ender.devtool.span_status_invalid">Penza ya profiling ya mabango ya mabango.</text>
+  <text key="ender.devtool.database_incompatible">Tango ya Tango ya Tango ya Tango ya Tango ya Tango ya Tango</text>
+  <text key="ender.devtool.import_revision_invalid">Na na na na na na na na na na na na na na na na na na</text>
+  <text key="ender.devtool.profile_already_exists">Penza ya rekodi ya profili.</text>
+  <text key="ender.devtool.profile_duration_invalid">Penza ya profili ya ngoko ya ngoko ya ngoko.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Profiling rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi ya rekodi.</text>
+  <text key="ender.devtool.profile_text_invalid">Profiling rekodi ya rekodi ya rekodi ya rekodi ya rekodi.</text>
+  <text key="ender.devtool.retention_invalid">Profiling ya profiling ya profiling ya profiling.</text>
+  <text key="ender.devtool.storage_initialization_required">Profiling ya rekapitulo ya rekapitulo ya rekapitulo ya rekapitulo ya rekapitulo ya rekapitulo.</text>
+  <text key="ender.devtool.storage_layout_conflict">Profiling ya makolinhot ya makolinhot ya makolinhot ya makolinhot.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profiling ya makolinhot na makolinhot na makolinhot na makolinhot</text>
+  <text key="ender.devtool.stream_revision_invalid">Profiling ya profiling ya mabango ya mabango ya mabango.</text>
+</translations>

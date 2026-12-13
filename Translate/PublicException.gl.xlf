@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="gl" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>O obxectivo de importación de perfil xa existe.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>A historia cambiou mentres se estaba lendo.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>O perfil xa existe.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>A revisión do perfil cambiou.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>A exportación de perfís require un novo destino útil.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>A exportación de perfís está incompleta, incluíndo os datos fonte.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>Non hai datos de perfil para exportar.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>Os datos de perfil importados non se poden verificar.Reteña os datos fonte.</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>O camiño do panel de desenvolvemento é inválido.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>Un identificador de rexistro de perfil é inválido ou duplicado.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>Un rexistro de perfil contén unha lista inválida.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>O rexistro de perfilado é incompleto ou require conversión.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>O almacenamento non soporta esta operación de desenvolvemento.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>Un rexistro de perfil ten unha estrutura inválida.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>Ofrecer unha exportación de perfil lexible de como máximo {limit} MiB.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>A exportación é incompatible co perfil de desenvolvemento seleccionado.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>A medición de perfís ten un estado inválido.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>O almacenamento de perfís non soporta a base de datos seleccionada.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>A revisión de perfís debe ser positiva.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>Un rexistro de perfil existente non pode ser sobreescrito.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>A medición de perfís ten unha duración inválida.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>Un rexistro de perfil contén unha conta inválida ou un axuste de tempo.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>Un rexistro de perfil contén un campo de texto non válido.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>As opcións de retención de perfís son inválidas.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>O almacenamento de perfís debe ser inicializado antes do uso.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>O deseño de almacenamento de perfís entra en conflito co esquema esperado.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>O almacenamento require unha operación independente.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>A revisión de perfís gardados é inválida.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

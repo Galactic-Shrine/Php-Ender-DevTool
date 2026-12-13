@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">יעד יבוא פרופיל כבר קיים.</text>
+  <text key="ender.storage.profile_history_changed">ההיסטוריה של הפרופיל השתנתה בזמן הקריאה.</text>
+  <text key="ender.storage.profile_stream_exists">זרם הפרופיל כבר קיים.</text>
+  <text key="ender.storage.profile_revision_conflict">תיקון זרם הפרופיל השתנה.</text>
+  <text key="ender.devtool.export_destination_invalid">ייצוא הפרוטציה דורש יעד חדש, עצבני.</text>
+  <text key="ender.devtool.export_incomplete">יצוא הפרוטפורציה אינו שלם.להחזיר את נתוני המקור.</text>
+  <text key="ender.devtool.export_source_missing">אין נתונים מותאמים לייצוא.</text>
+  <text key="ender.devtool.import_verification_failed">לא ניתן לאמת את נתוני הפרוטציה המיובאים.</text>
+  <text key="ender.devtool.path_invalid">נתיב הפאנל לפיתוח הוא לא חוקי.</text>
+  <text key="ender.devtool.profile_identifier_invalid">מזהה רישום פרופיל הוא לא חוקי או משוכפל.</text>
+  <text key="ender.devtool.profile_list_invalid">רישום פרופיל מכיל רשימה לא מבוטלת.</text>
+  <text key="ender.devtool.profile_schema_invalid">שיא הסינון אינו שלם או דורש המרה.</text>
+  <text key="ender.devtool.profile_storage_incompatible">אחסון מוגדר אינו תומך במבצע פיתוח זה.</text>
+  <text key="ender.devtool.profile_structure_invalid">לרישום יש מבנה לא חוקי.</text>
+  <text key="ender.devtool.snapshot_file_invalid">יש לספק קובץ נתוני אבחון מיוצא וקריא בגודל של עד {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">היצוא אינו תואם לפרופיל הפיתוח שנבחר.</text>
+  <text key="ender.devtool.span_status_invalid">למדידת פרופיל יש מעמד לא חוקי.</text>
+  <text key="ender.devtool.database_incompatible">אחסון פרופיל אינו תומך במסד הנתונים שנבחר.</text>
+  <text key="ender.devtool.import_revision_invalid">תיקון הסינון המיובא חייב להיות חיובי.</text>
+  <text key="ender.devtool.profile_already_exists">לא ניתן לכתוב תיעוד קיים.</text>
+  <text key="ender.devtool.profile_duration_invalid">למדידת פרופיל יש משך לא חוקי.</text>
+  <text key="ender.devtool.profile_numbers_invalid">רישום פרופיל מכיל ספירה לא יסולא בפז או פעמים.</text>
+  <text key="ender.devtool.profile_text_invalid">רישום פרופיל מכיל שדה טקסט לא חוקי.</text>
+  <text key="ender.devtool.retention_invalid">הגדרות שמירת פרופיל הן בלתי חוקיות.</text>
+  <text key="ender.devtool.storage_initialization_required">אחסון פרופיל חייב להיות ראשוני לפני השימוש.</text>
+  <text key="ender.devtool.storage_layout_conflict">פריסת אחסון פרופיל סכסוכים עם הפריסה הצפויה.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">אחסון ייעוץ דורש פעולה עצמאית.</text>
+  <text key="ender.devtool.stream_revision_invalid">תיקון ה-Profiling הוא בלתי חוקי.</text>
+</translations>

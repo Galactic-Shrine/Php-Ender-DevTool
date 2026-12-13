@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">প্রোফাইল ইতিমধ্যেই বিদ্যমান।</text>
+  <text key="ender.storage.profile_history_changed">পড়ার সময় প্রোফাইলের পূর্ববর্তী তথ্য পরিবর্তিত হয়েছে।</text>
+  <text key="ender.storage.profile_stream_exists">প্রোফাইল ইতিমধ্যেই বিদ্যমান।</text>
+  <text key="ender.storage.profile_revision_conflict">প্রোফাইলের পরিবর্তন পরিবর্তিত হয়েছে ।</text>
+  <text key="ender.devtool.export_destination_invalid">প্রোফাইলিং এক্সপোর্ট করার জন্য নতুন কিছু প্রয়োজন হবে, লিখনযোগ্য গন্তব্যস্থল।</text>
+  <text key="ender.devtool.export_incomplete">প্রোফাইলের তথ্য অসম্পূর্ণ।</text>
+  <text key="ender.devtool.export_source_missing">এক্সপোর্ট করার উদ্দেশ্যে কোনো তথ্য উপস্থিত নেই।</text>
+  <text key="ender.devtool.import_verification_failed">ইম্পোর্ট করা প্রোফাইলের তথ্য যাচাই করা যায়নি। উৎসে তথ্য সংরক্ষণ করা যায়নি।</text>
+  <text key="ender.devtool.path_invalid">প্যানেলের প্যানেলের পাথ বৈধ নয়।</text>
+  <text key="ender.devtool.profile_identifier_invalid">প্রোফাইল সংক্রান্ত তথ্য বৈধ নয় অথবা পাঠযোগ্য নয়।</text>
+  <text key="ender.devtool.profile_list_invalid">প্রোফাইলের মধ্যে অবৈধ তালিকার অন্তর্ভুক্ত রয়েছে।</text>
+  <text key="ender.devtool.profile_schema_invalid">প্রোফাইলিংের রেকর্ড অসম্পূর্ণ অথবা রূপান্তর করা হয়েছে।</text>
+  <text key="ender.devtool.profile_storage_incompatible">কনফিগার করা এই কাজটি সমর্থন করে না ।</text>
+  <text key="ender.devtool.profile_structure_invalid">প্রোফাইলিংের রেকর্ডে অকার্যকর গঠন রয়েছে।</text>
+  <text key="ender.devtool.snapshot_file_invalid">অন্তত {limit} MiB এর একটি পড়াযোগ্য প্রোফাইল উত্পাদন সরবরাহ করুন।</text>
+  <text key="ender.devtool.snapshot_incompatible">নির্বাচিত ডিভেলপমেন্ট প্রোফাইলের সাথে সুসংগত।</text>
+  <text key="ender.devtool.span_status_invalid">প্রোফাইলিং পরিমাপের অবৈধ অবস্থা রয়েছে।</text>
+  <text key="ender.devtool.database_incompatible">প্রোফাইল সংরক্ষণ ব্যবস্থা দ্বারা নির্বাচিত ডাটাবেস সমর্থন করা হয় না।</text>
+  <text key="ender.devtool.import_revision_invalid">ইম্পোর্ট করা প্রোফাইলের পরিবর্তন ইতিবাচক হওয়া আবশ্যক।</text>
+  <text key="ender.devtool.profile_already_exists">একটি উপস্থিত প্রোফাইলিং রেকর্ড করা যায় না।</text>
+  <text key="ender.devtool.profile_duration_invalid">প্রোফাইলিং পরিমাপের অবৈধ সময়কাল রয়েছে ।</text>
+  <text key="ender.devtool.profile_numbers_invalid">প্রোফাইলিংের রেকর্ডে অকার্যকর সংখ্যা অথবা সময়ের চিহ্ন রয়েছে।</text>
+  <text key="ender.devtool.profile_text_invalid">প্রোফাইলের মধ্যে অবৈধ টেক্সট ক্ষেত্র উপস্থিত রয়েছে।</text>
+  <text key="ender.devtool.retention_invalid">প্রোফাইলিং রি-ডাইরেক্ট করার বৈশিষ্ট্য বৈধ নয় ।</text>
+  <text key="ender.devtool.storage_initialization_required">প্রোফাইল সংরক্ষণের জন্য প্রোফাইলিংকে ব্যবহার করা আবশ্যক।</text>
+  <text key="ender.devtool.storage_layout_conflict">সম্ভাবনার বিন্যাসের সাথে দ্বন্দ্বযুক্ত বহির্বিন্যাসের দ্বন্দ্ব দেখা দিয়েছে।</text>
+  <text key="ender.devtool.storage_transaction_incompatible">প্রোফাইল সংরক্ষণের জন্য একটি স্বতন্ত্র কর্ম প্রয়োজন।</text>
+  <text key="ender.devtool.stream_revision_invalid">সংরক্ষণকৃত প্রোফাইল- এর পরিবর্তন অবৈধ ।</text>
+</translations>

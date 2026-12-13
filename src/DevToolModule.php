@@ -2,11 +2,14 @@
 declare(strict_types=1);
 namespace GalacticShrine\Ender\DevTool;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Application\{Bootstrap, Configuration, ModuleInterface};
 use GalacticShrine\Ender\DependencyInjection\Container;
 use GalacticShrine\Ender\EventDispatcher\EventDispatcher;
 use GalacticShrine\Ender\HttpKernel\HttpKernel;
 use GalacticShrine\Ender\HttpKernel\Event\{RequestReceivedEvent, RouteMatchedEvent, KernelExceptionEvent, ResponseCreatedEvent};
+use GalacticShrine\Ender\TextManager\TextManager;
+use GalacticShrine\Translation\Contracts\TranslatorInterface;
 
 final class DevToolModule implements ModuleInterface
 {
@@ -15,15 +18,27 @@ final class DevToolModule implements ModuleInterface
         if ($Configuration->Environment !== 'dev' || $Configuration->Get('devtool.enabled', false) !== true) { return; }
         if (!$Services->Has(HttpKernel::class) || !$Services->Has(EventDispatcher::class)) { return; }
         $Prefix = $Configuration->Get('devtool.path', '/_devtool');
-        if (!is_string($Prefix) || preg_match('/\A\/_[a-z0-9_-]+\z/D', $Prefix) !== 1) { throw new \InvalidArgumentException('Invalid DevTool path.'); }
+        if (!is_string($Prefix) || preg_match('/\A\/_[a-z0-9_-]+\z/D', $Prefix) !== 1) {
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Invalid DevTool path.'),
+                'ender.devtool.path_invalid',
+            );
+        }
         $Bootstrap = Bootstrap::FromDirectory($Configuration->ProjectDirectory);
-        $Repository = new ProfileRepository($Bootstrap->Open(...), 'devtool.' . substr(hash('sha256', $Bootstrap->Key), 0, 32),
+        $Open = static fn () => ProfileStorage::Open($Bootstrap);
+        if ($Services->Has(\GalacticShrine\Ender\Console\Application::class)) {
+            $Services->Get(\GalacticShrine\Ender\Console\Application::class)->Add(new DevToolStorageCommand($Configuration->ProjectDirectory));
+        }
+        $Repository = new ProfileRepository($Open, ProfileStorage::Key($Bootstrap),
             $Configuration->Get('devtool.max_profiles', 20), $Configuration->Get('devtool.lifetime', 86400));
         $Recorder = new Recorder();
         $Dashboard = new Dashboard($Repository, $Configuration->Environment, $Prefix);
         $Services->Set(Recorder::class, $Recorder);
         $Services->Set(ProfileRepository::class, $Repository);
-        $Services->Get(HttpKernel::class)->AddMiddleware($Dashboard);
+        $Kernel = $Services->Get(HttpKernel::class);
+        $Kernel->AddMiddleware($Dashboard);
+        $Translator = $Services->Has(TranslatorInterface::class) ? $Services->Get(TranslatorInterface::class)
+            : ($Services->Has(TextManager::class) ? $Services->Get(TextManager::class) : null);
         $Events = $Services->Get(EventDispatcher::class);
         $Events->AddListener(RequestReceivedEvent::class, static function ($Event) use ($Recorder, $Prefix, $Configuration): void {
             $Recorder->Reset();
@@ -32,9 +47,9 @@ final class DevToolModule implements ModuleInterface
         }, 1000);
         $Events->AddListener(RouteMatchedEvent::class, static fn ($Event) => $Recorder->Route($Event->Route));
         $Events->AddListener(KernelExceptionEvent::class, static fn ($Event) => $Recorder->Exception($Event->Error));
-        $Events->AddListener(KernelExceptionEvent::class, static function ($Event) use ($Configuration): void {
-            if ($Event->Response !== null && $Event->Response->StatusCode < 500) { return; }
-            $Response = DevelopmentErrors::Response($Event->Error, $Event->Request, $Configuration->Environment);
+        $Events->AddListener(KernelExceptionEvent::class, static function (KernelExceptionEvent $Event) use ($Configuration, $Kernel, $Translator): void {
+            $Response = DevelopmentErrors::Response($Event->Error, $Event->Request, $Configuration->Environment,
+                $Kernel->Locale(), $Translator, $Event->Response);
             if ($Response !== null) { $Event->Response = $Response; }
         }, -1000);
         $Events->AddListener(ResponseCreatedEvent::class, static function ($Event) use ($Recorder, $Repository, $Dashboard, $Prefix, $Configuration): void {

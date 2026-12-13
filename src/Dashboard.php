@@ -15,7 +15,7 @@ final readonly class Dashboard implements MiddlewareInterface
     private Environment $Templates;
     public function __construct(private ProfileRepository $Profiles, private string $Environment, private string $Prefix, ?Environment $Templates = null)
     {
-        $this->Templates = $Templates ?? new Environment(new FilesystemLoader(dirname(__DIR__) . '/templates'));
+        $this->Templates = $Templates ?? new Environment(new FilesystemLoader(dirname(__DIR__) . '/Templates'));
     }
 
     public function Process(Request $Request, RequestHandlerInterface $Handler): Response

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Ang profile nga impormasyon target kini mao ang.</text>
+  <text key="ender.storage.profile_history_changed">Ang istorya sa profile nag-an-an sa pag-an sa pag-an.</text>
+  <text key="ender.storage.profile_stream_exists">Ang profile stream mao ang karon.</text>
+  <text key="ender.storage.profile_revision_conflict">Ang profile stream review mao ang mababang.</text>
+  <text key="ender.devtool.export_destination_invalid">Ang pagsusuri sa mga profile nga impormasyon mahimo sa usa ka bagong, pisable destination.</text>
+  <text key="ender.devtool.export_incomplete">Ang impormasyon sa mga profile mao ang incomplete. Magpatay sa mga data sa source.</text>
+  <text key="ender.devtool.export_source_missing">Wala na ang mga data nga profiling alang sa impormasyon.</text>
+  <text key="ender.devtool.import_verification_failed">Ang impormasyon sa mga profiling data mao ang wala sa verify. Gikan ang source data.</text>
+  <text key="ender.devtool.path_invalid">Ang mga panlo sa pagpanlo sa pagpanlo sa pagpanlo mao ang invalid.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Ang isang profile record identifier mao ang invalid o duplicated.</text>
+  <text key="ender.devtool.profile_list_invalid">Ang isang profile record mao ang usa ka lista sa invalid.</text>
+  <text key="ender.devtool.profile_schema_invalid">Ang profile nga record mao ang incomplete o kinahanglan nga konversiya.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Ang konfiguro sa storage nagpadala sa pag-usup sa pag-usup sa pag-usup.</text>
+  <text key="ender.devtool.profile_structure_invalid">Ang isang profile record mao ang usa ka invalid structure.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Ang pag-aalok sa pag-eksporto sa kalibotan sa {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Ang impormasyon mao ang usa ka incompatible sa selected development profile.</text>
+  <text key="ender.devtool.span_status_invalid">Ang isang profile nga pag-aaral mao ang usa ka invalid status.</text>
+  <text key="ender.devtool.database_incompatible">Ang profiling storage nagpadala sa mga selected database.</text>
+  <text key="ender.devtool.import_revision_invalid">Ang impormasyon sa profiling review mao ang kinabuhi.</text>
+  <text key="ender.devtool.profile_already_exists">Ang pag-awan sa mga profile nga nag-awan sa pag-awan sa pag-awan sa pag-awan.</text>
+  <text key="ender.devtool.profile_duration_invalid">Ang usa ka profiling nga pagkuha mao ang usa ka invalid duration.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Ang isang profile record adunay usa ka invalid count o timestamp.</text>
+  <text key="ender.devtool.profile_text_invalid">Ang profile record mao ang usa ka falsified text field.</text>
+  <text key="ender.devtool.retention_invalid">Ang mga profile sa kalibotan mao ang invalid.</text>
+  <text key="ender.devtool.storage_initialization_required">Ang profiling storage mao ang nag-initialized gikan sa paggamit.</text>
+  <text key="ender.devtool.storage_layout_conflict">Ang profile sa storage layout mao ang usa ka konfrontasyon sa pag-awa ang layout.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Ang pag-usog sa mga profile nag-usog sa usa ka operasyon.</text>
+  <text key="ender.devtool.stream_revision_invalid">Ang pagbabayad sa profile mao ang invalid.</text>
+</translations>

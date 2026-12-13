@@ -1,18 +1,87 @@
 <!doctype html>
-<html lang="fr">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Erreur de développement — Ender</title></head>
-<body>
-<main>
-<h1>Erreur de développement</h1>
-<p><strong>{{ error.class }}</strong></p>
-<p>Fichier : <code>{{ error.file }}</code> — ligne <strong>{{ error.line }}</strong></p>
-<h2>Pile d’appels</h2>
-<ol>
-{% for frame in error.trace %}
-<li><code>{{ frame.call }}</code> — {{ frame.file }} : {{ frame.line }}</li>
-{% endfor %}
-</ol>
-<p>Diagnostic local de développement. Les arguments et données de connexion ne sont pas affichés.</p>
-</main>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTTP {{ status }} — {{ labels.title }} · Ender</title>
+  <style nonce="{{ nonce }}">
+    .de-body { margin: 0; background: #101725; color: #eef4ff; color-scheme: dark; }
+    .de-page { font: 1rem/1.55 system-ui, sans-serif; overflow-wrap: anywhere; }
+    .de-page *, .de-page *::before { box-sizing: border-box; }
+    .de-wrap { width: min(100% - 2 * clamp(1rem, 5vw, 3rem), 68rem); margin-inline: auto; }
+    .de-header { padding: clamp(2rem, 6vw, 4.25rem) 0; background: linear-gradient(120deg, #1d2841, #302036); border-top: 4px solid #ff9aab; border-bottom: 1px solid #56415c; }
+    .de-kicker { margin: 0 0 1.4rem; color: #d3ddf2; font-size: .9rem; font-weight: 650; }
+    .de-kicker strong { color: #a3caff; }
+    .de-overview { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+    .de-status { display: inline-flex; gap: .45rem; align-items: baseline; padding: .3rem .75rem; background: #4a2b3f; border: 1px solid #b9718b; border-radius: .55rem; color: #ffd2dc; font: 700 1rem/1.3 ui-monospace, Consolas, monospace; }
+    .de-status strong { font-size: clamp(1.45rem, 3vw, 2rem); }
+    .de-page h1 { margin: 0; font-size: clamp(1.65rem, 4vw, 2.85rem); line-height: 1.15; }
+    .de-exception { margin: 1.15rem 0 0; color: #e7d6e8; font-size: clamp(.85rem, 2vw, 1.02rem); }
+    .de-page code { font-family: ui-monospace, Consolas, monospace; }
+    .de-jump { display: inline-block; margin-top: 1.25rem; padding-block: .35rem; color: #b6d5ff; text-underline-offset: .22em; }
+    .de-page :focus-visible { outline: 2px solid #aacfff; outline-offset: 4px; }
+    .de-content { display: grid; gap: 1.1rem; padding-block: clamp(1.4rem, 4vw, 2.75rem); }
+    .de-panel { margin: 0; min-width: 0; background: #172235; border: 1px solid #3a4b64; border-radius: .75rem; }
+    .de-panel h2 { margin: 0; font-size: 1.1rem; }
+    .de-origin { padding: 1rem clamp(1rem, 4vw, 1.6rem); }
+    .de-location { display: flex; flex-wrap: wrap; gap: .3rem .8rem; align-items: baseline; margin: .5rem 0 0; }
+    .de-location span, .de-frame-location, .de-empty { color: #becde4; }
+    .de-location code { color: #c8dfff; }
+    .de-stack { scroll-margin-block: 1rem 5rem; }
+    .de-stack-heading { display: flex; align-items: baseline; gap: .65rem; padding: .85rem clamp(1rem, 4vw, 1.6rem); background: #1b2940; border-radius: .7rem .7rem 0 0; }
+    .de-count { padding: 0 .45rem; border-radius: .3rem; background: #2a3d59; color: #e0edff; font: 650 .85rem/1.6 ui-monospace, Consolas, monospace; }
+    .de-frames { margin: 0; padding: 0 clamp(1rem, 4vw, 1.6rem) 0 clamp(2.6rem, 6vw, 3.45rem); }
+    .de-frames li { padding: .85rem 0 .85rem .3rem; }
+    .de-frames li + li { border-top: 1px solid #32425a; }
+    .de-frames li::marker { color: #a9c8f4; font: 650 .82rem ui-monospace, Consolas, monospace; }
+    .de-frame-call { display: block; color: #edf4ff; font-size: .88rem; }
+    .de-frame-location { display: block; margin-top: .13rem; font-size: .83rem; }
+    .de-empty { padding-inline: clamp(1rem, 4vw, 1.6rem); }
+  </style>
+</head>
+<body class="de-body">
+  <main class="de-page">
+    <header class="de-header">
+      <div class="de-wrap">
+        <p class="de-kicker"><strong>Ender</strong> · {{ labels.title }}</p>
+        <div class="de-overview">
+          <span class="de-status">HTTP <strong>{{ status }}</strong></span>
+          <h1>{{ caption }}</h1>
+        </div>
+        <p class="de-exception"><code>{{ error.class }}</code></p>
+        {% if frame_count %}<a class="de-jump" href="#ender-error-stack">{{ labels.jump }} ↓</a>{% endif %}
+      </div>
+    </header>
+
+    <div class="de-wrap de-content">
+      <section class="de-panel de-origin" aria-labelledby="ender-error-origin">
+        <h2 id="ender-error-origin">{{ labels.origin }}</h2>
+        <p class="de-location"><span>{{ labels.file }}</span> <code>{{ error.file }}</code> <span>{{ labels.line }} {{ error.line }}</span></p>
+      </section>
+
+      <section id="ender-error-stack" class="de-panel de-stack" aria-labelledby="ender-error-stack-heading" tabindex="-1">
+        <div class="de-stack-heading">
+          <h2 id="ender-error-stack-heading">{{ labels.stack }}</h2>
+          <span class="de-count">{{ frame_count }}</span>
+        </div>
+        {% if frame_count %}
+        <ol class="de-frames">
+          {% for frame in error.trace %}
+          <li>
+            <code class="de-frame-call">{{ frame.call }}</code>
+            {% if frame.file %}
+            <span class="de-frame-location"><code>{{ frame.file }}</code> · {{ labels.line }} {{ frame.line }}</span>
+            {% else %}
+            <span class="de-frame-location">{{ labels.internal_call }}</span>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ol>
+        {% else %}
+        <p class="de-empty">{{ labels.no_frames }}</p>
+        {% endif %}
+      </section>
+    </div>
+  </main>
 </body>
 </html>

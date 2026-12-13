@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Ціль імпорту профілю вже існує.</text>
+  <text key="ender.storage.profile_history_changed">Історія профілю змінилася, поки воно було прочитано.</text>
+  <text key="ender.storage.profile_stream_exists">Профільний потік вже існує.</text>
+  <text key="ender.storage.profile_revision_conflict">Змінено ревізію профілю.</text>
+  <text key="ender.devtool.export_destination_invalid">Профілактика експорту вимагає нового, недорогого призначення.</text>
+  <text key="ender.devtool.export_incomplete">Експорт продукції неповний. Заборонити вихідні дані.</text>
+  <text key="ender.devtool.export_source_missing">Не існує профілів даних для експорту.</text>
+  <text key="ender.devtool.import_verification_failed">Заборонені дані профілювання не можуть бути перевірені. Збереження вихідних даних.</text>
+  <text key="ender.devtool.path_invalid">Шлях панелі розробки недійсний.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Профілактичний ідентифікатор запису недійсний або дублікований.</text>
+  <text key="ender.devtool.profile_list_invalid">Запис профілювання містить недійсний список.</text>
+  <text key="ender.devtool.profile_schema_invalid">Профілинговий запис неповний або вимагає перетворення.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Настрочене сховище не підтримує цю роботу з розробки.</text>
+  <text key="ender.devtool.profile_structure_invalid">Профілинговий запис має недійсну структуру.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Забезпечити переглянуті обсяги експорту в більшості {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Експорт не сумісний з вибраним профілем розробки.</text>
+  <text key="ender.devtool.span_status_invalid">Вимірювання профілювання має недійсний статус.</text>
+  <text key="ender.devtool.database_incompatible">Профілингове зберігання не підтримує вибрану базу даних.</text>
+  <text key="ender.devtool.import_revision_invalid">Ввезена версія профілювання повинна бути позитивним.</text>
+  <text key="ender.devtool.profile_already_exists">Не можна перезаписати існуючий запис профілювання.</text>
+  <text key="ender.devtool.profile_duration_invalid">Вимірювання профілювання має недійсну тривалість.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Запис профілювання містить недійсну кількість або часову шкоду.</text>
+  <text key="ender.devtool.profile_text_invalid">Запис профілю містить недійсне текстове поле.</text>
+  <text key="ender.devtool.retention_invalid">Параметри збереження профілю недійсні.</text>
+  <text key="ender.devtool.storage_initialization_required">Перед застосуванням необхідно попередньо ідентифікувати сховище.</text>
+  <text key="ender.devtool.storage_layout_conflict">Профілактика складських конфліктів з очікуваним макетом.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Профілактика зберігання вимагає незалежної роботи.</text>
+  <text key="ender.devtool.stream_revision_invalid">Збережена версія профілювання недійсною.</text>
+</translations>

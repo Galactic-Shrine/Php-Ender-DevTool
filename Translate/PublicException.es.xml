@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">El objetivo de importación del perfil ya existe.</text>
+  <text key="ender.storage.profile_history_changed">La historia del perfil cambió mientras se leía.</text>
+  <text key="ender.storage.profile_stream_exists">El flujo de perfil ya existe.</text>
+  <text key="ender.storage.profile_revision_conflict">La revisión de la secuencia del perfil ha cambiado.</text>
+  <text key="ender.devtool.export_destination_invalid">La exportación de perfiles requiere un destino nuevo y solidario.</text>
+  <text key="ender.devtool.export_incomplete">La exportación de perfiles es incompleta. Retenga los datos fuente.</text>
+  <text key="ender.devtool.export_source_missing">No hay datos de perfil para exportar.</text>
+  <text key="ender.devtool.import_verification_failed">No se pudieron verificar los datos de perfiles importados. Retenga los datos de la fuente.</text>
+  <text key="ender.devtool.path_invalid">La trayectoria del panel de desarrollo es inválida.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Un identificador de registro de perfiles es inválido o duplicado.</text>
+  <text key="ender.devtool.profile_list_invalid">Un registro de perfiles contiene una lista inválida.</text>
+  <text key="ender.devtool.profile_schema_invalid">El registro de perfiles es incompleto o requiere conversión.</text>
+  <text key="ender.devtool.profile_storage_incompatible">El almacenamiento configurado no admite esta operación de desarrollo.</text>
+  <text key="ender.devtool.profile_structure_invalid">Un registro de perfiles tiene una estructura inválida.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Proporcione un archivo de perfil exportado y legible de hasta {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">La exportación es incompatible con el perfil de desarrollo seleccionado.</text>
+  <text key="ender.devtool.span_status_invalid">Una medición de perfiles tiene un estado inválido.</text>
+  <text key="ender.devtool.database_incompatible">El almacenamiento de perfiles no admite la base de datos seleccionada.</text>
+  <text key="ender.devtool.import_revision_invalid">La revisión de perfiles importada debe ser positiva.</text>
+  <text key="ender.devtool.profile_already_exists">Un registro de perfiles existente no puede ser sobrescrito.</text>
+  <text key="ender.devtool.profile_duration_invalid">Una medición de perfiles tiene una duración inválida.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Un registro de perfiles contiene un recuento inválido o timetamp.</text>
+  <text key="ender.devtool.profile_text_invalid">Un registro de perfiles contiene un campo de texto inválido.</text>
+  <text key="ender.devtool.retention_invalid">Los ajustes de retención de perfiles son inválidos.</text>
+  <text key="ender.devtool.storage_initialization_required">El almacenamiento de perfiles debe ser inicializado antes del uso.</text>
+  <text key="ender.devtool.storage_layout_conflict">El diseño de almacenamiento de perfiles conflictos con el diseño esperado.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">El almacenamiento de carga requiere una operación independiente.</text>
+  <text key="ender.devtool.stream_revision_invalid">La revisión de perfiles guardada es inválida.</text>
+</translations>

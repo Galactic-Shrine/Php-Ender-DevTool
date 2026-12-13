@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Импорттун профилинин максаты буга чейин эле бар.</text>
+  <text key="ender.storage.profile_history_changed">Аны окуп жатканда профилдин тарыхы өзгөргөн.</text>
+  <text key="ender.storage.profile_stream_exists">Профиль агымы буга чейин эле бар.</text>
+  <text key="ender.storage.profile_revision_conflict">Профилдик агымдын кайра кароосу өзгөрдү.</text>
+  <text key="ender.devtool.export_destination_invalid">Профилдештирүү экспорту жаңы, жазуу түрүндөгү багытты талап кылат.</text>
+  <text key="ender.devtool.export_incomplete">Профилдештирүү экспорту толук эмес.</text>
+  <text key="ender.devtool.export_source_missing">Экспорттоо үчүн профилдештирүү маалыматтары жок.</text>
+  <text key="ender.devtool.import_verification_failed">Импорттолгон профилдештирүү маалыматтарын текшерүү мүмкүн эмес.</text>
+  <text key="ender.devtool.path_invalid">Өнүктүрүү панелинин жолу жараксыз.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Профилдештирүү жазуусунун идентификатору жараксыз же кайталанган.</text>
+  <text key="ender.devtool.profile_list_invalid">Профилдештирүү жазуусунда жараксыз тизме бар.</text>
+  <text key="ender.devtool.profile_schema_invalid">Профилдештирүү жазуусу толук эмес же аны өзгөртүүнү талап кылат.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Конфигурацияланган сактоо бул өнүктүрүү операциясын колдобойт.</text>
+  <text key="ender.devtool.profile_structure_invalid">Профилдештирүү жазуусу жараксыз түзүлүшкө ээ.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Экспорттун көлөмү {limit} МБ.</text>
+  <text key="ender.devtool.snapshot_incompatible">Экспорт тандалган өнүктүрүү профили менен шайкеш келбейт.</text>
+  <text key="ender.devtool.span_status_invalid">Профилдештирүү өлчөмү жараксыз статуска ээ.</text>
+  <text key="ender.devtool.database_incompatible">Профилдештирүү сактагычы тандалган маалымат базасын колдобойт.</text>
+  <text key="ender.devtool.import_revision_invalid">Импорттолуучу профилдештирүүнү кайра карап чыгуу оң болушу керек.</text>
+  <text key="ender.devtool.profile_already_exists">Азыркы профилдештирүү жазуусун жокко чыгарууга болбойт.</text>
+  <text key="ender.devtool.profile_duration_invalid">Профилдештирүү өлчөө мөөнөтү жараксыз.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Профилдештирүү жазуусунда жараксыз сан же убакыт белгиси бар.</text>
+  <text key="ender.devtool.profile_text_invalid">Профилдештирүү жазуусу жараксыз тексттик талааны камтыйт.</text>
+  <text key="ender.devtool.retention_invalid">Профилдештирүүнү сактоо параметрлери жараксыз.</text>
+  <text key="ender.devtool.storage_initialization_required">Профилдештирүү сактагычты колдонуудан мурун инициализациялоо керек.</text>
+  <text key="ender.devtool.storage_layout_conflict">Профилдештирүү сактоочу жайдын түзүлүшү күтүлгөн түзүлүш менен карама-каршы келет.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Профилдештирүү үчүн көз карандысыз операция талап кылынат.</text>
+  <text key="ender.devtool.stream_revision_invalid">Профилдештирүүнү кайра карап чыгуу жараксыз.</text>
+</translations>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profil sasaran impor wis wujud.</text>
+  <text key="ender.storage.profile_history_changed">Sejarah profil iku diubah nalika iku dibaca.</text>
+  <text key="ender.storage.profile_stream_exists">Profil Stream wis wis wis.</text>
+  <text key="ender.storage.profile_revision_conflict">Profil stream revision wis diubah.</text>
+  <text key="ender.devtool.export_destination_invalid">Eksport profiling perlu tujuan anyar, ditulis.</text>
+  <text key="ender.devtool.export_incomplete">Profiling eksporsi iku incomplete.Simpan data sumber.</text>
+  <text key="ender.devtool.export_source_missing">Ing data profil ing ekspor.</text>
+  <text key="ender.devtool.import_verification_failed">Data profil ing impor tidak bisa dikonfirmasi.Simpan data sumber.</text>
+  <text key="ender.devtool.path_invalid">Panel pembangunan laluan ora gagal.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Identifier rekaman profil iku gagal utawa duplikated.</text>
+  <text key="ender.devtool.profile_list_invalid">Rekam profil ing ing daftar yang tidak sah.</text>
+  <text key="ender.devtool.profile_schema_invalid">Rekor profiling iku incomplete utawa perlu konversi.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Penyimpanan konfiguri ora nggunakake operasi pembangunan iki.</text>
+  <text key="ender.devtool.profile_structure_invalid">Rekor profiling ana struktur yang tidak sah.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Pupuk ekspor profil sing bisa dibaca saka maksimum {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Eksport iku incompatible karo profil pembangunan sing dipilih.</text>
+  <text key="ender.devtool.span_status_invalid">Matur profil ana status invalid.</text>
+  <text key="ender.devtool.database_incompatible">Penyimpanan profil ora nggunakake pangkalan pangkalan seleksi.</text>
+  <text key="ender.devtool.import_revision_invalid">Revisi profil ing impor harus positif.</text>
+  <text key="ender.devtool.profile_already_exists">Rekor profil ing iki ora ora bisa ditambah.</text>
+  <text key="ender.devtool.profile_duration_invalid">Pengukuran profilake duwe durasi yang tidak sah.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Rekor profil ing ing kalkulasi lan timestamp.</text>
+  <text key="ender.devtool.profile_text_invalid">Rekor profil ing ing lapangan teks lan tidak sah.</text>
+  <text key="ender.devtool.retention_invalid">Tetapan retensi profiling iku tidak sah.</text>
+  <text key="ender.devtool.storage_initialization_required">Penyimpanan profiling kudu dimulai iki digunakake.</text>
+  <text key="ender.devtool.storage_layout_conflict">Layout penyimpanan profilake bertentangan karo layout sing dijangka.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profiling penyimpanan perlu operasi independen.</text>
+  <text key="ender.devtool.stream_revision_invalid">Revisi profil sing dijamin ora tidak sah.</text>
+</translations>

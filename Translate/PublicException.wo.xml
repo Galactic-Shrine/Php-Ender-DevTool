@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profi-importi target ya.</text>
+  <text key="ender.storage.profile_history_changed">Profile histori changé ko li.</text>
+  <text key="ender.storage.profile_stream_exists">Profyl Stream ya bi.</text>
+  <text key="ender.storage.profile_revision_conflict">Profyl Stream Revision beeg.</text>
+  <text key="ender.devtool.export_destination_invalid">Profiling eksporti yii. yii. yii. yii. yii. yii. yii. yii. yii. yii. yii.</text>
+  <text key="ender.devtool.export_incomplete">Profiling eksport is incomplete. Remote the source data.</text>
+  <text key="ender.devtool.export_source_missing">Yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii</text>
+  <text key="ender.devtool.import_verification_failed">Digg-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g</text>
+  <text key="ender.devtool.path_invalid">Panel-development patch is invalide.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Profyling record identifier is invalid or duplicated.</text>
+  <text key="ender.devtool.profile_list_invalid">Rekord profiil ku-ku-ku-ku-ku-ku.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profyling record is incomplete or requires conversion.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Digg-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g</text>
+  <text key="ender.devtool.profile_structure_invalid">Profyling record a defil structur.</text>
+  <text key="ender.devtool.snapshot_incompatible">Saag bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi</text>
+  <text key="ender.devtool.span_status_invalid">Profyling gni a gni a gni.</text>
+  <text key="ender.devtool.database_incompatible">Saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag.</text>
+  <text key="ender.devtool.import_revision_invalid">Digg-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g-g</text>
+  <text key="ender.devtool.profile_already_exists">Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg</text>
+  <text key="ender.devtool.profile_duration_invalid">Profyling gni a gni a gni a gni.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Profyling rekord ci ci ci ci ci ci ci ci ci ci ci ci</text>
+  <text key="ender.devtool.profile_text_invalid">Profyling rekord a mangal text field.</text>
+  <text key="ender.devtool.retention_invalid">Profyling Remote settings beeg.</text>
+  <text key="ender.devtool.storage_initialization_required">Profyling beeg moet initialized beeg beeg.</text>
+  <text key="ender.devtool.storage_layout_conflict">Profyling beeg layout s s s s s s s s s s s s</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profiling beeg requires an independent operation.</text>
+  <text key="ender.devtool.stream_revision_invalid">Saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag</text>
+</translations>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profiilin tuontitavoite on jo olemassa.</text>
+  <text key="ender.storage.profile_history_changed">Profiilihistoria muuttui, kun sitä luettiin.</text>
+  <text key="ender.storage.profile_stream_exists">Profiilivirta on jo olemassa.</text>
+  <text key="ender.storage.profile_revision_conflict">Profiilivirran revisio on muuttunut.</text>
+  <text key="ender.devtool.export_destination_invalid">Profilointivienti vaatii uuden, kirjoitettavan kohteen.</text>
+  <text key="ender.devtool.export_incomplete">Profilointivienti on epätäydellinen. Säilytä lähdetiedot.</text>
+  <text key="ender.devtool.export_source_missing">Vietäväksi ei ole profilointitietoja.</text>
+  <text key="ender.devtool.import_verification_failed">Profilointitietoja ei voitu todentaa. Säilytä lähdetiedot.</text>
+  <text key="ender.devtool.path_invalid">Kehityspaneelin polku on virheellinen.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Profilointitietueen tunniste on virheellinen tai kaksoiskappale.</text>
+  <text key="ender.devtool.profile_list_invalid">Profilointirekisteri sisältää virheellisen listan.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profilointi on puutteellinen tai vaatii muuntamista.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Konfiguroitu tallennus ei tue tätä kehitystoimintaa.</text>
+  <text key="ender.devtool.profile_structure_invalid">Profilointilevyllä on virheellinen rakenne.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Tarjoa luettavissa oleva profiilivienti enintään {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Vienti on ristiriidassa valitun kehitysprofiilin kanssa.</text>
+  <text key="ender.devtool.span_status_invalid">Profilointimittauksella on virheellinen tila.</text>
+  <text key="ender.devtool.database_incompatible">Profilointivarasto ei tue valittua tietokantaa.</text>
+  <text key="ender.devtool.import_revision_invalid">Profiloinnin tuonnin on oltava myönteistä.</text>
+  <text key="ender.devtool.profile_already_exists">Olemassa olevaa profilointirekisteriä ei voida korvata.</text>
+  <text key="ender.devtool.profile_duration_invalid">Profilointimittauksen kesto on virheellinen.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Profilointihistoria sisältää virheellisen määrän tai aikaleiman.</text>
+  <text key="ender.devtool.profile_text_invalid">Profilointilevy sisältää virheellisen tekstikentän.</text>
+  <text key="ender.devtool.retention_invalid">Profiloinnin säilytysasetukset ovat virheellisiä.</text>
+  <text key="ender.devtool.storage_initialization_required">Profilointitallennus on aloitettava ennen käyttöä.</text>
+  <text key="ender.devtool.storage_layout_conflict">Profilointivaraston asettelu on ristiriidassa odotetun pohjapiirroksen kanssa.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profilointitila vaatii riippumattoman toiminnan.</text>
+  <text key="ender.devtool.stream_revision_invalid">Tallennettu profilointiversio on virheellinen.</text>
+</translations>

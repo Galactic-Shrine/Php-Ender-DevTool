@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Umhlahlandlela we-profile imiphumela ye-imiphumela ye-imiphumela.</text>
+  <text key="ender.storage.profile_history_changed">Umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela.</text>
+  <text key="ender.storage.profile_stream_exists">I-Profile Stream ayikeza.</text>
+  <text key="ender.storage.profile_revision_conflict">I-Profile Stream Revision ayikeza.</text>
+  <text key="ender.devtool.export_destination_invalid">Ukuhlolwa kwe-profiling kulinganiswa kwe-new, iwebhusayithi ye-destination.</text>
+  <text key="ender.devtool.export_incomplete">Iphrofayili ye-export ye-incomplete. Iphrofayili ye-source ye-reserve.</text>
+  <text key="ender.devtool.export_source_missing">Kuhlolwe kulungile nge-export data.</text>
+  <text key="ender.devtool.import_verification_failed">Imikhiqizo Letihlobene Emikhiqizo Letihlobene</text>
+  <text key="ender.devtool.path_invalid">Ukulinganiswa kwe-panel isikhumba isikhumba.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela.</text>
+  <text key="ender.devtool.profile_list_invalid">Kuhlolwe kulungile nge-Profile list.</text>
+  <text key="ender.devtool.profile_schema_invalid">Umhlahlandlela le-profiling isikhwama isikhwama isikhwama isikhwama isikhwama</text>
+  <text key="ender.devtool.profile_storage_incompatible">Ngena ngemvume nge-configured usayizi ayikwazi ukunakekelwa kwe-development operations.</text>
+  <text key="ender.devtool.profile_structure_invalid">Umhlahlandlela umhlahlandlela umhlahlandlela.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Kuhlolwe kulungile nge {limit} Mib.</text>
+  <text key="ender.devtool.snapshot_incompatible">Imikhiqizo Letihlobene kuyinto imikhiqizo Letihlobene.</text>
+  <text key="ender.devtool.span_status_invalid">Umhlahlandlela umhlahlandlela umhlahlandlela.</text>
+  <text key="ender.devtool.database_incompatible">Iphrofayili lokushisa inguqulelo ye-database ye-selected.</text>
+  <text key="ender.devtool.import_revision_invalid">Ukubuyekezwa kwe-profiling ye-import must be positive.</text>
+  <text key="ender.devtool.profile_already_exists">Kuhlolwe kulungile nge-profile.</text>
+  <text key="ender.devtool.profile_duration_invalid">Umhlahlandlela le-profiling kuyinto lokukhipha.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Kuhlolwe kulungile nge-FSU + + + + + + + + + + + + + + + + +</text>
+  <text key="ender.devtool.profile_text_invalid">Umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela.</text>
+  <text key="ender.devtool.retention_invalid">I-Profiling Ukuhlolwa Imininingwane Kuhlolwe.</text>
+  <text key="ender.devtool.storage_initialization_required">Umhlahlandlela kwe-profile kufanele kuqala ngaphambi kokusebenzisa.</text>
+  <text key="ender.devtool.storage_layout_conflict">Umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Umhlahlandlela kwe-profiling kufanele ukunakekelwa ngokushesha.</text>
+  <text key="ender.devtool.stream_revision_invalid">I-Profiling ye-Review ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Pro</text>
+</translations>

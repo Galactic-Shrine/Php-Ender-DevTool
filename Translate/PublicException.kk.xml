@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Ауыздан бір-бірі іздестір бар.</text>
+  <text key="ender.storage.profile_history_changed">Профессиялық өнімдерінің айналысуымен таныстырып келді.</text>
+  <text key="ender.storage.profile_stream_exists">Профильтік тоқтатқыштық іс жүктеу.</text>
+  <text key="ender.storage.profile_revision_conflict">Профессиялық өнімдерінің өңдеумен өңдеумен өңдеумен өңдеу.</text>
+  <text key="ender.devtool.export_destination_invalid">Өзі сүйікті жарысы, жарысы, жарысы жарысы, жарысы жарысы, жарысы жарысы жарысы.</text>
+  <text key="ender.devtool.export_incomplete">Қаншалықты қағидалар мен қағидалар мен қағидалар мен қағидалар мен қағидалар.</text>
+  <text key="ender.devtool.export_source_missing">Қаншалықты дағдарыс бар.</text>
+  <text key="ender.devtool.import_verification_failed">Қаншалықтың дағдарыстағы дағдарыстағы дағдарыстағы дағдарыстағы дағдарыстағы.</text>
+  <text key="ender.devtool.path_invalid">Өнімдермен салыстыратын тазалар негiлi.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Профессиялық профильде қолдан тұтынуға болады және дөңгелек болады.</text>
+  <text key="ender.devtool.profile_list_invalid">Профессиялық профильдің спирттерінің бір-бірілген спирттері бар.</text>
+  <text key="ender.devtool.profile_schema_invalid">Қандай-ақ профильдық записы негізгі, немесе конверсияға болады.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Қазіргі таңда бүкіл әлемде өте көп айтылады.</text>
+  <text key="ender.devtool.profile_structure_invalid">Профессиялық профильдер мен функциялық профильдер болып табылады.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Қаланың ең айқын {limit} МиБ-ге қарастыратын профиль экспортері.</text>
+  <text key="ender.devtool.snapshot_incompatible">Екінші жағынан, бір-бірімен бір-бірімен бір-бірімен бір-бірімен бір-бірімен бір-бірімен бір-бірімен бір-бірімен бір-бірімен бір-бірімен бір-бірімен бір-бірімен бір-бірімен бір-бірімен бір</text>
+  <text key="ender.devtool.span_status_invalid">Профессиялық жағдайдың ықтималды формасы бар.</text>
+  <text key="ender.devtool.database_incompatible">Олардың дағдырыңдер дағдырыңдер дағдырыңдер дағдырыңдер дағдырыңдер.</text>
+  <text key="ender.devtool.import_revision_invalid">Ауыздан бір-бірі іздестіру үшін бір-бірі іздестіру үшін бір-бірі іздестіру үшін бір-біріміз.</text>
+  <text key="ender.devtool.profile_already_exists">Қаншалық профильде көшірмеді не айтылады.</text>
+  <text key="ender.devtool.profile_duration_invalid">Профессиялық жағдайдың ықпал еткенді.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Қандай-ақ профильдық записы бар нелiлiлiмiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiзiз.</text>
+  <text key="ender.devtool.profile_text_invalid">Профессиялық профильде негізгі текстильде көшірмеді.</text>
+  <text key="ender.devtool.retention_invalid">Профессиялық контенттер мен профильтер мен контенттер мен контенттер бар.</text>
+  <text key="ender.devtool.storage_initialization_required">Профессиялар мен менеджерлер мен менеджерлер мен менеджерлер мен менеджерлер мен менеджерлер мен менеджерлер мен менеджерлер мен менеджерлер мен менеджерлер мен менеджерлер мен менеджерлер мен менеджерлер.</text>
+  <text key="ender.devtool.storage_layout_conflict">Өнімдер өңдеуге өңдеуге өңдеуге өңдеуге өңдеуге өңдеуге өңдеу.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Профессионалдық контейнертік қызметтер мен автономдық контейнертік контейнертік контейнертік контейнер.</text>
+  <text key="ender.devtool.stream_revision_invalid">Профессиялық профильде қарастыратын қарастыратын қарастырады.</text>
+</translations>

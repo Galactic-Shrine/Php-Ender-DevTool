@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Target impor profil sudah ada.</text>
+  <text key="ender.storage.profile_history_changed">Sejarah profil berubah saat sedang dibaca.</text>
+  <text key="ender.storage.profile_stream_exists">Stream profil sudah ada.</text>
+  <text key="ender.storage.profile_revision_conflict">Revisi stream profil telah berubah.</text>
+  <text key="ender.devtool.export_destination_invalid">Ekpor profiling memerlukan tujuan baru yang bisa ditulis.</text>
+  <text key="ender.devtool.export_incomplete">ekspor profiling tidak lengkap. Menyimpan data sumber.</text>
+  <text key="ender.devtool.export_source_missing">Tidak ada data profiling untuk diekspor.</text>
+  <text key="ender.devtool.import_verification_failed">Data profiling yang diimpor tidak dapat diverifikasi. Tahan data sumber.</text>
+  <text key="ender.devtool.path_invalid">Path panel pengembangan tak valid.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Pengenal rekaman profiling tidak valid atau duplikasi.</text>
+  <text key="ender.devtool.profile_list_invalid">Sebuah catatan profiling berisi daftar yang tidak valid.</text>
+  <text key="ender.devtool.profile_schema_invalid">Catatan profiling tidak lengkap atau membutuhkan konversi.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Penyimpanan yang dikonfigurasi tidak mendukung operasi pengembangan ini.</text>
+  <text key="ender.devtool.profile_structure_invalid">Sebuah catatan profil memiliki struktur yang tidak valid.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Menyediakan ekspor profil dapat dibaca di paling {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">ekspor tidak kompatibel dengan profil pengembangan yang dipilih.</text>
+  <text key="ender.devtool.span_status_invalid">Sebuah pengukuran profil memiliki status yang tidak valid.</text>
+  <text key="ender.devtool.database_incompatible">Penyimpanan profiling tidak mendukung basis data yang dipilih.</text>
+  <text key="ender.devtool.import_revision_invalid">Revisi profiling yang diimpor harus positif.</text>
+  <text key="ender.devtool.profile_already_exists">Catatan profiling yang ada tidak dapat ditulis ulang.</text>
+  <text key="ender.devtool.profile_duration_invalid">Pengukuran profil memiliki durasi yang tidak valid.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Sebuah catatan profiling berisi jumlah atau timestamp yang tidak valid.</text>
+  <text key="ender.devtool.profile_text_invalid">Sebuah catatan profiling berisi sebuah ruas teks tidak valid.</text>
+  <text key="ender.devtool.retention_invalid">Pengaturan retensi profiling tidak valid.</text>
+  <text key="ender.devtool.storage_initialization_required">Penyimpanan profiling harus diinisialisasi sebelum digunakan.</text>
+  <text key="ender.devtool.storage_layout_conflict">Tata letak penyimpanan profiling konflik dengan tata letak yang diharapkan.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Penyimpanan profil memerlukan operasi independen.</text>
+  <text key="ender.devtool.stream_revision_invalid">Revisi profiling yang disimpan tidak valid.</text>
+</translations>

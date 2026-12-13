@@ -2,18 +2,24 @@
 declare(strict_types=1);
 namespace GalacticShrine\Ender\DevTool;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Application\ConfigurationStorage;
 use GalacticShrine\Ender\Storage\DocumentCodec;
 use GalacticShrine\Ender\Storage\Exception\StorageConflictException;
 
-/** A bounded ring in one versioned document: no unbounded files or orphaned rows. */
+/** Bounded history over the selected adapter: relational SQL or versioned JSON/YAML files. */
 final readonly class ProfileRepository
 {
     /** @param \Closure():ConfigurationStorage $Open */
     public function __construct(private \Closure $Open, private string $Key, private int $Limit = 20, private int $Lifetime = 86400)
     {
         DocumentCodec::CheckKey($Key);
-        if ($Limit < 1 || $Limit > 100 || $Lifetime < 60 || $Lifetime > 604800) { throw new \InvalidArgumentException('Invalid DevTool retention.'); }
+        if ($Limit < 1 || $Limit > 100 || $Lifetime < 60 || $Lifetime > 604800) {
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Invalid DevTool retention.'),
+                'ender.devtool.retention_invalid',
+            );
+        }
     }
 
     public function Recent(): array

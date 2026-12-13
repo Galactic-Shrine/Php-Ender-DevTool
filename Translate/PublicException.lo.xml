@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">ການທົດສອບການທົດສອບການທົດສອບການທົດສອບການທົດສອບການທົດສອບການທົດສອບການທົດສອບການທົດສອບການທົດສອບ.</text>
+  <text key="ender.storage.profile_history_changed">ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ</text>
+  <text key="ender.storage.profile_stream_exists">ການຝຶກອົບຮົມການຝຶກອົບຮົມໃນປັດຈຸບັນ.</text>
+  <text key="ender.storage.profile_revision_conflict">ການທົບທວນຄືນການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມ</text>
+  <text key="ender.devtool.export_destination_invalid">ການຊອກຫາການຊອກຫາການຊອກຫາການຊອກຫາການຊອກຫາການຊອກຫາການຊອກຫາການຊອກຫາການຊອກຫາການຊອກຫາການຊອກຫາການຊອກຫາການຊອກຫາ.</text>
+  <text key="ender.devtool.export_incomplete">ຜະລິດຕະພັນການປິ່ນປົວແມ່ນ incomplete. ການປິ່ນປົວການປິ່ນປົວການປິ່ນປົວ.</text>
+  <text key="ender.devtool.export_source_missing">ບໍ່ມີອຸປະກອນການອອກແບບການອອກແບບການອອກແບບ.</text>
+  <text key="ender.devtool.import_verification_failed">ຂໍ້ມູນຂອງການປິ່ນປົວທີ່ຖືກນໍາໃຊ້ບໍ່ສາມາດໄດ້ຮັບການປິ່ນປົວ. ການປິ່ນປົວຂອງການປິ່ນປົວຂອງການປິ່ນປົວ.</text>
+  <text key="ender.devtool.path_invalid">ການພັດທະນາ Panel Path ແມ່ນ invalid.</text>
+  <text key="ender.devtool.profile_identifier_invalid">ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ</text>
+  <text key="ender.devtool.profile_list_invalid">ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ</text>
+  <text key="ender.devtool.profile_schema_invalid">ຮູບພາບ ສໍາ ລັບ profiling ແມ່ນ incomplete ຫຼືຕ້ອງການ conversion.</text>
+  <text key="ender.devtool.profile_storage_incompatible">ການບໍລິການການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິການບໍລິ</text>
+  <text key="ender.devtool.profile_structure_invalid">ການຄົ້ນຄ້ວາຄົ້ນຄ້ວາຄົ້ນຄ້ວາຄົ້ນຄ້ວາຄົ້ນຄ້ວາຄົ້ນຄ້ວາຄົ້ນຄ້ວາ</text>
+  <text key="ender.devtool.snapshot_incompatible">ຜະລິດຕະພັນແມ່ນ incompatible with the selected development profile.</text>
+  <text key="ender.devtool.span_status_invalid">ການຄາດຄະເນດິນຟ້າອາກາດແມ່ນບໍ່ມີຄຸນນະພາບ.</text>
+  <text key="ender.devtool.database_incompatible">ການຄົ້ນຄວ້າການຄົ້ນຄວ້າການຄົ້ນຄວ້າການຄົ້ນຄວ້າການຄົ້ນຄວ້າການຄົ້ນຄວ້າການຄົ້ນຄວ້າການຄົ້ນຄວ້າການຄົ້ນຄວ້າການຄົ້ນຄວ້າການຄົ້ນຄວ້າ</text>
+  <text key="ender.devtool.import_revision_invalid">ການທົບທວນຄືນການປັບປຸງປັບປຸງປັບປຸງປັບປຸງປັບປຸງປັບປຸງປັບປຸງປັບປຸງ</text>
+  <text key="ender.devtool.profile_already_exists">ການຄົ້ນຄວ້າການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ</text>
+  <text key="ender.devtool.profile_duration_invalid">ການຝຶກອົບຮົມການຝຶກອົບຮົມທີ່ມີຄວາມປອດໄພບໍ່ມີ.</text>
+  <text key="ender.devtool.profile_numbers_invalid">ການຄາດຄະເນດິນຟ້າອິນເຕີເນັດໄດ້ຖືກນໍາໃຊ້ໂດຍບໍ່ມີອະນຸຍາດການຄາດຄະເນດິນຟ້າອິນເຕີເນັດທີ່ບໍ່ມີອະນຸຍາດ.</text>
+  <text key="ender.devtool.profile_text_invalid">ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ ຮູບພາບ ສໍາ ລັບ</text>
+  <text key="ender.devtool.retention_invalid">ການປິ່ນປົວການປິ່ນປົວການປິ່ນປົວການປິ່ນປົວການປິ່ນປົວການປິ່ນປົວການປິ່ນປົວການປິ່ນປົວ</text>
+  <text key="ender.devtool.storage_initialization_required">ການຄົ້ນຄວ້າການຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າຄົ້ນຄວ້າ</text>
+  <text key="ender.devtool.storage_layout_conflict">ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ ການຄົ້ນຄວ້າ</text>
+  <text key="ender.devtool.storage_transaction_incompatible">ການຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງຄຸ້ມຄອງ</text>
+  <text key="ender.devtool.stream_revision_invalid">ການທົດສອບການປິ່ນປົວຂອງການປິ່ນປົວແມ່ນ invalid.</text>
+</translations>

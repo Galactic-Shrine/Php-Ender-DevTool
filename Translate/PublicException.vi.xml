@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Mục tiêu nhập hồ sơ đã có.</text>
+  <text key="ender.storage.profile_history_changed">Lịch sử hồ sơ đã thay đổi khi nó đang được đọc.</text>
+  <text key="ender.storage.profile_stream_exists">Dòng hồ sơ đã có.</text>
+  <text key="ender.storage.profile_revision_conflict">Cấu hình dòng hồ sơ đã thay đổi.</text>
+  <text key="ender.devtool.export_destination_invalid">Xuất khẩu phân tích yêu cầu một đích đến mới và có thể ghi.</text>
+  <text key="ender.devtool.export_incomplete">Xuất khẩu không đầy đủ, lưu trữ dữ liệu về nguồn.</text>
+  <text key="ender.devtool.export_source_missing">Không có dữ liệu phân tích để xuất khẩu.</text>
+  <text key="ender.devtool.import_verification_failed">Không thể kiểm tra dữ liệu phân tích nhập khẩu. Giữ lại dữ liệu nguồn.</text>
+  <text key="ender.devtool.path_invalid">Bảng phát triển không hợp lệ.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Bộ nhận diện hồ sơ không hợp lệ hoặc đã sao chép.</text>
+  <text key="ender.devtool.profile_list_invalid">Một hồ sơ phân tích chứa một danh sách không hợp lệ.</text>
+  <text key="ender.devtool.profile_schema_invalid">Thành tích phân tích không đầy đủ hoặc đòi hỏi sự cải đạo.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Việc cất giữ đã cấu hình không hỗ trợ thao tác phát triển này.</text>
+  <text key="ender.devtool.profile_structure_invalid">Một hồ sơ phân tích có cấu trúc không hợp lệ.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Cung cấp xuất khẩu hồ sơ có thể đọc được ở số {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Xuất khẩu không tương thích với hồ sơ phát triển đã chọn.</text>
+  <text key="ender.devtool.span_status_invalid">Một phép đo phân tích có một trạng thái không hợp lệ.</text>
+  <text key="ender.devtool.database_incompatible">Việc phân tích kho không hỗ trợ cơ sở dữ liệu đã chọn.</text>
+  <text key="ender.devtool.import_revision_invalid">Phiên bản sửa đổi nhập khẩu phải dương tính.</text>
+  <text key="ender.devtool.profile_already_exists">Không thể ghi đè một hồ sơ phân tích hiện có.</text>
+  <text key="ender.devtool.profile_duration_invalid">Một phép đo phân tích có một khoảng thời gian không hợp lệ.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Một hồ sơ phân tích chứa một số đếm hoặc nhãn thời gian không hợp lệ.</text>
+  <text key="ender.devtool.profile_text_invalid">Hồ sơ phân tích chứa một trường văn bản không hợp lệ.</text>
+  <text key="ender.devtool.retention_invalid">Thiết lập nhớ phân tích không hợp lệ.</text>
+  <text key="ender.devtool.storage_initialization_required">Cần phải khởi tạo kho phân tích trước khi dùng.</text>
+  <text key="ender.devtool.storage_layout_conflict">Bố trí lưu trữ bị mâu thuẫn với bố trí đã mong đợi.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Cần phải có một hoạt động độc lập.</text>
+  <text key="ender.devtool.stream_revision_invalid">Bản sửa đổi phân tích lưu không hợp lệ.</text>
+</translations>

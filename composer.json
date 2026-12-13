@@ -1,6 +1,6 @@
 {
     "name": "ender/devtool",
-    "description": "Ender development toolbar and request profiler using the selected configuration storage.",
+    "description": "Ender development toolbar with relational SQL profile history and JSON/YAML file adapters.",
     "type": "library",
     "license": "BSD-3-Clause",
     "require": {
@@ -8,6 +8,9 @@
         "ender/application": "^0.1",
         "ender/http-kernel": "^0.1",
         "galactic-shrine/odyssey": "^0.1"
+    },
+    "suggest": {
+        "ender/doctrine-dbal": "Required for relational MySQL/SQLite profile storage"
     },
     "autoload": {
         "psr-4": {

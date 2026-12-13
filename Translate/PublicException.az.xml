@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profil səyahəti artıq mövcuddur.</text>
+  <text key="ender.storage.profile_history_changed">Profil tarixi oxu olduqda dəyişdi.</text>
+  <text key="ender.storage.profile_stream_exists">Profil axtarışı artıq var.</text>
+  <text key="ender.storage.profile_revision_conflict">Profil avadanlıq reaksiyası dəyişdirilmişdir.</text>
+  <text key="ender.devtool.export_destination_invalid">səhifə ixtisasları yeni, faydalı bir yerləşdirir.</text>
+  <text key="ender.devtool.export_incomplete">səhifə ixracı tamamlanmamışdır. mərkəzi data retain.</text>
+  <text key="ender.devtool.export_source_missing">ixrac üçün profilaksiya data yoxdur.</text>
+  <text key="ender.devtool.import_verification_failed">Əməliyyat profilləndirilməsi doğrulaya bilər. Mərkəzi data retain.</text>
+  <text key="ender.devtool.path_invalid">İnkişaf paneli yolu mövcuddur.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Qeydiyyatdan keçmiş və ya nümayiş edilib.</text>
+  <text key="ender.devtool.profile_list_invalid">Bir profilaksiya rekord qeydsiz bir siyahısı daxildir.</text>
+  <text key="ender.devtool.profile_schema_invalid">profilaksiya rekord tamamlanmamış və ya dönüşüm tələb edir.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Konfiqurasiya bu inkişafı dəstəkləyir.</text>
+  <text key="ender.devtool.profile_structure_invalid">Bir profilləşdirilməsi qeydsiz bir struktura malikdir.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Ən {limit} MiB-də oxumaqlı profil ixtisaslaşdırma.</text>
+  <text key="ender.devtool.snapshot_incompatible">ixrac seçilmiş inkişaf profili ilə uyğundur.</text>
+  <text key="ender.devtool.span_status_invalid">Sığorta ölçmə qeydsiz bir statusa malikdir.</text>
+  <text key="ender.devtool.database_incompatible">Sığorta saxlama seçilmiş bazası dəstəkləyir.</text>
+  <text key="ender.devtool.import_revision_invalid">Əməliyyat profilləşdirilməsi müsabiqə olmalıdır.</text>
+  <text key="ender.devtool.profile_already_exists">mövcud profilaksiya rekort yazılmamışdır.</text>
+  <text key="ender.devtool.profile_duration_invalid">Bir profil ölçüsü müddətli bir vaxt var.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Bir profilaksiya rekord qeydsiz sayı və ya dəfədir.</text>
+  <text key="ender.devtool.profile_text_invalid">Bir profilaksiya rekord müxtəlif bir məhsul sahəsinə daxildir.</text>
+  <text key="ender.devtool.retention_invalid">Sığortalama parametrləri qeyd edir.</text>
+  <text key="ender.devtool.storage_initialization_required">Sığorta saxlama istifadən əvvəl başlanğıc olmalıdır.</text>
+  <text key="ender.devtool.storage_layout_conflict">Planlaşdırılmış tikinti ilə saxlama strukturu çatışmazır.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profilasiya saxlama müstəqil bir əməliyyat edir.</text>
+  <text key="ender.devtool.stream_revision_invalid">Qeydiyyatdan keçmiş profilaksiyası mövcuddur.</text>
+</translations>

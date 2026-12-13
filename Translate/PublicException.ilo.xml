@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Ti profilo a target iti importo ket agtawen.</text>
+  <text key="ender.storage.profile_history_changed">Ti profilo iti historia ket mabasa iti read.</text>
+  <text key="ender.storage.profile_stream_exists">Agbiruk iti profile stream.</text>
+  <text key="ender.storage.profile_revision_conflict">Agbiruk iti profile stream review.</text>
+  <text key="ender.devtool.export_destination_invalid">Ti profiling eksporto ket nagturo iti dayta a nakitana, a nakitana a destination.</text>
+  <text key="ender.devtool.export_incomplete">Ti profilo a eksporto ket in-completed. Agbiruk iti source data.</text>
+  <text key="ender.devtool.export_source_missing">Ti maysa a data ket addaan iti eksporti.</text>
+  <text key="ender.devtool.import_verification_failed">Ti importo a profileing data ket saan ti verify. Agbiruk iti source data.</text>
+  <text key="ender.devtool.path_invalid">Ti panlo ti panlo ti panlo ti panlo ti panlo ti panlo ti panlo ti panlo.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Ti profiling a record identifier ket invalid wenno duplicated.</text>
+  <text key="ender.devtool.profile_list_invalid">Ti maysa a rekod ket maysa a lista iti invalid list.</text>
+  <text key="ender.devtool.profile_schema_invalid">Ti rekod ti profilo ket maysa a pagsasaritaan dagitoy ket maysa a pagsasaritaan dagitoy.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Ti konfiguro a storage ket agturay iti daytoy a development operation.</text>
+  <text key="ender.devtool.profile_structure_invalid">Ti maysa a rekod ti profiling ket maysa a invalid structure.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Agbiruk iti eksporto iti profilo a nag-aalok iti {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Ti eksporto ket ket ket ket ket addaan iti selected development profile.</text>
+  <text key="ender.devtool.span_status_invalid">Agtawenak idi iti profiling iti status.</text>
+  <text key="ender.devtool.database_incompatible">Ti profiling a storage ket ti support ti selected database.</text>
+  <text key="ender.devtool.import_revision_invalid">Ti importo a profilo a pagsasaritaan dagitoy ket kinunana a positive.</text>
+  <text key="ender.devtool.profile_already_exists">Ti maysa a profile ket saan a pagsasaritaan dagitoy a pagsasaritaan dagitoy.</text>
+  <text key="ender.devtool.profile_duration_invalid">Agtawenak idi iti profiling iti invalid period.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Ti maysa a rekod ti profiling ket maysa a invalid count o timestamp.</text>
+  <text key="ender.devtool.profile_text_invalid">Ti maysa a profiling record ket maysa a invalid text field.</text>
+  <text key="ender.devtool.retention_invalid">Ti profiling a pagsasaritaan dagitoy ket inaramidda.</text>
+  <text key="ender.devtool.storage_initialization_required">Ti profiling a pagsasaritaan dagitoy ket agtawenak iti panagturo iti panagturo.</text>
+  <text key="ender.devtool.storage_layout_conflict">Ti profiling a storage layout ket agtawen iti agtawen iti agtawen iti layout.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Agbiruk iti profiling storage ket kinunana iti Independent operation.</text>
+  <text key="ender.devtool.stream_revision_invalid">Agbiruk iti profilo a revision.</text>
+</translations>

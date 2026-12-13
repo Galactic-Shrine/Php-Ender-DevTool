@@ -6,32 +6,82 @@ use GalacticShrine\Ender\DotEnv\DotEnv;
 use GalacticShrine\Ender\HttpFoundation\{HttpException, Request, Response};
 use GalacticShrine\Odyssey\Environment\Environment;
 use GalacticShrine\Odyssey\Loader\FilesystemLoader;
+use GalacticShrine\Translation\Contracts\{TranslatableMessage, TranslatorInterface};
 
 /** Local development diagnostics. Never renders arguments, raw exception messages or environment values. */
 final class DevelopmentErrors
 {
-    public static function Response(\Throwable $Error, Request $Request, string $Environment): ?Response
-    {
+    private const Labels = [
+        'fr' => [
+            'title' => 'Erreur de développement', 'origin' => 'Origine de l’exception', 'file' => 'Fichier',
+            'line' => 'ligne', 'stack' => 'Pile d’appels', 'jump' => 'Voir la pile d’appels',
+            'no_frames' => 'Aucun appel enregistré.', 'internal_call' => 'Appel interne',
+            'server_error' => 'Erreur interne du serveur', 'unavailable' => 'Service indisponible',
+        ],
+        'en' => [
+            'title' => 'Development error', 'origin' => 'Exception origin', 'file' => 'File',
+            'line' => 'line', 'stack' => 'Call stack', 'jump' => 'View call stack',
+            'no_frames' => 'No calls recorded.', 'internal_call' => 'Internal call',
+            'server_error' => 'Internal Server Error', 'unavailable' => 'Service Unavailable',
+        ],
+    ];
+
+    public static function Response(
+        \Throwable $Error,
+        Request $Request,
+        string $Environment,
+        string $Locale = 'fr',
+        ?TranslatorInterface $Translator = null,
+        ?Response $Original = null,
+        ?Environment $Templates = null,
+    ): ?Response {
         $Debug = $_SERVER['APP_DEBUG'] ?? $_ENV['APP_DEBUG'] ?? getenv('APP_DEBUG');
+        $Status = $Original?->StatusCode ?? ($Error instanceof HttpException ? $Error->StatusCode : 500);
+        $OriginalType = $Original?->Header('content-type');
         if (!Access::Allowed($Request, $Environment) || ($Debug !== false && $Debug !== null
             && filter_var($Debug, FILTER_VALIDATE_BOOLEAN, FILTER_NULL_ON_FAILURE) !== true)
-            || $Error instanceof HttpException && $Error->StatusCode < 500) { return null; }
-        $Recorder = new Recorder();
-        $Recorder->Start($Request);
-        $Recorder->Exception($Error);
-        $Details = $Recorder->Finish(new Response('', 500))['exceptions'][0];
+            || $Status < 500 || ($OriginalType !== null && strtolower(trim(explode(';', $OriginalType, 2)[0])) !== 'text/html')) {
+            return null;
+        }
+
+        $Language = strtolower(explode('-', str_replace('_', '-', $Locale), 2)[0]) === 'fr' ? 'fr' : 'en';
+        $Labels = self::Labels[$Language];
+        $Caption = $Status === 503 ? $Labels['unavailable'] : $Labels['server_error'];
+        $Policy = "default-src 'none'; base-uri 'none'; frame-ancestors 'none'";
         try {
-            $Templates = new Environment(new FilesystemLoader(dirname(__DIR__) . '/templates'));
-            $Body = $Templates->Render('error.odyssey', ['error' => $Details]);
+            // Only a fixed public message is looked up. Exception messages and their parameters can contain private data.
+            $Message = new TranslatableMessage(
+                $Status === 503 ? 'ender.http.service_unavailable' : 'ender.http.internal_server_error', [], $Caption, 'http',
+            );
+            try { $Caption = $Message->Render($Translator, $Locale); } catch (\Throwable) { /* Keep the localized fallback. */ }
+            $Nonce = bin2hex(random_bytes(16));
+            $Templates ??= new Environment(new FilesystemLoader(dirname(__DIR__) . '/Templates'));
+            $Details = Recorder::ExceptionDetails($Error);
+            $Body = $Templates->Render('error.odyssey', [
+                'lang' => $Language, 'labels' => $Labels, 'status' => $Status, 'caption' => $Caption,
+                'nonce' => $Nonce, 'error' => $Details, 'frame_count' => count($Details['trace']),
+            ]);
             $Type = 'text/html; charset=UTF-8';
+            $Policy .= "; style-src 'self' 'nonce-$Nonce'";
         } catch (\Throwable) {
-            $Body = $Details['class'] . ' at ' . $Details['file'] . ':' . $Details['line'];
+            $Body = "HTTP $Status — " . ($Status === 503 ? $Labels['unavailable'] : $Labels['server_error']);
             $Type = 'text/plain; charset=UTF-8';
         }
-        return new Response($Request->Method === 'HEAD' ? '' : $Body, $Error instanceof HttpException ? $Error->StatusCode : 500,
-            ['content-type' => $Type, 'cache-control' => 'private, no-store', 'x-content-type-options' => 'nosniff',
-                'content-security-policy' => "default-src 'none'; style-src 'self'; base-uri 'none'; frame-ancestors 'none'",
-                'x-ender-development-error' => '1']);
+
+        $Headers = [
+            'content-type' => $Type, 'content-language' => $Language, 'cache-control' => 'private, no-store',
+            'x-content-type-options' => 'nosniff', 'referrer-policy' => 'no-referrer',
+            'content-security-policy' => $Policy, 'x-ender-development-error' => '1',
+        ];
+        // Keep retry instructions, while discarding metadata that described the replaced body.
+        $RetryAfter = $Original?->Header('retry-after');
+        if ($RetryAfter === null && $Error instanceof HttpException) {
+            $RetryAfter = array_change_key_case($Error->Headers)['retry-after'] ?? null;
+        }
+        if ($RetryAfter !== null) { $Headers['retry-after'] = $RetryAfter; }
+        $Response = new Response(strtoupper($Request->Method) === 'HEAD' ? '' : $Body, $Status, $Headers);
+        if ($Original !== null) { $Response->Cookies = $Original->Cookies; }
+        return $Response;
     }
 
     /** Wrap an HTTP entry point to display warnings and uncaught startup failures locally. */

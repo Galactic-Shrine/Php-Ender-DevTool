@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Циљ увоза профила већ постоји.</text>
+  <text key="ender.storage.profile_history_changed">Историја профила се променила док се читала.</text>
+  <text key="ender.storage.profile_stream_exists">Профилни ток већ постоји.</text>
+  <text key="ender.storage.profile_revision_conflict">Промењена је ревизија профила.</text>
+  <text key="ender.devtool.export_destination_invalid">Профилисање извоза захтева нову, писану дестинацију.</text>
+  <text key="ender.devtool.export_incomplete">Профилисање извоза је непотпуно. задржати изворне податке.</text>
+  <text key="ender.devtool.export_source_missing">Нема профилисаних података за извоз.</text>
+  <text key="ender.devtool.import_verification_failed">Немогуће је проверити увозене профилне податке. задржати изворне податке.</text>
+  <text key="ender.devtool.path_invalid">Пут за развој панела је невалидан.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Идентификатор профила је немогућ или дуплиран.</text>
+  <text key="ender.devtool.profile_list_invalid">Профилни запис садржи невалидан листу.</text>
+  <text key="ender.devtool.profile_schema_invalid">Профилни запис је непотпуно или захтева конверзију.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Конфигурисано складиштење не подржава ову операцију развоја.</text>
+  <text key="ender.devtool.profile_structure_invalid">Профилни запис има невалидну структуру.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Обезбедите читави профил извоз од највише {limit} МиБ.</text>
+  <text key="ender.devtool.snapshot_incompatible">Извоз је некомпатибилан са одабраним профилом развоја.</text>
+  <text key="ender.devtool.span_status_invalid">Мерење профила има неважећи статус.</text>
+  <text key="ender.devtool.database_incompatible">Складиште профила не подржава одабрану базу података.</text>
+  <text key="ender.devtool.import_revision_invalid">Ревизија увоза профила мора бити позитивна.</text>
+  <text key="ender.devtool.profile_already_exists">Постојећи профилни запис се не може преписати.</text>
+  <text key="ender.devtool.profile_duration_invalid">Мерење профила има неважећу трајање.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Профилни запис садржи неважећи број или временски знак.</text>
+  <text key="ender.devtool.profile_text_invalid">Профилни запис садржи невалидно текстово поље.</text>
+  <text key="ender.devtool.retention_invalid">Подешавања за задржавање профила су неважећа.</text>
+  <text key="ender.devtool.storage_initialization_required">Складиштење профила мора бити иницијализовано пре употребе.</text>
+  <text key="ender.devtool.storage_layout_conflict">Складиште складиштења профила су у супротности са очекиваним распоредом.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">За складиштење профила потребна је независна операција.</text>
+  <text key="ender.devtool.stream_revision_invalid">Ревизија сачувана профила је неважећа.</text>
+</translations>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Целта за внос на профила вече съществува.</text>
+  <text key="ender.storage.profile_history_changed">Историята на профила се е променила, докато е била четена.</text>
+  <text key="ender.storage.profile_stream_exists">Профилният поток вече съществува.</text>
+  <text key="ender.storage.profile_revision_conflict">Прегледът на профила се промени.</text>
+  <text key="ender.devtool.export_destination_invalid">Експортът за профилиране изисква нова, подразбираща се дестинация.</text>
+  <text key="ender.devtool.export_incomplete">Експортът на профилите е непълен. Запазете изходните данни.</text>
+  <text key="ender.devtool.export_source_missing">Няма данни за профилиране за износ.</text>
+  <text key="ender.devtool.import_verification_failed">Внесените данни за профилирането не могат да бъдат проверени.</text>
+  <text key="ender.devtool.path_invalid">Пътят на панела за развитие е невалиден.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Идентификационен код на профилния запис е невалиден или дублиран.</text>
+  <text key="ender.devtool.profile_list_invalid">Профилният запис съдържа невалиден списък.</text>
+  <text key="ender.devtool.profile_schema_invalid">Профилният запис е непълен или изисква преобразуване.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Конфигурираното съхранение не подкрепя тази операция за развитие.</text>
+  <text key="ender.devtool.profile_structure_invalid">Профилният запис има невалидна структура.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Представете възможност за четене на профила износ на най-много {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Износът е несъвместим с избрания профил на развитие.</text>
+  <text key="ender.devtool.span_status_invalid">Профилирането има невалиден статус.</text>
+  <text key="ender.devtool.database_incompatible">Складът за профилиране не поддържа избраната база данни.</text>
+  <text key="ender.devtool.import_revision_invalid">Внесеният преглед на профилирането трябва да бъде положителен.</text>
+  <text key="ender.devtool.profile_already_exists">Съществуващото профилно досие не може да бъде презаписано.</text>
+  <text key="ender.devtool.profile_duration_invalid">Профилирането има невалидна продължителност.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Профилният запис съдържа невалиден брой или час.</text>
+  <text key="ender.devtool.profile_text_invalid">Профилният запис съдържа невалидно текстово поле.</text>
+  <text key="ender.devtool.retention_invalid">Настройките за запазване на профила са невалидни.</text>
+  <text key="ender.devtool.storage_initialization_required">Складът за профилиране трябва да бъде инициализиран преди употреба.</text>
+  <text key="ender.devtool.storage_layout_conflict">Оформлението за съхранение на профилите е в противоречие с очакваното оформление.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Складът за изпитване изисква независима операция.</text>
+  <text key="ender.devtool.stream_revision_invalid">Прегледът на записания профил е невалиден.</text>
+</translations>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ml" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>ഇപ്പോൾ പ്രൊഫൈൽ ഉൽപ്പന്ന ലക്ഷ്യങ്ങൾ ഉണ്ടായിരിക്കുന്നു.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>പ്രൊഫൈൽ ചരിത്രം വായിക്കുമ്പോൾ മാറുന്നു.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>പ്രൊഫൈൽ റൂം ഇപ്പോൾ ഉണ്ടാകുന്നു.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>പ്രൊഫൈൽ പ്രൊഫൈൽ പ്രൊഫൈൽ മാറ്റി.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>പ്രൊഫഷണൽ വിതരണം ഒരു പുതിയ, എഴുതാൻ കഴിവുള്ള ലക്ഷ്യം ആവശ്യമാണ്.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>പ്രൊഫഷണൽ എക്സ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>ഉയർന്ന ഡാറ്റ ഫലങ്ങൾ ഇല്ല.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>പ്രൊഫൈലിംഗ് ഡാറ്റ നിരീക്ഷിക്കാനാവില്ല.源 ഡാറ്റ സംരക്ഷിക്കുക.</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>വികസന പാൽ പാർട്ടി അവിശ്വസനീയമാണ്.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>ഒരു പ്രൊഫഷണൽ ഡയറ്റർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>ഒരു പ്രൊഫഷണൽ രേഖ ഒരു അവിശ്വസനീയമായ ലിസ്റ്റ് ഉണ്ട്.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>പ്രൊഫൈലിംഗ് രേഖ പൂർണ്ണമല്ല അല്ലെങ്കിൽ മാറ്റം ആവശ്യമാണ്.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>ഈ വികസന പ്രവർത്തനത്തിന് സഹായകമാകുന്നില്ല.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>ഒരു പ്രൊഫഷണൽ രേഖ ഒരു അവിശ്വസനീയമായ ഘടകമാണ്.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>ഏറ്റവും കൂടുതൽ {limit} MiB വരെ വായിക്കാവുന്ന പ്രൊഫൈൽ വിതരണം നൽകുക.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>ഉയർന്ന ഉയർന്ന പ്രൊഫൈലുമായി ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്നു.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>ഒരു പ്രൊഫഷണൽ ഉയർന്ന നിലവിൽ അവിശ്വസനീയമായ നിലവിലുള്ളതാണ്.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>പ്രൊഫൈലിംഗ് ഓർഡർ തിരഞ്ഞെടുക്കുന്ന ഡാറ്റാബേറ്റിനെ പിന്തുടരുകയില്ല.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>ഉൽപ്പന്ന പ്രൊഫൈലിംഗ് പരിശോധന ശക്തമായിരിക്കണം.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>നിലവിൽ ഒരു പ്രൊഫഷണൽ ഓർഡർ അപ്ഷൻ ചെയ്യാൻ കഴിയില്ല.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>ഒരു പ്രൊഫഷണൽ മാർഗ്ഗത്തിൽ ഒരു നിരോധന കാലാവധി ഉണ്ട്.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>ഒരു പ്രൊഫൈലിംഗ് ഓർഡർ ഒരു അവിശ്വസനീയമായ հաշվետվություն അല്ലെങ്കിൽ മണിക്കൂറുകൾ ഉൾപ്പെടുന്നു.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>ഒരു പ്രൊഫഷണൽ ഫേസ്ബുക്ക് ഒരു അവിശ്വസനീയ ടെക്സ്ട്രേൽ ഫേസ്ബുക്ക് ഫേസ്ബുക്ക് ഫേസ്ബുക്ക്.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>പ്രൊഫൈലിംഗ് സംരക്ഷണ പരിഹാരം അവിശ്വസനീയമാണ്.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>ഉപയോഗിക്കുന്നതിന് മുമ്പ് പ്രൊഫഷണൽ സംരക്ഷണം ആരംഭിക്കേണ്ടതാണ്.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>പ്രൊഫൈലിംഗ് സ്റ്റോറിംഗ് ലെയിം പ്രതീക്ഷിച്ച ലെയിം തമ്മിൽ തമ്മിലുള്ള പ്രശ് നങ്ങളാണ്.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>പ്രൊഫൈലേഷൻ ഓപ്പറേഷൻ ഒരു സ്വതന്ത്ര ഓപ്പറേഷൻ ആവശ്യമാണ്.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>സംരക്ഷിച്ച പ്രൊഫഷണൽ പരിശോധന അവിശ്വസനീയമാണ്.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">The profile import target ya na-enye.</text>
+  <text key="ender.storage.profile_history_changed">The profile history gburugburu ya na-akpọ.</text>
+  <text key="ender.storage.profile_stream_exists">The profile stream ya na-enye.</text>
+  <text key="ender.storage.profile_revision_conflict">The profile stream review na-akpali.</text>
+  <text key="ender.devtool.export_destination_invalid">Ọ bụrụ na ị na-ekwu na-ekwu, ị na-ekwu na-ekwu na-ekwu na-ekwu na-ekwu.</text>
+  <text key="ender.devtool.export_incomplete">The profileing export is incomplete. N&#x27;ihi na ihe ndị na-ekwu data.</text>
+  <text key="ender.devtool.export_source_missing">Ọ bụrụ na ị na-ekwu ọ bụla na-ekwu ọ bụla na-ekwu ọ bụla.</text>
+  <text key="ender.devtool.import_verification_failed">The impored profile data could not be verified. N&#x27;ihi na ihe ndị na-ekwu data.</text>
+  <text key="ender.devtool.profile_identifier_invalid">A profile record identifier bụ invalid ma ọ bụ duplicate.</text>
+  <text key="ender.devtool.profile_list_invalid">Ọzọkwa, a profile record nwere a invalid list.</text>
+  <text key="ender.devtool.profile_schema_invalid">The profile record is incomplete or requires convergence.</text>
+  <text key="ender.devtool.profile_storage_incompatible">The configured storage na-agba ọsọ na-agba ọsọ na-agba ọsọ na-agba ọsọ.</text>
+  <text key="ender.devtool.profile_structure_invalid">N&#x27;ihi na a profile record nwere a invalid structure.</text>
+  <text key="ender.devtool.span_status_invalid">N&#x27;ihi na a na-ekwu a na-ekwu a na-ekwu a na-ekwu.</text>
+  <text key="ender.devtool.database_incompatible">The profile storage na-akpọ na-akpọ na-akpọ na-akpọ na-akpọ na database.</text>
+  <text key="ender.devtool.import_revision_invalid">Ọ bụrụ na ị na-ekwu a na-ekwu a na-ekwu a na-ekwu a na-ekwu a na-ekwu.</text>
+  <text key="ender.devtool.profile_already_exists">Ọ bụrụ na ị na-ekwu a na-ekwu a na-ekwu a na-ekwu a na-ekwu a na-ekwu a na-ekwu a na-ekwu a.</text>
+  <text key="ender.devtool.profile_duration_invalid">N&#x27;ihi na a na-ekwu a na-ekwu a na-ekwu a na-ekwu.</text>
+  <text key="ender.devtool.profile_numbers_invalid">A profile record na-enye a invalid count or timestamp.</text>
+  <text key="ender.devtool.profile_text_invalid">A profile record na-enye a invalid text field.</text>
+  <text key="ender.devtool.retention_invalid">N&#x27;ihi na ọ bụ na-ekwu na-ekwu na-ekwu na-ekwu na-ekwu.</text>
+  <text key="ender.devtool.storage_initialization_required">The profile storage must be initialized before use. - N&#x27;ihi na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ.</text>
+  <text key="ender.devtool.storage_layout_conflict">The profiling storage layout na-ekwu na-ekwu layout.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profiling na-agụnyere na-agụnyere na-agụnyere na-agụnyere.</text>
+  <text key="ender.devtool.stream_revision_invalid">The na-ekwu na-ekwu na-ekwu na-ekwu na-ekwu na-ekwu na-ekwu.</text>
+</translations>

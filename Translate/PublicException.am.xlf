@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="am" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>የፕሮፕላስቲክ መተግበሪያ መተግበሪያ መተግበሪያ መተግበሪያ መተግበሪያ ማግኘት ነው.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>ልክ ልክ ልክ ልክ ልክ ልክ ልክ ልክ ልክ ልክ ልክ ልክ ልክ ልክ ልክ ልክ</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>የፕላስቲክ ስሪት አሁን ነው.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>የፕላስቲክ ስሪት ልምምድ ይሆናል.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>የፕሮፕላስቲክ መተግበሪያ አንድ አዲስ, የተመሠረተ ምንድን ያስፈልጋል.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>የፕሮፕላስቲክ መተግበሪያ አግኝቷል. ፎቶን መረጃ ያካትታል.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>የቴክኖሎጂ ማረጋገጫ ማረጋገጫ ማረጋገጫ አይችልም.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>የተቀበቀ የሞክሮ መረጃ ማረጋገጫ አይችልም. የሞክሮ መረጃ ማረጋገጫ ይችላሉ.</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>የንግድ ፓነል ንድፍ ንድፍ ንድፍ ንድፍ ንድፍ ንድፍ ንድፍ</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>የሞክሮ መለያ መለያ መለያ መለያ መለያ መለያ መለያ መለያ መለያ መለያ መለያ መለያ መለያ መለያ መለያ መለያ መለያ</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>አንድ የፕላስቲክ መውሰድ አንድ አግኝቷል መውሰድ ያካትታል.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>የፕሮፕላስቲክ መውሰድ አይችልም ወይም መውሰድ ያስፈልጋል.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች የሙከራ መሣሪያዎች.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>የኮምፒውተር ፎቶዎች አንድ ጥቅል ፎቶዎች ያካትታል.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>ከ {limit} MiB ውስጥ የተመሠረተ የተመሠረተ የሞክሮ አቅርቦት ይሰጣል.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ ልማት የንግድ.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>የፕሮፕላስቲክ ማረጋገጫ አንድ የፈጠራ ስሜት ነው.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>የሞክሮ መሣሪያዎች የተወሰነ የሞክሮ መሣሪያዎች የሞክሮ መሣሪያዎች የሞክሮ መሣሪያዎች የሞክሮ መሣሪያዎች የሞክሮ መሣሪያዎች የሞክሮ መሣሪያዎች የሞክሮ መሣሪያዎች የሞክሮ መሣሪያዎች.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>የንግድ ልምድ ልምድ ልምድ ልምድ ልምድ ልምድ ልምድ ልምድ ልምድ ልምድ ልምድ ልምድ ልምድ ልምድ.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>አንድ የተወሰነ የፕላስቲክ ቪዲዮ ማውረድ አይችልም.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>የፕሮፕላስቲክ ማከማቻ አንድ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>አንድ የሞክሮ መለያ አግኝቷል ወይም የሞክሮ መለያ አግኝቷል.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>አንድ የፕሮፕላስቲክ መውሰድ አንድ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>የሞክሮ ማረጋገጫ ማረጋገጫ ማረጋገጫ ማረጋገጫ ማረጋገጫ አይችልም.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>የሞክሮ መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>የሞክሮ መጫወት መጫወት በሞክሮ መጫወት በሞክሮ መጫወት በሞክሮ መጫወት በሞክሮ መጫወት በሞክሮ መጫወት በሞክሮ መጫወት.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>የሞክሮ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ መሣሪያ.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ ነው.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profil importní cíl již existuje.</text>
+  <text key="ender.storage.profile_history_changed">Historie profilu se změnila, když byla přečtena.</text>
+  <text key="ender.storage.profile_stream_exists">Profil už existuje.</text>
+  <text key="ender.storage.profile_revision_conflict">Revize toku profilu se změnila.</text>
+  <text key="ender.devtool.export_destination_invalid">Profilovací export vyžaduje nové, zapisovatelné místo určení.</text>
+  <text key="ender.devtool.export_incomplete">Export profilování je neúplný, uchovávejte zdrojová data.</text>
+  <text key="ender.devtool.export_source_missing">Nejsou k dispozici žádné údaje o profilování pro export.</text>
+  <text key="ender.devtool.import_verification_failed">Importované profilovací údaje nebylo možné ověřit. Zachovat zdrojové údaje.</text>
+  <text key="ender.devtool.path_invalid">Cesta vývojového panelu je neplatná.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Identifikátor záznamu profilování je neplatný nebo duplikovaný.</text>
+  <text key="ender.devtool.profile_list_invalid">Profilovací záznam obsahuje neplatný seznam.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profilovací záznam je neúplný nebo vyžaduje konverzi.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Nakonfigurované úložiště tuto vývojovou operaci nepodporuje.</text>
+  <text key="ender.devtool.profile_structure_invalid">Profilovací záznam má neplatnou strukturu.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Uveďte čitelný export profilu maximálně {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Vývoz je neslučitelný s vybraným vývojovým profilem.</text>
+  <text key="ender.devtool.span_status_invalid">Profilovací měření má neplatný stav.</text>
+  <text key="ender.devtool.database_incompatible">Profilovací úložiště nepodporuje vybranou databázi.</text>
+  <text key="ender.devtool.import_revision_invalid">Importovaná revize profilování musí být pozitivní.</text>
+  <text key="ender.devtool.profile_already_exists">Stávající profilovací záznam nelze přepsat.</text>
+  <text key="ender.devtool.profile_duration_invalid">Profilovací měření má neplatnou dobu trvání.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Profilovací záznam obsahuje neplatné číslo nebo časové razítko.</text>
+  <text key="ender.devtool.profile_text_invalid">Profilovací záznam obsahuje neplatné textové pole.</text>
+  <text key="ender.devtool.retention_invalid">Nastavení retence profilování je neplatné.</text>
+  <text key="ender.devtool.storage_initialization_required">Profilovací úložiště musí být před použitím inicializováno.</text>
+  <text key="ender.devtool.storage_layout_conflict">Profilovací rozložení úložiště je v rozporu s očekávaným rozvržením.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profilovací úložiště vyžaduje samostatnou operaci.</text>
+  <text key="ender.devtool.stream_revision_invalid">Uložená revize profilování je neplatná.</text>
+</translations>

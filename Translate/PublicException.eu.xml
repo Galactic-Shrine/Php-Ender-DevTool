@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profila inportatzeko helburua badago lehendik ere.</text>
+  <text key="ender.storage.profile_history_changed">Profilaren historia aldatu egin zen irakurtzen ari zenean.</text>
+  <text key="ender.storage.profile_stream_exists">Profilaren korrontea badago lehendik ere.</text>
+  <text key="ender.storage.profile_revision_conflict">Profilaren korrontearen berrikuspena aldatu egin da.</text>
+  <text key="ender.devtool.export_destination_invalid">Profil-esportazioak helburu berri eta idazgarri bat eskatzen du.</text>
+  <text key="ender.devtool.export_incomplete">Profilaren esportazioa osatu gabe dago. Gorde iturburuko datuak.</text>
+  <text key="ender.devtool.export_source_missing">Ez dago esportatzeko profilik.</text>
+  <text key="ender.devtool.import_verification_failed">Ezin izan dira inportatutako profilen datuak egiaztatu. Gorde iturburuko datuak.</text>
+  <text key="ender.devtool.path_invalid">Garapen-panelaren bide-izena baliogabea da.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Profil-identifikatzaile bat ez da baliozkoa edo bikoiztua.</text>
+  <text key="ender.devtool.profile_list_invalid">Profil-erregistro batek zerrenda baliogabea dauka.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profilaren erregistroa osatu gabe dago edo bihurketa behar du.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Konfiguratutako biltegiak ez du garapen-eragiketa hau onartzen.</text>
+  <text key="ender.devtool.profile_structure_invalid">Profilaren erregistroak egitura baliogabea du.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Eman profil irakurgarri bat {limit} MiB-en gehieneko esportazioa.</text>
+  <text key="ender.devtool.snapshot_incompatible">Esportazioa ez da bateragarria hautatutako garapen-profilarekin.</text>
+  <text key="ender.devtool.span_status_invalid">Profilaren neurketak egoera baliogabea du.</text>
+  <text key="ender.devtool.database_incompatible">Profilaren biltegiak ez du hautatutako datu-basea onartzen.</text>
+  <text key="ender.devtool.import_revision_invalid">Inportatutako profilaren berrikuspena positiboa izan behar du.</text>
+  <text key="ender.devtool.profile_already_exists">Existitzen den profilaren erregistro bat ezin da gainidatzi.</text>
+  <text key="ender.devtool.profile_duration_invalid">Profilaren neurketak iraupen baliogabea du.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Profilen erregistroak baliogabeko zenbaketa edo data-zigilua dauka.</text>
+  <text key="ender.devtool.profile_text_invalid">Profil-erregistro batek baliogabeko testu-eremu bat dauka.</text>
+  <text key="ender.devtool.retention_invalid">Profila gordetzeko ezarpenak ez dira baliozkoak.</text>
+  <text key="ender.devtool.storage_initialization_required">Profilaren biltegia hasieratu egin behar da erabili aurretik.</text>
+  <text key="ender.devtool.storage_layout_conflict">Biltegiratze-diseinuaren profila espero zen diseinuarekin gatazkan dago.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Biltegia profilizatzeak eragiketa independente bat eskatzen du.</text>
+  <text key="ender.devtool.stream_revision_invalid">Gordetako profilaren berrikuspena ez da baliozkoa.</text>
+</translations>

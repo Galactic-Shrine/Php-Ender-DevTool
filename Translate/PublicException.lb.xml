@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">D&#x27;Profil-Import-Ziel ass elo existéiert.</text>
+  <text key="ender.storage.profile_history_changed">D&#x27;Profilgeschichte gëtt während d&#x27;Verléierung verändert.</text>
+  <text key="ender.storage.profile_stream_exists">Den Profil Stream existéiert.</text>
+  <text key="ender.storage.profile_revision_conflict">De Profil-Stream Revision huet geändert.</text>
+  <text key="ender.devtool.export_destination_invalid">D&#x27;Profiling Export erfordert eng neu, geschriwwen Destinatioun.</text>
+  <text key="ender.devtool.export_incomplete">D&#x27;Profiling Export ass onvoll. behalten d&#x27;Quelldaten.</text>
+  <text key="ender.devtool.export_source_missing">Et handelt sech ëm zwéi Stären, déi no beienee ginn.</text>
+  <text key="ender.devtool.import_verification_failed">D&#x27;Importéiert Profilingdaten konnten net verifizéiert ginn. de Quelldaten behalten.</text>
+  <text key="ender.devtool.path_invalid">D&#x27;Entwécklungspaneel Path ass invalid.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Et gëtt e Profilregister identifizéiert oder duplikéiert.</text>
+  <text key="ender.devtool.profile_list_invalid">Et gëtt e profiléiert Rekord enthält eng invalid List.</text>
+  <text key="ender.devtool.profile_schema_invalid">D&#x27;Profiling-Register ass onvoll oder braucht Konversioun.</text>
+  <text key="ender.devtool.profile_storage_incompatible">D&#x27;Konfiguréiert Storage unterstützt dës Entwécklung Operatioun nicht.</text>
+  <text key="ender.devtool.profile_structure_invalid">De Profil huet eng invalid Struktur.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Et ass eng leesbar Profil-Export vun bis zu {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">De Export ass incompatibel mat dem ausgewählten Entwécklungsprofil.</text>
+  <text key="ender.devtool.span_status_invalid">Et huet e Profil mat engem invalid Status.</text>
+  <text key="ender.devtool.database_incompatible">D&#x27;Profiling-Speicher ass déi ausgewählte Databasen nicht unterstützt.</text>
+  <text key="ender.devtool.import_revision_invalid">D&#x27;Import Profil Revision muss positiv sinn.</text>
+  <text key="ender.devtool.profile_already_exists">Déi existent Profil kann net überschriwwen ginn.</text>
+  <text key="ender.devtool.profile_duration_invalid">D&#x27;Profilmessung huet eng invalid Dauer.</text>
+  <text key="ender.devtool.profile_numbers_invalid">A Profilrekord enthält eng invalid Nummer oder Timestamp.</text>
+  <text key="ender.devtool.profile_text_invalid">E Profilrekord enthält e invalid Textfeld.</text>
+  <text key="ender.devtool.retention_invalid">De Profilerung Rettungsinstellungen sinn invalid.</text>
+  <text key="ender.devtool.storage_initialization_required">D&#x27;Profiléierung muss elo initialiséiert ginn.</text>
+  <text key="ender.devtool.storage_layout_conflict">D&#x27;Profiling Storage-Layout huet d&#x27;Vollstreck mat der geplanten Layout.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profiling Storage erfordert e autonome Operatioun.</text>
+  <text key="ender.devtool.stream_revision_invalid">D&#x27;Revisioun vum Profil ass invalid.</text>
+</translations>

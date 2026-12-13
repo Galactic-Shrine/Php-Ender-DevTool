@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Amin&#x27;izao fotoana izao dia efa misy ny tanjona fivarotana.</text>
+  <text key="ender.storage.profile_history_changed">Ny tantara ny profily dia niova rehefa nanoratra azy.</text>
+  <text key="ender.storage.profile_stream_exists">Amin&#x27;izao fotoana izao dia misy ny profil stream.</text>
+  <text key="ender.storage.profile_revision_conflict">Nandritra izany fotoana izany, niova ny famerenana ny profil stream.</text>
+  <text key="ender.devtool.export_destination_invalid">Ny fametrahana ny fametrahana dia mila ny tanjona vaovao, manoratra.</text>
+  <text key="ender.devtool.export_incomplete">Ny fametrahana ny fametrahana dia tsy manam-pahaizana. ny antontan-taratasy fametrahana ny antontan-taratasy.</text>
+  <text key="ender.devtool.export_source_missing">Tsy misy ny angon-drakitra ho an&#x27;ny fivarotana.</text>
+  <text key="ender.devtool.import_verification_failed">Ny angon-drakitra voatahiry dia tsy azo antoka. ny angon-drakitra voatahiry.</text>
+  <text key="ender.devtool.path_invalid">Ny lalana fananganana dia tsy misy.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Ny famantarana ny rakitra dia tsy azo atao na mifanohitra.</text>
+  <text key="ender.devtool.profile_list_invalid">Ny rakitra profiling dia ahitana taratasy tsy azo atao.</text>
+  <text key="ender.devtool.profile_schema_invalid">Ny rakitra profiling dia tsy feno na mila famerenana.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Ny fametrahana ny fametrahana dia tsy manampy izany fandrosoana izany.</text>
+  <text key="ender.devtool.profile_structure_invalid">Ny rakitra profiling dia manana ny rakitra tsy mety.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Manome ny fametrahana ny fametrahana profil amin&#x27;ny ankamaroan&#x27;ny {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Ny fivarotana dia tsy mifanaraka amin&#x27;ny endriky ny fampandrosoana nomena.</text>
+  <text key="ender.devtool.span_status_invalid">Ny fametrahana ny profily dia manana ny toe-javatra tsy misy fahazoan-dalana.</text>
+  <text key="ender.devtool.database_incompatible">Ny fametrahana ny profiling dia tsy manampy ny angon-drakitra voafidy.</text>
+  <text key="ender.devtool.import_revision_invalid">Ny fanavaozana ny profiling nalefan&#x27;ny fivarotana dia tokony ho tsara.</text>
+  <text key="ender.devtool.profile_already_exists">Ny rakitra profiling voafaritra dia tsy azo voafetra.</text>
+  <text key="ender.devtool.profile_duration_invalid">Ny fametrahana ny profily dia manana fotoana tsy misy fahazoan-dalana.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Ny rakitra profiling dia ahitana ny fahazoan-dalana na ny tahirin-javatra.</text>
+  <text key="ender.devtool.profile_text_invalid">Ny rakitra profiling dia ahitana bokotra tsy misy teny.</text>
+  <text key="ender.devtool.retention_invalid">Ny fametrahana ny fametrahana ny profiling dia tsy azo atao.</text>
+  <text key="ender.devtool.storage_initialization_required">Ny fametrahana ny fametrahana dia tokony ho voalohany alohan&#x27;ny fampiasana.</text>
+  <text key="ender.devtool.storage_layout_conflict">Ny fametrahana ny fametrahana ny fametrahana dia mifanohitra amin&#x27;ny fametrahana tahirin-kevitra.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Ny fametrahana ny fametrahana dia mila fiantraikany manokana.</text>
+  <text key="ender.devtool.stream_revision_invalid">Ny famerenana ny profiling dia tsy azo atao.</text>
+</translations>

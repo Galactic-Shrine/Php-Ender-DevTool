@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profilimportmålet finns redan.</text>
+  <text key="ender.storage.profile_history_changed">Profilhistorien förändrades medan den lästes.</text>
+  <text key="ender.storage.profile_stream_exists">Profilströmmen finns redan.</text>
+  <text key="ender.storage.profile_revision_conflict">Profilströmsrevideringen har förändrats.</text>
+  <text key="ender.devtool.export_destination_invalid">Profileringsexporten kräver ett nytt, skrivbart resmål.</text>
+  <text key="ender.devtool.export_incomplete">Profileringsexporten är ofullständig. Behåll källdata.</text>
+  <text key="ender.devtool.export_source_missing">Det finns inga profileringsdata att exportera.</text>
+  <text key="ender.devtool.import_verification_failed">De importerade profileringsuppgifterna kunde inte verifieras. Behåll källdata.</text>
+  <text key="ender.devtool.path_invalid">Utvecklingspanelen är ogiltig.</text>
+  <text key="ender.devtool.profile_identifier_invalid">En profilering rekordidentifierare är ogiltig eller duplicerad.</text>
+  <text key="ender.devtool.profile_list_invalid">En profilering post innehåller en ogiltig lista.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profileringsposten är ofullständig eller kräver omvandling.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Den konfigurerade lagringen stöder inte denna utvecklingsverksamhet.</text>
+  <text key="ender.devtool.profile_structure_invalid">En profilering rekord har en ogiltig struktur.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Ge en läsbar profilexport av högst {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Exporten är oförenlig med den valda utvecklingsprofilen.</text>
+  <text key="ender.devtool.span_status_invalid">En profileringsmätning har en ogiltig status.</text>
+  <text key="ender.devtool.database_incompatible">Profillagringen stöder inte den valda databasen.</text>
+  <text key="ender.devtool.import_revision_invalid">Den importerade profilrevideringen måste vara positiv.</text>
+  <text key="ender.devtool.profile_already_exists">Ett befintligt profileringsrekord kan inte skrivas över.</text>
+  <text key="ender.devtool.profile_duration_invalid">En profilering mätning har en ogiltig varaktighet.</text>
+  <text key="ender.devtool.profile_numbers_invalid">En profilering rekord innehåller ett ogiltigt räkning eller tidsstämpel.</text>
+  <text key="ender.devtool.profile_text_invalid">En profilering post innehåller ett ogiltigt textfält.</text>
+  <text key="ender.devtool.retention_invalid">De profilerande lagringsinställningarna är ogiltiga.</text>
+  <text key="ender.devtool.storage_initialization_required">Profileringsförvaringen måste inledas före användning.</text>
+  <text key="ender.devtool.storage_layout_conflict">Den profilering lagring layout konflikter med den förväntade layouten.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profilering av lagring kräver en oberoende operation.</text>
+  <text key="ender.devtool.stream_revision_invalid">Den sparade profileringsrevideringen är ogiltig.</text>
+</translations>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">الهدف الخاص بالاستيراد موجود بالفعل.</text>
+  <text key="ender.storage.profile_history_changed">تغيّر تاريخ الملامح بينما كان يتم قراءته</text>
+  <text key="ender.storage.profile_stream_exists">مجرى التحليل موجود بالفعل.</text>
+  <text key="ender.storage.profile_revision_conflict">تغيرت عملية تنقيح المسار</text>
+  <text key="ender.devtool.export_destination_invalid">إن تصدير التنميط يتطلب مقصدا جديدا وقابلا للكتابة.</text>
+  <text key="ender.devtool.export_incomplete">إن تصدير التنميط غير مكتمل، والاحتفاظ ببيانات المصدر.</text>
+  <text key="ender.devtool.export_source_missing">ولا توجد بيانات لتحديد خصائص التصدير.</text>
+  <text key="ender.devtool.import_verification_failed">ولا يمكن التحقق من بيانات التنميط المستوردة، والاحتفاظ ببيانات المصدر.</text>
+  <text key="ender.devtool.path_invalid">إن مسار فريق التنمية غير صحيح.</text>
+  <text key="ender.devtool.profile_identifier_invalid">أي مُحدّد سجلِ تَنْميطُ غير صحيحُ أَو مُزدوجُ.</text>
+  <text key="ender.devtool.profile_list_invalid">سجل التنميط يحتوي على قائمة باطلة</text>
+  <text key="ender.devtool.profile_schema_invalid">سجل التنميط غير مكتمل أو يتطلب التحويل</text>
+  <text key="ender.devtool.profile_storage_incompatible">والتخزين المزوّد لا يدعم عملية التنمية هذه.</text>
+  <text key="ender.devtool.profile_structure_invalid">سجل التنميط له هيكل غير صحيح</text>
+  <text key="ender.devtool.snapshot_file_invalid">قدّم ملف بيانات تشخيص مُصدّرًا قابلًا للقراءة لا يتجاوز حجمه {limit} ميغابايت ثنائية.</text>
+  <text key="ender.devtool.snapshot_incompatible">فالتصدير لا يتفق مع الصورة الإنمائية المختارة.</text>
+  <text key="ender.devtool.span_status_invalid">قياس التنميط له حالة غير صحيحة.</text>
+  <text key="ender.devtool.database_incompatible">وخزن التنميط لا يدعم قاعدة البيانات المختارة.</text>
+  <text key="ender.devtool.import_revision_invalid">ويجب أن يكون تنقيح التنميط المستورد إيجابياً.</text>
+  <text key="ender.devtool.profile_already_exists">لا يمكن أن يكون سجل التنميط الحالي مفرطاً في الكتابة.</text>
+  <text key="ender.devtool.profile_duration_invalid">قياس التنميط له مدة غير صحيحة</text>
+  <text key="ender.devtool.profile_numbers_invalid">سجل التنميط يحتوي على عدد غير صحيح أو مصباح.</text>
+  <text key="ender.devtool.profile_text_invalid">سجل التنميط يحتوي على حقل نص غير صحيح</text>
+  <text key="ender.devtool.retention_invalid">وضعيات الإحتفاظ بالتنميط باطلة</text>
+  <text key="ender.devtool.storage_initialization_required">ويجب أن يُستهل تخزين التنميط قبل استخدامه.</text>
+  <text key="ender.devtool.storage_layout_conflict">تخطيط تخزين التنميط يتعارض مع المخطط المتوقع.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">ويقتضي التخزين عملية مستقلة.</text>
+  <text key="ender.devtool.stream_revision_invalid">تنقيح التنميط المنقذ غير صحيح</text>
+</translations>

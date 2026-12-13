@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Mae&#x27;r profil yn cael ei ddefnyddio i&#x27;r cwsmeriaid.</text>
+  <text key="ender.storage.profile_history_changed">Mae&#x27;r profi profi yn cael ei breidd yn ôl i&#x27;n cael ei breidd.</text>
+  <text key="ender.storage.profile_stream_exists">Mae&#x27;r profi yn cael ei ddefnyddio.</text>
+  <text key="ender.storage.profile_revision_conflict">Mae&#x27;r profil stream yn cael ei breidd.</text>
+  <text key="ender.devtool.export_destination_invalid">Mae&#x27;r profiol yn cael ei wneud yn cael ei wneud yn y newydd, yn cael ei wneud yn cael ei wneud yn y newydd.</text>
+  <text key="ender.devtool.export_incomplete">Mae&#x27;r profiliad o&#x27;r exfoliad yn unfaith. Mae&#x27;r data o&#x27;r cwsmeriaid.</text>
+  <text key="ender.devtool.export_source_missing">Mae&#x27;r data profiol yn cael ei ddefnyddio ar y eksporte.</text>
+  <text key="ender.devtool.import_verification_failed">Mae&#x27;r data o profiliadau yn cael ei wneud yn cael ei ffeil. Mae&#x27;r data&#x27;r cwsmeriaid yn cael ei ffeil.</text>
+  <text key="ender.devtool.path_invalid">Mae&#x27;r pŵer pŵer deunydd yn defnyddiol.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Mae&#x27;r profiol a&#x27;r profiol yn defnydd o defnydd o defnydd o defnydd o defnydd.</text>
+  <text key="ender.devtool.profile_list_invalid">Mae&#x27;r profiol yn cynnwys un llist yn defnyddiol.</text>
+  <text key="ender.devtool.profile_schema_invalid">Mae&#x27;r profiil yn unfaith neu mae&#x27;n cael ei ddefnyddio.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Mae&#x27;r cwsmeriaid yn cael ei support this development operation.</text>
+  <text key="ender.devtool.profile_structure_invalid">Mae&#x27;r profiil yn cael ei wneud yn defnyddir.</text>
+  <text key="ender.devtool.snapshot_incompatible">Mae&#x27;r cynhyrchion yn uncompatible gyda&#x27;r profili o&#x27;r cynhyrchion.</text>
+  <text key="ender.devtool.span_status_invalid">Mae&#x27;r profiil yn cael eu gwneuthurwr gwneuthurwr.</text>
+  <text key="ender.devtool.database_incompatible">Mae&#x27;r profiol yn cael ei gynhyrchu ar gyfer y databasu yn cael ei gynhyrchu.</text>
+  <text key="ender.devtool.import_revision_invalid">Mae&#x27;r cynnyrch profil yn cael eu cynnyrch yn cael eu cynnyrch yn cael eu cynnyrch.</text>
+  <text key="ender.devtool.profile_already_exists">Ymchwiliad profiil yn cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei cael ei</text>
+  <text key="ender.devtool.profile_duration_invalid">Mae&#x27;r profiil yn cael eu gwneuthurwr gwneuthurwr.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Mae&#x27;r profiol yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn ôl.</text>
+  <text key="ender.devtool.profile_text_invalid">Mae&#x27;r profiol yn cael ei ddefnyddio yn y ffeil text neu defnyddir.</text>
+  <text key="ender.devtool.retention_invalid">Mae&#x27;r cwsmeriaid y profiliadau yn cael ei ddefnyddio.</text>
+  <text key="ender.devtool.storage_initialization_required">Mae&#x27;r profiol yn cael ei wneud yn ynitial yn cael ei ddefnyddio.</text>
+  <text key="ender.devtool.storage_layout_conflict">Mae&#x27;r profiol a&#x27;r argyfan argyfan yn cael eu flaw gyda&#x27;r argyfan argyfan argyfan.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Mae&#x27;r profiliadau yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud.</text>
+  <text key="ender.devtool.stream_revision_invalid">Mae&#x27;r rheoli profiliad yn cael ei ddefnyddio.</text>
+</translations>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">პროექტის გამოცდილება, პროექტის გამოცდილება, პროექტის გამოცდილება, პროექტის გამოცდილება</text>
+  <text key="ender.storage.profile_history_changed">პროფესიული განცხადებები ცნობილია, როდესაც ის გაკეთებული იყო.</text>
+  <text key="ender.storage.profile_stream_exists">პროფესიული ტრანსპორტის გამოცდილება ახლა არსებობს.</text>
+  <text key="ender.storage.profile_revision_conflict">პროფესიული ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური</text>
+  <text key="ender.devtool.export_destination_invalid">პროექტის გამოცდილება საჭიროა ახალი, წერილიური მოწყობილობები.</text>
+  <text key="ender.devtool.export_incomplete">პროფესიული განცხადებები არ არის უსაფრთხო. შეგიძლიათ გააკეთოთ ფუნქციონირებული ინფორმაცია.</text>
+  <text key="ender.devtool.export_source_missing">არ არსებობს რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაცია.</text>
+  <text key="ender.devtool.import_verification_failed">არ შეგიძლიათ გააკეთოთ შემდეგი ინფორმაცია. შეგიძლიათ გააკეთოთ შემდეგი ინფორმაცია.</text>
+  <text key="ender.devtool.path_invalid">ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური ტექნოლოგიური</text>
+  <text key="ender.devtool.profile_identifier_invalid">პროფესიული რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაცია.</text>
+  <text key="ender.devtool.profile_list_invalid">A profile record contains an invalid list (რუსთავი რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაცია)</text>
+  <text key="ender.devtool.profile_schema_invalid">პროფესიული რეგისტრაცია არასოდეს გაკეთებული ან საჭიროა გადაწყვეტილება.</text>
+  <text key="ender.devtool.profile_storage_incompatible">შექმნილი საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო</text>
+  <text key="ender.devtool.profile_structure_invalid">პროფესიული რეგისტრაციის რეგისტრაციის გარეშე არ არის შეცდომის სისტემა.</text>
+  <text key="ender.devtool.snapshot_incompatible">გამოგზავნილია: 16 May 2018, 14:44 #517417 · პროფილი · პირადი მიმოწერა · ჩატი · ელფოსტა</text>
+  <text key="ender.devtool.span_status_invalid">პროფესიული გამოცდილება არ არის invalid status.</text>
+  <text key="ender.devtool.database_incompatible">The profile storage does not support the selected database (რუსთავი რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაცია).</text>
+  <text key="ender.devtool.import_revision_invalid">პროექტის გამოცდილება უნდა იყოს ბედნიერი.</text>
+  <text key="ender.devtool.profile_already_exists">არასოდეს შეგიძლიათ გააკეთოთ ნებისმიერ რეგისტრაციის გაკეთება.</text>
+  <text key="ender.devtool.profile_duration_invalid">პროექტის გამოცდილება არასამთავრობო სიცოცხლეა.</text>
+  <text key="ender.devtool.profile_numbers_invalid">A profiling record contains an invalid count or timestamp (რუსთავი რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაცია)</text>
+  <text key="ender.devtool.profile_text_invalid">პროფესიული რეგისტრაციის გარეშე შეგიძლიათ გააკეთოთ ცნობილი ტექნოლოგიური ფორმა.</text>
+  <text key="ender.devtool.retention_invalid">პროფესიული განხორციელების განხორციელების განხორციელება არასამთავრობო.</text>
+  <text key="ender.devtool.storage_initialization_required">პროფესიული საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საშუალებები.</text>
+  <text key="ender.devtool.storage_layout_conflict">პროფესიული საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო საფეხბურთო</text>
+  <text key="ender.devtool.storage_transaction_incompatible">პროფესიული განხორციელება საჭიროებს უნივერსიტეტის უნივერსიტეტის უნივერსიტეტის უნივერსიტეტის უნივერსიტეტის უნივერსიტეტის უნივერსიტეტის უნივერსიტეტის უნივერსიტეტის უნივერსიტეტის უნივერსიტეტის</text>
+  <text key="ender.devtool.stream_revision_invalid">გამოგზავნილია: 16 Jul, 2017 · პროფილი · პირადი მიმოწერა · ჩატი · ჩატი · ელფოსტა</text>
+</translations>

@@ -3,8 +3,8 @@ declare(strict_types=1);
 namespace GalacticShrine\Ender\DevTool\Tests;
 
 use GalacticShrine\Ender\Application\{ApiKernel, Bootstrap, ConfigurationStorage};
-use GalacticShrine\Ender\DevTool\{Access, DevToolModule, ProfileRepository, Recorder};
-use GalacticShrine\Ender\HttpFoundation\{Request, Response};
+use GalacticShrine\Ender\DevTool\{Access, DevToolModule, ProfileRepository, ProfileStorage, Recorder};
+use GalacticShrine\Ender\HttpFoundation\{HttpException, Request, Response};
 use GalacticShrine\Ender\Storage\{JsonStore, VersionedStoreInterface};
 use GalacticShrine\Ender\Storage\Exception\StorageConflictException;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -15,6 +15,7 @@ final class ProfileController
     public function Html(Request $Request, array $Parameters): Response { return new Response('<html><body>Bonjour</body></html>', 200, ['content-type' => 'text/html', 'content-length' => '45', 'etag' => 'before']); }
     public function Json(Request $Request, array $Parameters): Response { return new Response('{"ok":true}', 200, ['content-type' => 'application/json']); }
     public function Error(Request $Request, array $Parameters): Response { throw new \RuntimeException('password=private-test-secret'); }
+    public function Unavailable(Request $Request, array $Parameters): Response { throw new HttpException(503, 'private-test-secret', Headers: ['Retry-After' => '30']); }
     public function Empty(Request $Request, array $Parameters): Response { return new Response('', 304); }
 }
 final class DevToolTest extends TestCase
@@ -48,10 +49,13 @@ final class DevToolTest extends TestCase
         $Storage = $Bootstrap->Open(true);
         $Document = ['schema' => 1, 'parameters' => ['devtool' => ['enabled' => true]], 'modules' => [DevToolModule::class => ['all' => true]],
             'services' => [ProfileController::class => ['class' => ProfileController::class]], 'commands' => [], 'routes' => []];
-        foreach (['html' => ['/hello/{name}', 'Html'], 'json' => ['/json', 'Json'], 'error' => ['/error', 'Error'], 'empty' => ['/empty', 'Empty']] as $Name => [$Path, $Action]) {
+        foreach (['html' => ['/hello/{name}', 'Html'], 'json' => ['/json', 'Json'], 'error' => ['/error', 'Error'],
+            'unavailable' => ['/unavailable', 'Unavailable'], 'empty' => ['/empty', 'Empty']] as $Name => [$Path, $Action]) {
             $Document['routes'][$Name] = ['path' => $Path, 'controller' => [ProfileController::class, $Action]];
         }
         try { $Storage->Initialize(); $Storage->Store->Save('application', 0, $Document); } finally { $Storage->Close(); }
+        $Profiles = ProfileStorage::Open($Bootstrap);
+        try { $Profiles->Initialize(); } finally { $Profiles->Close(); }
         return $Bootstrap;
     }
     private function Request(string $Path, string $Method = 'GET'): Request
@@ -61,7 +65,46 @@ final class DevToolTest extends TestCase
     }
     private function Repository(Bootstrap $Bootstrap, int $Limit = 20): ProfileRepository
     {
-        return new ProfileRepository($Bootstrap->Open(...), 'devtool.' . substr(hash('sha256', 'application'), 0, 32), $Limit);
+        return new ProfileRepository(static fn () => ProfileStorage::Open($Bootstrap), ProfileStorage::Key($Bootstrap), $Limit);
+    }
+
+    public function testTypedConfigurationAndProfilerHistoryUseIndependentStores(): void
+    {
+        $_SERVER['ENDER_CONFIG_LAYOUT'] = 'tables';
+        $Bootstrap = $this->Initialize('sqlite');
+        $Database = \GalacticShrine\Ender\DoctrineDbal\ConnectionFactory::Create($Bootstrap->ConnectionParameters());
+        try { self::assertNotContains('ender_documents', $Database->createSchemaManager()->listTableNames()); } finally { $Database->close(); }
+        $Settings = $Bootstrap->Open(); $Before = $Settings->Store->Load('application'); $Settings->Close();
+        $Kernel = new ApiKernel($this->Root);
+        $Response = $Kernel->Handle($this->Request('/hello/Luna'));
+        self::assertSame(200, $Response->StatusCode);
+        self::assertStringContainsString('ender-devtool-bar', $Response->Content);
+        $Token = $Response->Header('x-devtool-token');
+        self::assertNotNull($this->Repository($Bootstrap)->Find($Token));
+        self::assertSame(200, $Kernel->Handle($this->Request('/_devtool/' . $Token))->StatusCode);
+        $Settings = $Bootstrap->Open();
+        try { self::assertSame($Before, $Settings->Store->Load('application')); } finally { $Settings->Close(); }
+    }
+    public function testNativeStorageCommandPlansImportsAndExportsWithoutOverwriting(): void
+    {
+        $Bootstrap = $this->Initialize('sqlite');
+        $Recorder = new Recorder(); $Recorder->Start($this->Request('/imported'));
+        $Profile = $Recorder->Finish(new Response('synthetic'));
+        $Snapshot = ['key' => ProfileStorage::Key($Bootstrap), 'revision' => 36, 'data' => ['profiles' => [$Profile]]];
+        $Input = $this->Root . '/legacy.json'; $Export = $this->Root . '/export.json';
+        file_put_contents($Input, json_encode($Snapshot, JSON_THROW_ON_ERROR | JSON_PRESERVE_ZERO_FRACTION));
+        $Before = hash_file('sha256', $Input);
+        $Kernel = new ApiKernel($this->Root); $Output = new \GalacticShrine\Ender\Console\Output\BufferedOutput();
+        self::assertSame(0, $Kernel->Console(['devtool:storage', '--file=' . $Input], $Output));
+        $Storage = ProfileStorage::Open($Bootstrap);
+        try { self::assertSame(0, $Storage->Store->Revision($Snapshot['key'])); } finally { $Storage->Close(); }
+        self::assertSame(0, $Kernel->Console(['devtool:storage', '--file=' . $Input, '--execute'], $Output));
+        self::assertTrue(\GalacticShrine\Ender\DevTool\ProfileData::Equivalent($Profile, $this->Repository($Bootstrap)->Find($Profile['token'])));
+        self::assertSame(0, $Kernel->Console(['devtool:storage', '--export=' . $Export], $Output));
+        self::assertTrue(\GalacticShrine\Ender\DevTool\ProfileData::Equivalent($Snapshot, json_decode(file_get_contents($Export), true, flags: JSON_THROW_ON_ERROR)));
+        self::assertSame(1, $Kernel->Console(['devtool:storage', '--file=' . $Input, '--execute'], $Output));
+        self::assertSame($Before, hash_file('sha256', $Input));
+        self::assertSame(200, $Kernel->Handle($this->Request('/_devtool/' . $Profile['token']))->StatusCode);
     }
     #[DataProvider('Backends')]
     public function testStoredProfilerToolbarRoutePrivacyAndDashboard(string $Backend): void
@@ -118,6 +161,35 @@ final class DevToolTest extends TestCase
         self::assertNull($Kernel->Handle($this->Request('/hello/Luna'))->Header('x-devtool-token'));
         self::assertSame(404, $Kernel->Handle($this->Request('/_devtool'))->StatusCode);
         self::assertSame([], $this->Repository($Bootstrap)->Recent());
+    }
+
+    public function testUnavailablePageUsesTheActiveLocaleAndKeepsTheToolbarInDevelopmentOnly(): void
+    {
+        $this->Initialize();
+        $Kernel = new ApiKernel($this->Root);
+        $French = new Request('GET', '/unavailable', ['host' => 'localhost'], Query: ['lang' => 'fr'], Attributes: ['client_ip' => '127.0.0.1']);
+        $Response = $Kernel->Handle($French);
+        self::assertSame(503, $Response->StatusCode);
+        self::assertSame('30', $Response->Header('retry-after'));
+        self::assertStringContainsString('Service indisponible', $Response->Content);
+        self::assertStringContainsString('ender-devtool-bar', $Response->Content);
+        self::assertStringContainsString('/_devtool/assets.css', $Response->Content);
+        self::assertStringNotContainsString('private-test-secret', $Response->Content);
+        $English = $Kernel->Handle($this->Request('/unavailable'));
+        self::assertSame('en', $English->Header('content-language'));
+        self::assertStringContainsString('Service Unavailable', $English->Content);
+        self::assertStringNotContainsString('Service indisponible', $English->Content);
+        $Head = $Kernel->Handle($this->Request('/unavailable', 'HEAD'));
+        self::assertSame(503, $Head->StatusCode);
+        self::assertSame('30', $Head->Header('retry-after'));
+        self::assertSame('', $Head->Content);
+        $_SERVER['APP_ENV'] = 'prod';
+        $Public = $Kernel->Handle($French);
+        self::assertSame(503, $Public->StatusCode);
+        self::assertSame('30', $Public->Header('retry-after'));
+        self::assertSame('Erreur interne du serveur', $Public->Content);
+        self::assertNull($Public->Header('x-ender-development-error'));
+        self::assertNull($Public->Header('x-devtool-token'));
     }
     public function testProfileRetentionAndConcurrentWriteRetry(): void
     {

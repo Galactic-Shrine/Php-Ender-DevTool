@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Áætlunin fyrir innleiðingar eru nú þegar til.</text>
+  <text key="ender.storage.profile_history_changed">Framtíðin breytist meðan hún var að lesa.</text>
+  <text key="ender.storage.profile_stream_exists">Profílabandið er nú þegar til.</text>
+  <text key="ender.storage.profile_revision_conflict">Áætlun um persónuleika hefur breyst.</text>
+  <text key="ender.devtool.export_destination_invalid">Til að framkvæma áætlunin þarf nýja, skrifað markmið.</text>
+  <text key="ender.devtool.export_incomplete">Hugbúnaður er ófullkomið.Hugbúnaður gögnum.</text>
+  <text key="ender.devtool.export_source_missing">Það eru engar persónulegar gögn til að útgreina.</text>
+  <text key="ender.devtool.import_verification_failed">Þessir innfangnar upplýsingar gætu ekki verið staðfest. Halda upphæðin gögnum.</text>
+  <text key="ender.devtool.path_invalid">The þróunarpanna leið er óþekkt.</text>
+  <text key="ender.devtool.profile_identifier_invalid">A profilingrekstur er óþekkt eða tvöfaldur.</text>
+  <text key="ender.devtool.profile_list_invalid">Sameinuð er að persónuleikinn hefur neikvæð lista.</text>
+  <text key="ender.devtool.profile_schema_invalid">Skrifinn er ófullkominn eða krefjast breyting.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Þannig að uppbyggð lagringin styður ekki þessa þróunarverkefni.</text>
+  <text key="ender.devtool.profile_structure_invalid">Sameinuð er að persónuleikinn hefur óþekkt bygging.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Til að veita lesandi tölvu útflutning á meirihluti {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Framkvæmdastjórnin er óþekkt með valda þróunsprofílinu.</text>
+  <text key="ender.devtool.span_status_invalid">Hugbúnaður hefur neikvæð staðfesting.</text>
+  <text key="ender.devtool.database_incompatible">Áhugbúnaðinn stendur ekki við valda gögn.</text>
+  <text key="ender.devtool.import_revision_invalid">Ákvarðanir á innfangsbréfinu ættu að vera jákvætt.</text>
+  <text key="ender.devtool.profile_already_exists">Það er ekki hægt að fylgjast með ávöxtum á núverandi tölvu.</text>
+  <text key="ender.devtool.profile_duration_invalid">Hugbúnaður hefur óþægilegt lengd.</text>
+  <text key="ender.devtool.profile_numbers_invalid">A profilingrekstur inniheldur óþekkt tölur eða tímaband.</text>
+  <text key="ender.devtool.profile_text_invalid">A persónuleikur rekstur inniheldur neikvæð textafelli.</text>
+  <text key="ender.devtool.retention_invalid">Hugbúnaðarréttin er óþekkt.</text>
+  <text key="ender.devtool.storage_initialization_required">Áhugbúnaður skal innledjast áður en notuð er.</text>
+  <text key="ender.devtool.storage_layout_conflict">Áætlun á lagræðingu áætlanir saman við áætlanir.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Vefsögn þarft sjálfstætt starfsemi.</text>
+  <text key="ender.devtool.stream_revision_invalid">Sjálf er sparað persónuleika endurskoðun óþekkt.</text>
+</translations>

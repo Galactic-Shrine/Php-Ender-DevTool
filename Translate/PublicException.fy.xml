@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">De profiel-importearjen doelwitte is al oanwêzen.</text>
+  <text key="ender.storage.profile_history_changed">De profiel-history veranderde as it lêst wurde.</text>
+  <text key="ender.storage.profile_stream_exists">De profielstrom is al oanwêzen.</text>
+  <text key="ender.storage.profile_revision_conflict">De profiel stream revision is veranderd.</text>
+  <text key="ender.devtool.export_destination_invalid">De profiling eksportearjen krekt in nije, skriuwbare bestemming.</text>
+  <text key="ender.devtool.export_incomplete">De profyling eksportear is onvolledig. behannelt de oorsprong gegevens.</text>
+  <text key="ender.devtool.export_source_missing">Der is no profilearje gegevens om te eksportearjen.</text>
+  <text key="ender.devtool.import_verification_failed">De importearre profielingsdaten kinne nie verifyarre wurde. behoud de oorsprongsdaten.</text>
+  <text key="ender.devtool.path_invalid">De ûntwikkelingspaneel route is invalid.</text>
+  <text key="ender.devtool.profile_identifier_invalid">De profiling rekord identifikaasje is faaklik of duplikat.</text>
+  <text key="ender.devtool.profile_list_invalid">In profiel registrearjen hat in invalide list.</text>
+  <text key="ender.devtool.profile_schema_invalid">De profielrekord is onvollat of krekt conversje.</text>
+  <text key="ender.devtool.profile_storage_incompatible">De konfigurearre opslaan hâldt dit ûntwikkelingsfunksje niet.</text>
+  <text key="ender.devtool.profile_structure_invalid">In profiling rekord hat in invalid struktuur.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Providearjen in learbare profiel eksportearjen fan op mear as {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">De eksport is ynkompatibel mei it selektearre ûntwikkelingsprofiel.</text>
+  <text key="ender.devtool.span_status_invalid">De profiling meting hat in invalide status.</text>
+  <text key="ender.devtool.database_incompatible">De profiling opslaan hâldt no de selektearre database.</text>
+  <text key="ender.devtool.import_revision_invalid">De importearre profielrevising moat posityf wees.</text>
+  <text key="ender.devtool.profile_already_exists">De befintlike profiel registrearjen mag noch overwritten wurde.</text>
+  <text key="ender.devtool.profile_duration_invalid">De profylje-meting hat in invalid lengte.</text>
+  <text key="ender.devtool.profile_numbers_invalid">In profiling rekord hat in in invalid count of timestamp.</text>
+  <text key="ender.devtool.profile_text_invalid">In profiel rekord hat in in falle tekstfelde.</text>
+  <text key="ender.devtool.retention_invalid">De profiling retention settings binne invalid.</text>
+  <text key="ender.devtool.storage_initialization_required">De profiling opslaan moatte ynitialisearre wurde foar it brûken.</text>
+  <text key="ender.devtool.storage_layout_conflict">De profiling fan &#x27;e lagere-layout is in konflikt mei de oanhâlde-layout.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profiling opslaan krekt in eigen funksje.</text>
+  <text key="ender.devtool.stream_revision_invalid">De ynspirearre profilingsrevisy is in feroar.</text>
+</translations>

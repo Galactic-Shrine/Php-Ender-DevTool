@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Ukusetyenziswa kwe-profile imveliso kwakhona.</text>
+  <text key="ender.storage.profile_history_changed">I-profile history kubandakanya njengoko i-leading.</text>
+  <text key="ender.storage.profile_stream_exists">I-Profile Stream ikakhulukazi.</text>
+  <text key="ender.storage.profile_revision_conflict">I-Profile Stream Revision ayikeza.</text>
+  <text key="ender.devtool.export_destination_invalid">I-profiling ye-export inikeza iindawo entsha, i-writable.</text>
+  <text key="ender.devtool.export_incomplete">I-profiling ye-export is incomplete. I-data ye-source.</text>
+  <text key="ender.devtool.export_source_missing">Yintoni ye-profile ye-export ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile</text>
+  <text key="ender.devtool.import_verification_failed">I-profiling ye-import ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile.</text>
+  <text key="ender.devtool.path_invalid">I-paneel ye-development ye-paneel ye-paneel ye-paneel ye-paneel ye-paneel ye-paneel ye-paneel</text>
+  <text key="ender.devtool.profile_identifier_invalid">I-Identificator ye-profile ye-record ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye</text>
+  <text key="ender.devtool.profile_list_invalid">I-profile inkcazelo inikeza inkcazelo inkcazelo.</text>
+  <text key="ender.devtool.profile_schema_invalid">I-profiling isikhwama isikhwama isikhwama isikhwama isikhwama isikhwama.</text>
+  <text key="ender.devtool.profile_storage_incompatible">I-configured storage ayikwazi ukufumana iinkcukacha ezininzi.</text>
+  <text key="ender.devtool.profile_structure_invalid">I-profiling inkcazelo kufuneka iinkqubo ye-invalid.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Ukubonisa iprofil ye-export ye-{limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">I-export ayikwazi kubasebenza kunye neprofil ye-designation.</text>
+  <text key="ender.devtool.span_status_invalid">Umgangatho ye-profiling ayikeza ubungakanani.</text>
+  <text key="ender.devtool.database_incompatible">I-profile inkcazelo ayikwazi ukufumana iinkqubo ye-database ezizayo.</text>
+  <text key="ender.devtool.import_revision_invalid">Ukucaciswa kwe-profiling ku-import must be positive.</text>
+  <text key="ender.devtool.profile_already_exists">Umgangatho ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-pro</text>
+  <text key="ender.devtool.profile_duration_invalid">I-profiling ibhizinisi ayikeza inkcazelo.</text>
+  <text key="ender.devtool.profile_numbers_invalid">I-profiling inkcazelo kuhlanganise inkcazelo okanye inkcazelo ixesha.</text>
+  <text key="ender.devtool.profile_text_invalid">I-profiling inkcazelo inikeza inkcazelo ye-tekst.</text>
+  <text key="ender.devtool.retention_invalid">I-Profiling iimveliso ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling.</text>
+  <text key="ender.devtool.storage_initialization_required">Ukusetyenziswa kwe-profiling kufuneka i-initialized emva kokusetyenziswa.</text>
+  <text key="ender.devtool.storage_layout_conflict">I-profiling i-save layout iinkonzo kunye ne-layout yayo.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Ukusetyenziswa kweProfiling kufuneka iinkqubo ye-independent.</text>
+  <text key="ender.devtool.stream_revision_invalid">I-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-pro</text>
+</translations>

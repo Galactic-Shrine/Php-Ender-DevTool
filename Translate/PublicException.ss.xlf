@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ss" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>Umhlahlandlela we-profile imiphumela ye-imiphumela ye-imiphumela.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>Umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>I-Profile Stream ayikeza.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>I-Profile Stream Revision ayikeza.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>Ukuhlolwa kwe-profiling kulinganiswa kwe-new, iwebhusayithi ye-destination.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>Iphrofayili ye-export ye-incomplete. Iphrofayili ye-source ye-reserve.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>Kuhlolwe kulungile nge-export data.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>Imikhiqizo Letihlobene Emikhiqizo Letihlobene</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>Ukulinganiswa kwe-panel isikhumba isikhumba.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>Umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>Kuhlolwe kulungile nge-Profile list.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>Umhlahlandlela le-profiling isikhwama isikhwama isikhwama isikhwama isikhwama</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>Ngena ngemvume nge-configured usayizi ayikwazi ukunakekelwa kwe-development operations.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>Umhlahlandlela umhlahlandlela umhlahlandlela.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>Kuhlolwe kulungile nge {limit} Mib.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>Imikhiqizo Letihlobene kuyinto imikhiqizo Letihlobene.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>Umhlahlandlela umhlahlandlela umhlahlandlela.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>Iphrofayili lokushisa inguqulelo ye-database ye-selected.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>Ukubuyekezwa kwe-profiling ye-import must be positive.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>Kuhlolwe kulungile nge-profile.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>Umhlahlandlela le-profiling kuyinto lokukhipha.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>Kuhlolwe kulungile nge-FSU + + + + + + + + + + + + + + + + +</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>Umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>I-Profiling Ukuhlolwa Imininingwane Kuhlolwe.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>Umhlahlandlela kwe-profile kufanele kuqala ngaphambi kokusebenzisa.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>Umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela umhlahlandlela.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>Umhlahlandlela kwe-profiling kufanele ukunakekelwa ngokushesha.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>I-Profiling ye-Review ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Profiling ye-Pro</target></trans-unit>
+    </body>
+  </file>
+</xliff>

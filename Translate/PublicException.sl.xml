@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Cilj uvoza profila že obstaja.</text>
+  <text key="ender.storage.profile_history_changed">Zgodovina profila se je med branjem spremenila.</text>
+  <text key="ender.storage.profile_stream_exists">Profilni tok že obstaja.</text>
+  <text key="ender.storage.profile_revision_conflict">Revizija profilnega toka se je spremenila.</text>
+  <text key="ender.devtool.export_destination_invalid">Profiliranje izvoza zahteva nov, zapisljiv namembni kraj.</text>
+  <text key="ender.devtool.export_incomplete">Profiliranje izvoza je nepopolno, obdrži izvorne podatke.</text>
+  <text key="ender.devtool.export_source_missing">Za izvoz ni podatkov o profiliranju.</text>
+  <text key="ender.devtool.import_verification_failed">Uvoženih profilacijskih podatkov ni bilo mogoče preveriti. Ohrani izvorne podatke.</text>
+  <text key="ender.devtool.path_invalid">Razvojna panelna pot je neveljavna.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Identifikator profilacijskega zapisa je neveljaven ali podvojen.</text>
+  <text key="ender.devtool.profile_list_invalid">Profiliranje zapis vsebuje neveljaven seznam.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profilacijski zapis je nepopoln ali zahteva pretvorbo.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Nastavljeno shranjevanje ne podpira te razvojne operacije.</text>
+  <text key="ender.devtool.profile_structure_invalid">Profiliranje zapis ima neveljavno strukturo.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Zagotovite berljiv izvoz profila največ {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Izvoz je nezdružljiv z izbranim razvojnim profilom.</text>
+  <text key="ender.devtool.span_status_invalid">Merjenje profiliranja ima neveljaven status.</text>
+  <text key="ender.devtool.database_incompatible">Profiliranje shranjevanje ne podpira izbrane baze podatkov.</text>
+  <text key="ender.devtool.import_revision_invalid">Uvožena revizija profiliranja mora biti pozitivna.</text>
+  <text key="ender.devtool.profile_already_exists">Obstoječega profilnega zapisa ni mogoče prepisati.</text>
+  <text key="ender.devtool.profile_duration_invalid">Merjenje profiliranja ima neveljavno trajanje.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Profiliranje zapis vsebuje neveljavno število ali časovni žig.</text>
+  <text key="ender.devtool.profile_text_invalid">Profilacijski zapis vsebuje neveljavno besedilno polje.</text>
+  <text key="ender.devtool.retention_invalid">Nastavitve za zadržanje profiliranja so neveljavne.</text>
+  <text key="ender.devtool.storage_initialization_required">Profiliranje shranjevanje je treba inicializirati pred uporabo.</text>
+  <text key="ender.devtool.storage_layout_conflict">Profiliranje razporeda shranjevanja je v nasprotju s pričakovano postavitev.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Skladiščenje profilov zahteva neodvisno delovanje.</text>
+  <text key="ender.devtool.stream_revision_invalid">Revizija shranjenega profiliranja je neveljavna.</text>
+</translations>

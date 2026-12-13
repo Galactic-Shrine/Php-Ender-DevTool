@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso.</text>
+  <text key="ender.storage.profile_history_changed">Iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti iṣakoso.</text>
+  <text key="ender.storage.profile_stream_exists">Awọn profile stream ti wa ni.</text>
+  <text key="ender.storage.profile_revision_conflict">Iṣakoso iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso.</text>
+  <text key="ender.devtool.export_destination_invalid">Iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso.</text>
+  <text key="ender.devtool.export_incomplete">Iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso.</text>
+  <text key="ender.devtool.export_source_missing">Ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+  <text key="ender.devtool.import_verification_failed">Awọn iṣeduro ti awọn iṣeduro ti awọn iṣeduro ti awọn iṣeduro ti awọn iṣeduro ti awọn iṣeduro ti awọn iṣeduro ti awọn iṣeduro ti awọn iṣeduro.</text>
+  <text key="ender.devtool.path_invalid">Iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso.</text>
+  <text key="ender.devtool.profile_identifier_invalid">A awọn ipamọ ipamọ ipamọ ipamọ ipamọ ipamọ ipamọ ipamọ ipamọ ipamọ ipamọ ipamọ ipamọ ipamọ ipamọ ipamọ</text>
+  <text key="ender.devtool.profile_list_invalid">Iṣakoso iṣakoso ni iṣakoso iṣakoso iṣakoso.</text>
+  <text key="ender.devtool.profile_schema_invalid">Iṣakoso iṣakoso ni ibamu tabi iṣakoso iṣakoso.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso ti iṣakoso.</text>
+  <text key="ender.devtool.profile_structure_invalid">Iṣakoso iṣakoso ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</text>
+  <text key="ender.devtool.snapshot_incompatible">Iṣakoso ni ibamu pẹlu awọn iṣakoso iṣakoso.</text>
+  <text key="ender.devtool.span_status_invalid">A awọn iṣakoso ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</text>
+  <text key="ender.devtool.database_incompatible">Iṣakoso iṣakoso ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+  <text key="ender.devtool.import_revision_invalid">Iṣakoso awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti wa ni o wa ni o wa ni o wa ni o wa.</text>
+  <text key="ender.devtool.profile_already_exists">Iṣakoso iṣakoso iṣakoso ti a ko ti a ko ti a ko ti a ko ti a ko ti a ko ti a ko.</text>
+  <text key="ender.devtool.profile_duration_invalid">Iṣakoso aṣayan ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Iṣakoso iṣakoso ni o wa ni o wa ni o wa ni o wa ni o wa ni o wa ni o wa ni o wa ni o wa.</text>
+  <text key="ender.devtool.profile_text_invalid">Iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso.</text>
+  <text key="ender.devtool.retention_invalid">Awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso.</text>
+  <text key="ender.devtool.storage_initialization_required">Iṣakoso awọn iṣakoso ti o ti wa ni ibamu si awọn iṣakoso.</text>
+  <text key="ender.devtool.storage_layout_conflict">Iṣakoso iṣakoso iṣakoso pẹlu iṣakoso iṣakoso.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso iṣakoso.</text>
+  <text key="ender.devtool.stream_revision_invalid">Iṣakoso awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso.</text>
+</translations>

@@ -35,14 +35,32 @@ final class Recorder
     public function Exception(\Throwable $Error): void
     {
         if ($this->Profile === null || count($this->Profile['exceptions']) >= 5) { return; }
+        $this->Profile['exceptions'][] = self::ExceptionDetails($Error);
+    }
+
+    /** The same restricted fields are used in profiles and on the development error page. */
+    public static function ExceptionDetails(\Throwable $Error): array
+    {
         $Trace = [];
         foreach (array_slice($Error->getTrace(), 0, 12) as $Frame) {
-            $Trace[] = ['file' => basename($Frame['file'] ?? ''), 'line' => $Frame['line'] ?? 0,
-                'call' => substr(($Frame['class'] ?? '') . ($Frame['type'] ?? '') . ($Frame['function'] ?? ''), 0, 256)];
+            $Function = $Frame['function'] ?? '';
+            // Recent PHP versions embed the source path in generated closure names.
+            $ClosureOwner = strstr($Function, '{closure:', true);
+            if ($ClosureOwner !== false) { $Function = $ClosureOwner . '{closure}'; }
+            $Class = explode("\0", $Frame['class'] ?? '', 2)[0];
+            $Trace[] = [
+                'file' => basename(str_replace('\\', '/', $Frame['file'] ?? '')),
+                'line' => $Frame['line'] ?? 0,
+                'call' => substr($Class . ($Frame['type'] ?? '') . $Function, 0, 256),
+            ];
         }
         // Exception messages may contain SQL, credentials or submitted values; no raw message or arguments.
-        $this->Profile['exceptions'][] = ['class' => $Error::class, 'file' => basename($Error->getFile()),
-            'line' => $Error->getLine(), 'trace' => $Trace];
+        return [
+            'class' => explode("\0", $Error::class, 2)[0],
+            'file' => basename(str_replace('\\', '/', $Error->getFile())),
+            'line' => $Error->getLine(),
+            'trace' => $Trace,
+        ];
     }
 
     public function Measure(string $Category, string $Label, \Closure $Operation): mixed

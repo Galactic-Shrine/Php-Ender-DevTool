@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">A profilbehozatali cél már létezik.</text>
+  <text key="ender.storage.profile_history_changed">A profil története megváltozott, miközben olvasták.</text>
+  <text key="ender.storage.profile_stream_exists">A profilfolyam már létezik.</text>
+  <text key="ender.storage.profile_revision_conflict">A profil stream felülvizsgálata megváltozott.</text>
+  <text key="ender.devtool.export_destination_invalid">A profilalkotási export új, írható célállomást igényel.</text>
+  <text key="ender.devtool.export_incomplete">A profilozási export hiányos. Tartsa meg a forrásadatokat.</text>
+  <text key="ender.devtool.export_source_missing">Nincs exportálandó profilozási adat.</text>
+  <text key="ender.devtool.import_verification_failed">Az importált profilozási adatok nem ellenőrizhetők, a forrásadatok megtartása.</text>
+  <text key="ender.devtool.path_invalid">A fejlesztési panel elérési útja érvénytelen.</text>
+  <text key="ender.devtool.profile_identifier_invalid">A profilozási adatrögzítő azonosítója érvénytelen vagy lemásolt.</text>
+  <text key="ender.devtool.profile_list_invalid">A profilozási rekord tartalmaz egy érvénytelen listát.</text>
+  <text key="ender.devtool.profile_schema_invalid">A profilozási rekord hiányos, vagy átalakítást igényel.</text>
+  <text key="ender.devtool.profile_storage_incompatible">A beállított tároló nem támogatja ezt a fejlesztési műveletet.</text>
+  <text key="ender.devtool.profile_structure_invalid">A profilalkotási rekordnak érvénytelen szerkezete van.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Adja meg a legfeljebb {limit} MiB olvasható profilexportját.</text>
+  <text key="ender.devtool.snapshot_incompatible">Az export összeegyeztethetetlen a kiválasztott fejlesztési profillal.</text>
+  <text key="ender.devtool.span_status_invalid">A profilalkotási mérésnek érvénytelen állapota van.</text>
+  <text key="ender.devtool.database_incompatible">A profilozási tároló nem támogatja a kiválasztott adatbázist.</text>
+  <text key="ender.devtool.import_revision_invalid">Az importált profilalkotási felülvizsgálatnak pozitívnak kell lennie.</text>
+  <text key="ender.devtool.profile_already_exists">A meglévő profilalkotási rekordot nem lehet felülírni.</text>
+  <text key="ender.devtool.profile_duration_invalid">A profilalkotási mérésnek érvénytelen időtartama van.</text>
+  <text key="ender.devtool.profile_numbers_invalid">A profilozási rekord érvénytelen számot vagy időbélyegzőt tartalmaz.</text>
+  <text key="ender.devtool.profile_text_invalid">A profilozási rekord tartalmaz egy érvénytelen szövegmezőt.</text>
+  <text key="ender.devtool.retention_invalid">A profilozási retenciós beállítások érvénytelenek.</text>
+  <text key="ender.devtool.storage_initialization_required">A profilozási tárolót használat előtt inicializálni kell.</text>
+  <text key="ender.devtool.storage_layout_conflict">A profilozó tároló elrendezése ellentétes a várt elrendezéssel.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">A profilalkotáshoz független műveletre van szükség.</text>
+  <text key="ender.devtool.stream_revision_invalid">A mentett profilozási felülvizsgálat érvénytelen.</text>
+</translations>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Целевой показатель импорта уже существует.</text>
+  <text key="ender.storage.profile_history_changed">История профиля менялась, пока его читали.</text>
+  <text key="ender.storage.profile_stream_exists">Профильный поток уже существует.</text>
+  <text key="ender.storage.profile_revision_conflict">Пересмотр профиля потока изменился.</text>
+  <text key="ender.devtool.export_destination_invalid">Экспорт профилирования требует нового, письменного назначения.</text>
+  <text key="ender.devtool.export_incomplete">Экспорт профилирования неполный. Сохранить исходные данные.</text>
+  <text key="ender.devtool.export_source_missing">Данные профилирования для экспорта отсутствуют.</text>
+  <text key="ender.devtool.import_verification_failed">Данные импортного профилирования не могут быть проверены. Сохранить исходные данные.</text>
+  <text key="ender.devtool.path_invalid">Путь разработки панели недействителен.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Идентификатор профилирующей записи недействителен или дублирован.</text>
+  <text key="ender.devtool.profile_list_invalid">Запись профиля содержит недействительный список.</text>
+  <text key="ender.devtool.profile_schema_invalid">Запись профилирования неполная или требует конверсии.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Настроенное хранилище не поддерживает эту операцию разработки.</text>
+  <text key="ender.devtool.profile_structure_invalid">Профилирующая запись имеет недействительную структуру.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Обеспечить удобочитаемый профиль экспорта не более {limit} МиБ.</text>
+  <text key="ender.devtool.snapshot_incompatible">Экспорт несовместим с выбранным профилем развития.</text>
+  <text key="ender.devtool.span_status_invalid">Измерение профиля имеет недействительный статус.</text>
+  <text key="ender.devtool.database_incompatible">Хранилище профилирования не поддерживает выбранную базу данных.</text>
+  <text key="ender.devtool.import_revision_invalid">Пересмотр импортного профилирования должен быть положительным.</text>
+  <text key="ender.devtool.profile_already_exists">Существующая запись профилирования не может быть перезаписана.</text>
+  <text key="ender.devtool.profile_duration_invalid">Измерение профиля имеет недействительную продолжительность.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Запись профилирования содержит недействительный счет или временную метку.</text>
+  <text key="ender.devtool.profile_text_invalid">Запись профиля содержит недействительное текстовое поле.</text>
+  <text key="ender.devtool.retention_invalid">Настройки сохранения профилирования недействительны.</text>
+  <text key="ender.devtool.storage_initialization_required">Хранилище профилирования должно быть инициализировано перед использованием.</text>
+  <text key="ender.devtool.storage_layout_conflict">Макет профилирующего хранилища конфликтует с ожидаемым макетом.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Профилирование хранилища требует самостоятельной работы.</text>
+  <text key="ender.devtool.stream_revision_invalid">Сохраненный пересмотр профилирования недействителен.</text>
+</translations>

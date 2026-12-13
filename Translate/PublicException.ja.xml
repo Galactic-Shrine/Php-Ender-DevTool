@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">プロファイルのインポート対象は既に存在しています。</text>
+  <text key="ender.storage.profile_history_changed">読み込まれている間、プロファイル履歴が変更されました。</text>
+  <text key="ender.storage.profile_stream_exists">プロファイルストリームは既に存在しています。</text>
+  <text key="ender.storage.profile_revision_conflict">プロファイルストリームのリビジョンが変更されました。</text>
+  <text key="ender.devtool.export_destination_invalid">プロファイリングエクスポートは、新しい書き込み可能な目的地が必要です。</text>
+  <text key="ender.devtool.export_incomplete">プロファイリングエクスポートは不完全です。 ソースデータを保持します。</text>
+  <text key="ender.devtool.export_source_missing">エクスポートするデータのプロファイリングはありません。</text>
+  <text key="ender.devtool.import_verification_failed">インポートされたプロファイリングデータは検証できませんでした。ソースデータを保持します。</text>
+  <text key="ender.devtool.path_invalid">開発パネルパスは無効です。</text>
+  <text key="ender.devtool.profile_identifier_invalid">プロファイリングレコード識別子が無効または重複しています。</text>
+  <text key="ender.devtool.profile_list_invalid">プロファイリングレコードには、無効なリストが含まれています。</text>
+  <text key="ender.devtool.profile_schema_invalid">プロファイリングレコードが不完全であるか、変換が必要です。</text>
+  <text key="ender.devtool.profile_storage_incompatible">設定されたストレージは、この開発運用をサポートしていません。</text>
+  <text key="ender.devtool.profile_structure_invalid">プロファイリングレコードは無効な構造を持っています。</text>
+  <text key="ender.devtool.snapshot_file_invalid">{limit} MiB 以下の読み取り可能なプロファイルのエクスポートファイルを指定してください。</text>
+  <text key="ender.devtool.snapshot_incompatible">出力は、選択した開発プロファイルと互換性がありません。</text>
+  <text key="ender.devtool.span_status_invalid">プロファイリング測定は無効な状態です。</text>
+  <text key="ender.devtool.database_incompatible">プロファイリングストレージは、選択したデータベースをサポートしていません。</text>
+  <text key="ender.devtool.import_revision_invalid">インポートされたプロファイリングリビジョンはプラスでなければなりません。</text>
+  <text key="ender.devtool.profile_already_exists">既存のプロファイリングレコードは上書きできません。</text>
+  <text key="ender.devtool.profile_duration_invalid">プロファイリング測定は無効な時間です。</text>
+  <text key="ender.devtool.profile_numbers_invalid">プロファイリングレコードには、無効なカウントまたはタイムスタンプが含まれています。</text>
+  <text key="ender.devtool.profile_text_invalid">プロファイリングレコードには、無効なテキストフィールドが含まれています。</text>
+  <text key="ender.devtool.retention_invalid">プロファイリング保持の設定は無効です。</text>
+  <text key="ender.devtool.storage_initialization_required">使用前にプロファイリングストレージを初期化する必要があります。</text>
+  <text key="ender.devtool.storage_layout_conflict">プロファイリング ストレージのレイアウトは、予想されるレイアウトと競合します。</text>
+  <text key="ender.devtool.storage_transaction_incompatible">プロファイリングストレージは独立した操作が必要です。</text>
+  <text key="ender.devtool.stream_revision_invalid">保存されたプロファイリングリビジョンは無効です。</text>
+</translations>

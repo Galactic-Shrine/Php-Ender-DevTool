@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Objektivi i importimit të profilit ekziston.</text>
+  <text key="ender.storage.profile_history_changed">Historia e profilit ndryshoi ndërsa po lexohej.</text>
+  <text key="ender.storage.profile_stream_exists">Profili ekziston.</text>
+  <text key="ender.storage.profile_revision_conflict">Ndryshimi i file të rivizionit të GNOME.</text>
+  <text key="ender.devtool.export_destination_invalid">Eksporti i profilimit kërkon një destinacion të ri, të shkruajtshëm.</text>
+  <text key="ender.devtool.export_incomplete">Eksporti i profilimit është jo i plotë. Merr të dhënat burimore.</text>
+  <text key="ender.devtool.export_source_missing">Nuk ka të dhëna profili për eksportim.</text>
+  <text key="ender.devtool.import_verification_failed">Të dhënat e importuara të profilizimit nuk mund të verifikohen. Rimerr të dhënat burimore.</text>
+  <text key="ender.devtool.path_invalid">Shtegu i panelit të zhvillimit është i pavlefshëm.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Një tregues regjistrimi është i pavlefshëm ose i duplikuar.</text>
+  <text key="ender.devtool.profile_list_invalid">Një regjistrim profili përmban një listë të pavlefshme.</text>
+  <text key="ender.devtool.profile_schema_invalid">Rekordi i profileve është i paplotë ose kërkon konvertimin.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Arkivi i konfiguruar nuk suporton këtë operacion zhvillimi.</text>
+  <text key="ender.devtool.profile_structure_invalid">Një regjistrim profili ka një strukturë të pavlefshme.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Jep një eksport të lexueshëm profili më shumë se {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Eksporti është i papërputhshëm me profilin e zgjedhur të zhvillimit.</text>
+  <text key="ender.devtool.span_status_invalid">Një matje profili ka një status të pavlefshëm.</text>
+  <text key="ender.devtool.database_incompatible">Arkivi i profilimit nuk suporton databazën e zgjedhur.</text>
+  <text key="ender.devtool.import_revision_invalid">Rishikimi i projektit të importuar duhet të jetë pozitiv.</text>
+  <text key="ender.devtool.profile_already_exists">Një regjistrim ekzistues profili nuk mund të mbishkruhet.</text>
+  <text key="ender.devtool.profile_duration_invalid">Një matje profili ka një kohëzgjatje të pavlefshme.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Një dokumentim profili përmban një numërim të pavlefshëm ose disa herë më shumë.</text>
+  <text key="ender.devtool.profile_text_invalid">Një regjistrim profili përmban një fushë teksti të pavlefshëm.</text>
+  <text key="ender.devtool.retention_invalid">Rregullimet e prezantimit janë të pavlefshme.</text>
+  <text key="ender.devtool.storage_initialization_required">Para se të përdoret duhet të fillojë magazinimi i profileve.</text>
+  <text key="ender.devtool.storage_layout_conflict">Planimetria e prezantimit bie në kundërshtim me faqosjen e pritur.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Prezantimi kërkon një operacion të pavarur.</text>
+  <text key="ender.devtool.stream_revision_invalid">revizioni është i pavlefshëm.</text>
+</translations>

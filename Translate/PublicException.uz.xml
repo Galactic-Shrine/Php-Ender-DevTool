@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profili importi bilan bilan bilan bilan bilan var.</text>
+  <text key="ender.storage.profile_history_changed">Profiliyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiyiy</text>
+  <text key="ender.storage.profile_stream_exists">Profil bilan bilan bilan bilan bilan var.</text>
+  <text key="ender.storage.profile_revision_conflict">Profili stream bilan bilan bilan bilan dəyişdi.</text>
+  <text key="ender.devtool.export_destination_invalid">Profiling bilan bilan bilan yeni, yazılgan bir destinasiyiz.</text>
+  <text key="ender.devtool.export_incomplete">Profiling bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.export_source_missing">Profil bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan yok.</text>
+  <text key="ender.devtool.import_verification_failed">Profil bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.path_invalid">Panel-turni bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Profiling record identifikatori bo‘zib o‘zib o‘zib.</text>
+  <text key="ender.devtool.profile_list_invalid">Bir profiling rekord bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profiling rekod o‘zayni o‘zayni o‘zayni o‘zayni o‘zayni.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Konfigurada deponi bu gelişim operasyonu tukmaz.</text>
+  <text key="ender.devtool.profile_structure_invalid">Bir profiling rekod o‘z bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.snapshot_file_invalid">U&#x27;yani {limit} MiB-dan o&#x27;yani o&#x27;yani o&#x27;yani o&#x27;yani o&#x27;yani o&#x27;yani o&#x27;yani.</text>
+  <text key="ender.devtool.snapshot_incompatible">Eksportlar seçilen gelişme profili ile uyumsizdir.</text>
+  <text key="ender.devtool.span_status_invalid">Profili bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.database_incompatible">Profiling kaymazlar seçkin database&#x27;i supportmaz.</text>
+  <text key="ender.devtool.import_revision_invalid">Profil bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.profile_already_exists">Bir bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.profile_duration_invalid">Profili bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Bir profiling rekord bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.profile_text_invalid">Bir profiling rekabeti bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.retention_invalid">Profili bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.devtool.storage_initialization_required">Profiling kaymazlar kullanımdan əvvəl başlatılmalıdır.</text>
+  <text key="ender.devtool.storage_layout_conflict">Profilizing depolama layout o&#x27;yadi o&#x27;yadi o&#x27;yadi o&#x27;yadi o&#x27;yadi.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profiling stocking bağımsız bir operasyon gerektirir.</text>
+  <text key="ender.devtool.stream_revision_invalid">Profil bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan</text>
+</translations>

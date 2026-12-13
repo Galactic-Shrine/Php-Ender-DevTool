@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profile import target ya.</text>
+  <text key="ender.storage.profile_history_changed">Profile history changed as it was being read. – Profile history changed as it was being read. – Profile history changed as it was being read.</text>
+  <text key="ender.storage.profile_stream_exists">Profile Stream ya.</text>
+  <text key="ender.storage.profile_revision_conflict">Profile stream revision.</text>
+  <text key="ender.devtool.export_destination_invalid">Profiling eksporti، a new, scriptable destination.</text>
+  <text key="ender.devtool.export_incomplete">Profiling eksport is incomplete. Retain the source data.</text>
+  <text key="ender.devtool.export_source_missing">No no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no</text>
+  <text key="ender.devtool.import_verification_failed">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.devtool.path_invalid">Panel Development Path is invalid.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Profiling record identifier is invalid or duplicated.</text>
+  <text key="ender.devtool.profile_list_invalid">Profiling record contains a invalid list.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profiling record is incomplete or requires conversion. – Profiling record is incomplete or requires conversion. – Profiling record is incomplete or requires conversion.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Mo Di Mi Do Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So Fr Sa So</text>
+  <text key="ender.devtool.profile_structure_invalid">Profiling record has a invalid structure. – A profiling record has a invalid structure.</text>
+  <text key="ender.devtool.snapshot_incompatible">Eksporti، incompatible with the selected development profile.</text>
+  <text key="ender.devtool.span_status_invalid">Profile Measurement has a invalid status.</text>
+  <text key="ender.devtool.database_incompatible">Profiling Storage no support the selected database.</text>
+  <text key="ender.devtool.import_revision_invalid">Mo, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.devtool.profile_already_exists">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.devtool.profile_duration_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.devtool.profile_numbers_invalid">A profiling record contains a invalid count or timestamp.</text>
+  <text key="ender.devtool.profile_text_invalid">Profiling record contains a invalid text field.</text>
+  <text key="ender.devtool.retention_invalid">Mo Di Mi Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa Do Fr Sa</text>
+  <text key="ender.devtool.storage_initialization_required">Profiling Storage، باید قبل از استفاده، شروع شود.</text>
+  <text key="ender.devtool.storage_layout_conflict">Profiling Storage Layout، gite، gite، gite، gite.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profiling Storage، a، a، a، a، a، a، a، a.</text>
+  <text key="ender.devtool.stream_revision_invalid">Profile Revision: Profile Revision: Profile Revision: Profile Revision: Profile Revision: Profile Revision: Profile Revision: Profile Revision: Profile Revision: Profile Revision.</text>
+</translations>

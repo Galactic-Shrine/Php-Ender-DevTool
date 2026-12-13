@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">D&#x27;Argentina e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e</text>
+  <text key="ender.storage.profile_history_changed">D&#x27;an de profil e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e</text>
+  <text key="ender.storage.profile_stream_exists">D&#x27;Argent, e dat e dat e dat e dat e dat e dat.</text>
+  <text key="ender.storage.profile_revision_conflict">Profil Stream Revision se modifiet.</text>
+  <text key="ender.devtool.export_destination_invalid">D&#x27;export de profiling e&#x27; un nou, scriptable destination.</text>
+  <text key="ender.devtool.export_incomplete">De profiling is incomplete.Retain the source data.</text>
+  <text key="ender.devtool.export_source_missing">No daten de profiling a&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e</text>
+  <text key="ender.devtool.import_verification_failed">Dates de profiling e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail.</text>
+  <text key="ender.devtool.path_invalid">D&#x27;Arte de Panel de Développement, e e non.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Un profil record identifier e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.devtool.profile_list_invalid">Un profil contèn un list invalid.</text>
+  <text key="ender.devtool.profile_schema_invalid">D&#x27;an de profiling e is incomplete or requires conversion.</text>
+  <text key="ender.devtool.profile_storage_incompatible">D&#x27;Arte e-Server e-Server e-Server e-Server e-Server e-Server e-Server e-Server e-Server e-Server e-Server e-Server e-Server e-Server e-Server.</text>
+  <text key="ender.devtool.profile_structure_invalid">Un profiling record e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Provay a readable profile export of a maximum {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Export is incompatible with the selected development profile.</text>
+  <text key="ender.devtool.span_status_invalid">Un profiling a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a&#x27; e a</text>
+  <text key="ender.devtool.database_incompatible">D&#x27;Argento e-mail e-mail e-mail e-mail non support the selected database.</text>
+  <text key="ender.devtool.import_revision_invalid">D&#x27;euro euro euro euro euro euro euro euro euro euro euro euro euro.</text>
+  <text key="ender.devtool.profile_already_exists">Un profil existent e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail.</text>
+  <text key="ender.devtool.profile_duration_invalid">Un profiil measuenn e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Un profiling register contiene un count invalid o timestamp.</text>
+  <text key="ender.devtool.profile_text_invalid">Un profiling register contiene un defect text field.</text>
+  <text key="ender.devtool.retention_invalid">De profiling de retention e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e.</text>
+  <text key="ender.devtool.storage_initialization_required">D&#x27;Argent, e se poeth e se poeth e se poeth e se poeth e se poeth e se poeth.</text>
+  <text key="ender.devtool.storage_layout_conflict">De profiling loz de loz de loz de loz de loz.</text>
+  <text key="ender.devtool.stream_revision_invalid">Sa&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e</text>
+</translations>

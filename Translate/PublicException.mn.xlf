@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="mn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>Профил импорт танд одоо байдаг.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>Бүтээгдэхүүний түүх өөрчилж байна, Энэ нь чэхийн тулд.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>Профил тоног төхөөрөмж нь одоо байдаг.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>Профил тоног төхөөрөмж шинэчлэл өөрчилж байна.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>Профилинг экспорт нь шинэ, хэлбэртэй галт тэрэг нь шаарддаг.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>Бүтээгдэхүүний профилинг экспорт нь бүрэн юм. Дараа нь эхний мэдээлэл хадгалах.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>Энэ нь экспортын профилийг мэдээлэл байхгүй.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>Импортын профилийг мэдээлэл баталгаажуулах боломжтойгүй байна. Дараа нь эхний мэдээлэл хадгалах.</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>Эдүүлбэр Panel Path негсан байна.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>Profiling record ID нь хязгааргүй эсвэл дублируулсан байна.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>Загварын бүртгэл нь ямар ч бүртгэлтэй байдаг.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>Профилийн бүртгэл нь бүрэнгүй бөгөөд конверцийн шаарддаг.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>Конфигурисан тогтвортой тогтвортой тогтвортой тогтвортой тогтвортой тогтвортой тогтвортой тогтвортой тогтвортой.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>Profiling record нь хязгааргүй структурын байдаг.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>Үнэгүй {limit} MiB-ийн үзэсгэлэнт үзэсгэлэн үзэсгэлэн үзэсгэлэн үзэсгэлэн үзэсгэлэн.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>Экспорт нь сонголттай хөгжлийн профиль нь суулгасан байна.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>Profiling хэмжээ нь арилжааны статут байна.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>Профил хангамж сонгодог баз багийн дэмжлэлийг дэмждэггүй.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>Импортын профилийн шинэчлэл нь үр дүнтэй байх ёстой.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>Бүтээгдэхүүний профилийн бүртгэл суулгаж болно.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>Профилийн хэмжээ нь ямар ч давтамж байна.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>Профилийг бүртгэл нь негваргүй тоо эсвэл цаг хугацааны хэвлэлтэй байдаг.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>Профилийг бүртгэл нь негэх текст хэлбэртэй байдаг.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>Профиль хангамж тохиргоогүй байна.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>Профилийг хангахын тулд ашиглах өмнө эхлэх ёстой.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>Бүтээгдэхүүний ширээний ширээний ширээний ширээний ширээний ширээний ширээний ширээний ширээний.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>Бүтээгдэхүүний загвар нь независим үйл ажиллагаа хэрэгтэй.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>Загвартой профилийг шинэчлэх нь ямар ч юм.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

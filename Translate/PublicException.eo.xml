@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">La profilo importas celon jam ekzistas.</text>
+  <text key="ender.storage.profile_history_changed">La profilhistorio ŝanĝiĝis dum ĝi estis legita.</text>
+  <text key="ender.storage.profile_stream_exists">La profilo jam ekzistas.</text>
+  <text key="ender.storage.profile_revision_conflict">La profilfluo-revizio ŝanĝiĝis.</text>
+  <text key="ender.devtool.export_destination_invalid">La profilado-eksporto postulas novan, asignoeblan cellokon.</text>
+  <text key="ender.devtool.export_incomplete">La profilado eksporto estas nekompleta.</text>
+  <text key="ender.devtool.export_source_missing">Ekzistas neniuj profilantaj datenoj por eksporti.</text>
+  <text key="ender.devtool.import_verification_failed">La importitaj profiladodatenoj ne povus esti konfirmitaj.</text>
+  <text key="ender.devtool.path_invalid">La evoluo kiun panelpado estas malvalida.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Profilado kiun rekordidentigilo estas malvalida aŭ duplika.</text>
+  <text key="ender.devtool.profile_list_invalid">Profilanta rekordo enhavas malvalidan liston.</text>
+  <text key="ender.devtool.profile_schema_invalid">La profilanta rekordo estas nekompleta aŭ postulas konvertiĝon.</text>
+  <text key="ender.devtool.profile_storage_incompatible">La formita stokado ne apogas tiun evoluoperacion.</text>
+  <text key="ender.devtool.profile_structure_invalid">Profilanta rekordo havas malvalidan strukturon.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Disponigi legeblan profileksporton de maksimume {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">La eksporto estas malkongrua kun la elektita evoluprofilo.</text>
+  <text key="ender.devtool.span_status_invalid">Profilanta mezurado havas malvalidan statuson.</text>
+  <text key="ender.devtool.database_incompatible">La profilanta stokado ne apogas la elektitan datumbazon.</text>
+  <text key="ender.devtool.import_revision_invalid">La importita profilanta revizio devas esti pozitiva.</text>
+  <text key="ender.devtool.profile_already_exists">Neekzistanta profilado-rekordo ne povas esti troskribita.</text>
+  <text key="ender.devtool.profile_duration_invalid">Profilanta mezurado havas malvalidan tempodaŭron.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Profilado kiun rekordo enhavas malvalidan kalkulon aŭ tempstampon.</text>
+  <text key="ender.devtool.profile_text_invalid">Profilanta rekordo enhavas malvalidan tekstkampon.</text>
+  <text key="ender.devtool.retention_invalid">La profilantaj retenvaloroj estas malvalidaj.</text>
+  <text key="ender.devtool.storage_initialization_required">La profilanta stokado devas esti initialigita antaŭ uzo.</text>
+  <text key="ender.devtool.storage_layout_conflict">La profilanta stokadenpaĝigkonfliktojn kun la atendata enpaĝigo.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profilanta stokado postulas sendependan operacion.</text>
+  <text key="ender.devtool.stream_revision_invalid">La savita profilado-revizio estas malvalida.</text>
+</translations>

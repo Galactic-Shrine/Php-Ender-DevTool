@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">I-profile imikhiqizo isikhwama.</text>
+  <text key="ender.storage.profile_history_changed">I-profile isikhwama kubadilika lapho kuqala.</text>
+  <text key="ender.storage.profile_stream_exists">I-Profile Stream kuyinto.</text>
+  <text key="ender.storage.profile_revision_conflict">I-Profile Stream Revision ayikeza.</text>
+  <text key="ender.devtool.export_destination_invalid">Ukucaciswa kwe-profiling kufuneka i-new, i-writable destination.</text>
+  <text key="ender.devtool.export_incomplete">I-profiling ye-export is incomplete. Ukulinganisa i-data ye-source.</text>
+  <text key="ender.devtool.export_source_missing">Sishayele isikhwama yokufaka.</text>
+  <text key="ender.devtool.import_verification_failed">Usayizi ze-profiling ingakufundiswa ingakufundiswa ingakufundiswa ingakufundiswa ingakufundiswa ingakufundiswa.</text>
+  <text key="ender.devtool.path_invalid">Ukuvikelwa panel isitimela isitimela.</text>
+  <text key="ender.devtool.profile_identifier_invalid">I-Identificator ye-profile ye-record ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile.</text>
+  <text key="ender.devtool.profile_list_invalid">I-profiling isikhwama isikhwama isikhwama isikhwama.</text>
+  <text key="ender.devtool.profile_schema_invalid">I-profile isikhwama isikhwama isikhwama isikhwama isikhwama isikhwama.</text>
+  <text key="ender.devtool.profile_storage_incompatible">I-configured storage ayikwazi ukujabulela isebenza ezininzi.</text>
+  <text key="ender.devtool.profile_structure_invalid">I-profiling isikhwama kuyinto isikhwama isikhwama.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Ukubonisa imiphumela yokuhambisa ku-{limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">I-export kuyinto isikhwama nge-profil ye-design.</text>
+  <text key="ender.devtool.span_status_invalid">I-profiling imikhiqizo kuyinto imikhiqizo engcono.</text>
+  <text key="ender.devtool.database_incompatible">I-profiling ibhizinisi ayisebenzisa ibhizinisi ye-selected.</text>
+  <text key="ender.devtool.import_revision_invalid">I-profiling ye-import ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile.</text>
+  <text key="ender.devtool.profile_already_exists">I-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile ye-profile.</text>
+  <text key="ender.devtool.profile_duration_invalid">I-profiling ibhizinisi kuyinto ibhizinisi isilinganiso.</text>
+  <text key="ender.devtool.profile_numbers_invalid">I-profiling record ayikeza i-invalid number noma i-time stamp.</text>
+  <text key="ender.devtool.profile_text_invalid">I-profiling isikhwama isikhwama isikhwama isikhwama.</text>
+  <text key="ender.devtool.retention_invalid">I-Profiling Retention ibhizinisi ayikho.</text>
+  <text key="ender.devtool.storage_initialization_required">I-profiling ibhizinisi kufanele ibhizinisi ngaphambi kokusebenzisa.</text>
+  <text key="ender.devtool.storage_layout_conflict">I-profiling imikhiqizo isikhwama isikhwama isikhwama isikhwama.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Ukusekelwa kwe-profiling kufuneka isebenza ngokuvumelana.</text>
+  <text key="ender.devtool.stream_revision_invalid">I-Profiling amaphaketheni ye-Profiling amaphaketheni ye-Profiling amaphaketheni ye-Profiling amaphaketheni ye-Profiling amaphaketheni.</text>
+</translations>

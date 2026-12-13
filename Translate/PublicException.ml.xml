@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">ഇപ്പോൾ പ്രൊഫൈൽ ഉൽപ്പന്ന ലക്ഷ്യങ്ങൾ ഉണ്ടായിരിക്കുന്നു.</text>
+  <text key="ender.storage.profile_history_changed">പ്രൊഫൈൽ ചരിത്രം വായിക്കുമ്പോൾ മാറുന്നു.</text>
+  <text key="ender.storage.profile_stream_exists">പ്രൊഫൈൽ റൂം ഇപ്പോൾ ഉണ്ടാകുന്നു.</text>
+  <text key="ender.storage.profile_revision_conflict">പ്രൊഫൈൽ പ്രൊഫൈൽ പ്രൊഫൈൽ മാറ്റി.</text>
+  <text key="ender.devtool.export_destination_invalid">പ്രൊഫഷണൽ വിതരണം ഒരു പുതിയ, എഴുതാൻ കഴിവുള്ള ലക്ഷ്യം ആവശ്യമാണ്.</text>
+  <text key="ender.devtool.export_incomplete">പ്രൊഫഷണൽ എക്സ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ ഇൻസ്ട്രേഷൻ</text>
+  <text key="ender.devtool.export_source_missing">ഉയർന്ന ഡാറ്റ ഫലങ്ങൾ ഇല്ല.</text>
+  <text key="ender.devtool.import_verification_failed">പ്രൊഫൈലിംഗ് ഡാറ്റ നിരീക്ഷിക്കാനാവില്ല.源 ഡാറ്റ സംരക്ഷിക്കുക.</text>
+  <text key="ender.devtool.path_invalid">വികസന പാൽ പാർട്ടി അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.devtool.profile_identifier_invalid">ഒരു പ്രൊഫഷണൽ ഡയറ്റർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ അൻഡേർ.</text>
+  <text key="ender.devtool.profile_list_invalid">ഒരു പ്രൊഫഷണൽ രേഖ ഒരു അവിശ്വസനീയമായ ലിസ്റ്റ് ഉണ്ട്.</text>
+  <text key="ender.devtool.profile_schema_invalid">പ്രൊഫൈലിംഗ് രേഖ പൂർണ്ണമല്ല അല്ലെങ്കിൽ മാറ്റം ആവശ്യമാണ്.</text>
+  <text key="ender.devtool.profile_storage_incompatible">ഈ വികസന പ്രവർത്തനത്തിന് സഹായകമാകുന്നില്ല.</text>
+  <text key="ender.devtool.profile_structure_invalid">ഒരു പ്രൊഫഷണൽ രേഖ ഒരു അവിശ്വസനീയമായ ഘടകമാണ്.</text>
+  <text key="ender.devtool.snapshot_file_invalid">ഏറ്റവും കൂടുതൽ {limit} MiB വരെ വായിക്കാവുന്ന പ്രൊഫൈൽ വിതരണം നൽകുക.</text>
+  <text key="ender.devtool.snapshot_incompatible">ഉയർന്ന ഉയർന്ന പ്രൊഫൈലുമായി ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്ന ഉയർന്നു.</text>
+  <text key="ender.devtool.span_status_invalid">ഒരു പ്രൊഫഷണൽ ഉയർന്ന നിലവിൽ അവിശ്വസനീയമായ നിലവിലുള്ളതാണ്.</text>
+  <text key="ender.devtool.database_incompatible">പ്രൊഫൈലിംഗ് ഓർഡർ തിരഞ്ഞെടുക്കുന്ന ഡാറ്റാബേറ്റിനെ പിന്തുടരുകയില്ല.</text>
+  <text key="ender.devtool.import_revision_invalid">ഉൽപ്പന്ന പ്രൊഫൈലിംഗ് പരിശോധന ശക്തമായിരിക്കണം.</text>
+  <text key="ender.devtool.profile_already_exists">നിലവിൽ ഒരു പ്രൊഫഷണൽ ഓർഡർ അപ്ഷൻ ചെയ്യാൻ കഴിയില്ല.</text>
+  <text key="ender.devtool.profile_duration_invalid">ഒരു പ്രൊഫഷണൽ മാർഗ്ഗത്തിൽ ഒരു നിരോധന കാലാവധി ഉണ്ട്.</text>
+  <text key="ender.devtool.profile_numbers_invalid">ഒരു പ്രൊഫൈലിംഗ് ഓർഡർ ഒരു അവിശ്വസനീയമായ հաշվետվություն അല്ലെങ്കിൽ മണിക്കൂറുകൾ ഉൾപ്പെടുന്നു.</text>
+  <text key="ender.devtool.profile_text_invalid">ഒരു പ്രൊഫഷണൽ ഫേസ്ബുക്ക് ഒരു അവിശ്വസനീയ ടെക്സ്ട്രേൽ ഫേസ്ബുക്ക് ഫേസ്ബുക്ക് ഫേസ്ബുക്ക്.</text>
+  <text key="ender.devtool.retention_invalid">പ്രൊഫൈലിംഗ് സംരക്ഷണ പരിഹാരം അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.devtool.storage_initialization_required">ഉപയോഗിക്കുന്നതിന് മുമ്പ് പ്രൊഫഷണൽ സംരക്ഷണം ആരംഭിക്കേണ്ടതാണ്.</text>
+  <text key="ender.devtool.storage_layout_conflict">പ്രൊഫൈലിംഗ് സ്റ്റോറിംഗ് ലെയിം പ്രതീക്ഷിച്ച ലെയിം തമ്മിൽ തമ്മിലുള്ള പ്രശ് നങ്ങളാണ്.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">പ്രൊഫൈലേഷൻ ഓപ്പറേഷൻ ഒരു സ്വതന്ത്ര ഓപ്പറേഷൻ ആവശ്യമാണ്.</text>
+  <text key="ender.devtool.stream_revision_invalid">സംരക്ഷിച്ച പ്രൊഫഷണൽ പരിശോധന അവിശ്വസനീയമാണ്.</text>
+</translations>

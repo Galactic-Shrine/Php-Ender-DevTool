@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profilio importo tikslas jau yra.</text>
+  <text key="ender.storage.profile_history_changed">Profilio istorija pasikeitė, kai ji buvo skaitoma.</text>
+  <text key="ender.storage.profile_stream_exists">Profilių srautas jau egzistuoja.</text>
+  <text key="ender.storage.profile_revision_conflict">Profilio srauto modifikacija pasikeitė.</text>
+  <text key="ender.devtool.export_destination_invalid">Eksportui profiliuoti reikia naujos, rašomos paskirties vietos.</text>
+  <text key="ender.devtool.export_incomplete">Profilių eksportas yra neišsamus. Saugoti išeities duomenis.</text>
+  <text key="ender.devtool.export_source_missing">Eksportui duomenų apie profiliavimą nėra.</text>
+  <text key="ender.devtool.import_verification_failed">Importuotų profiliavimo duomenų nebuvo galima patikrinti.</text>
+  <text key="ender.devtool.path_invalid">Plėtros skydelio kelias neteisingas.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Profiliavimo įrašo identifikatorius yra netinkamas arba dubliuojamas.</text>
+  <text key="ender.devtool.profile_list_invalid">Profiliavimo įraše yra neteisingas sąrašas.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profiliavimo įrašas yra neišsamus arba jį reikia konvertuoti.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Sukonfigūruota saugyklA nepalaiko šios kūrimo operacijos.</text>
+  <text key="ender.devtool.profile_structure_invalid">Profiliavimo įrašas turi netinkamą struktūrą.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Suteikti įskaitomą profilį eksporto ne daugiau kaip {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Eksportas yra nesuderinamas su pasirinktu vystymosi profiliu.</text>
+  <text key="ender.devtool.span_status_invalid">Profiliavimo matavimas turi netinkamą statusą.</text>
+  <text key="ender.devtool.database_incompatible">Profilių saugojimas nepalaiko pasirinktos duomenų bazės.</text>
+  <text key="ender.devtool.import_revision_invalid">Importuotas profiliavimas turi būti teigiamas.</text>
+  <text key="ender.devtool.profile_already_exists">Turimas profiliavimo įrašas negali būti perrašytas.</text>
+  <text key="ender.devtool.profile_duration_invalid">Profiliavimo matavimo trukmė yra netinkama.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Profiliavimo įraše yra neteisingas skaičius arba laiko žyma.</text>
+  <text key="ender.devtool.profile_text_invalid">Profiliavimo įraše yra neteisingas teksto laukas.</text>
+  <text key="ender.devtool.retention_invalid">Profilių išlaikymo nustatymai netinkami.</text>
+  <text key="ender.devtool.storage_initialization_required">Profilių saugojimas turi būti inicijuotas prieš naudojimą.</text>
+  <text key="ender.devtool.storage_layout_conflict">Profiliavimo saugyklos išdėstymas prieštarauja numatomam išdėstymui.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Saugojimo profiliavimas reikalauja nepriklausomos operacijos.</text>
+  <text key="ender.devtool.stream_revision_invalid">Saugoma profiliavimo modifikacija yra netinkama.</text>
+</translations>

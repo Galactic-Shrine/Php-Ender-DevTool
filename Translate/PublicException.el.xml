@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Ο στόχος εισαγωγής προφίλ υπάρχει ήδη.</text>
+  <text key="ender.storage.profile_history_changed">Το ιστορικό του προφίλ άλλαξε ενώ το διάβαζαν.</text>
+  <text key="ender.storage.profile_stream_exists">Η ροή του προφίλ υπάρχει ήδη.</text>
+  <text key="ender.storage.profile_revision_conflict">Η αναθεώρηση της ροής του προφίλ έχει αλλάξει.</text>
+  <text key="ender.devtool.export_destination_invalid">Η εξαγωγή προφίλ απαιτεί έναν νέο, εγγράψιμο προορισμό.</text>
+  <text key="ender.devtool.export_incomplete">Η εξαγωγή προφίλ είναι ελλιπής.</text>
+  <text key="ender.devtool.export_source_missing">Δεν υπάρχουν δεδομένα για την εξαγωγή.</text>
+  <text key="ender.devtool.import_verification_failed">Τα εισαγόμενα δεδομένα προφίλ δεν ήταν δυνατόν να επαληθευτούν. Διατήρηση των δεδομένων πηγής.</text>
+  <text key="ender.devtool.path_invalid">Η διαδρομή του πίνακα ανάπτυξης είναι άκυρη.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Ένα αναγνωριστικό εγγραφής προφίλ είναι άκυρο ή διπλό.</text>
+  <text key="ender.devtool.profile_list_invalid">Μια εγγραφή προφίλ περιέχει μια μη έγκυρη λίστα.</text>
+  <text key="ender.devtool.profile_schema_invalid">Το αρχείο προφίλ είναι ελλιπές ή απαιτεί μετατροπή.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Η διαμορφωμένη αποθήκευση δεν υποστηρίζει αυτή τη λειτουργία ανάπτυξης.</text>
+  <text key="ender.devtool.profile_structure_invalid">Ένα αρχείο προφίλ έχει μη έγκυρη δομή.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Αναγνώσιμη εξαγωγή προφίλ το πολύ {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Η εξαγωγή είναι ασύμβατη με το επιλεγμένο προφίλ ανάπτυξης.</text>
+  <text key="ender.devtool.span_status_invalid">Μια μέτρηση προφίλ έχει άκυρη κατάσταση.</text>
+  <text key="ender.devtool.database_incompatible">Η αποθήκευση προφίλ δεν υποστηρίζει την επιλεγμένη βάση δεδομένων.</text>
+  <text key="ender.devtool.import_revision_invalid">Η εισαγόμενη αναθεώρηση προφίλ πρέπει να είναι θετική.</text>
+  <text key="ender.devtool.profile_already_exists">Ένα υπάρχον αρχείο προφίλ δεν μπορεί να αντικατασταθεί.</text>
+  <text key="ender.devtool.profile_duration_invalid">Η μέτρηση προφίλ έχει άκυρη διάρκεια.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Ένα αρχείο προφίλ περιέχει έναν μη έγκυρο αριθμό ή χρονοσφραγίδα.</text>
+  <text key="ender.devtool.profile_text_invalid">Μια εγγραφή προφίλ περιέχει ένα μη έγκυρο πεδίο κειμένου.</text>
+  <text key="ender.devtool.retention_invalid">Οι ρυθμίσεις διατήρησης προφίλ είναι άκυρες.</text>
+  <text key="ender.devtool.storage_initialization_required">Η αποθήκευση προφίλ πρέπει να αρχίσει πριν από τη χρήση.</text>
+  <text key="ender.devtool.storage_layout_conflict">Η διάταξη αποθήκευσης προφίλ έρχεται σε αντίθεση με την αναμενόμενη διάταξη.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Η αποθήκευση προφίλ απαιτεί ανεξάρτητη λειτουργία.</text>
+  <text key="ender.devtool.stream_revision_invalid">Η αποθηκευμένη αναθεώρηση προφίλ είναι άκυρη.</text>
+</translations>

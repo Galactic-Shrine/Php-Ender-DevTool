@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Усё ж гэта — неад’емная частка народнай культуры.</text>
+  <text key="ender.storage.profile_history_changed">Афарызм (гр. aphorismos - выслоўе, у якім у трапнай, лаканічнай форме выказана значная і арыгінальная думка.</text>
+  <text key="ender.storage.profile_stream_exists">Упершыню прайшоў у інтэрнэт.</text>
+  <text key="ender.storage.profile_revision_conflict">Продаж або маркетынг гэта ўменне.</text>
+  <text key="ender.devtool.export_destination_invalid">Афарызм (гр. aphorismos - выслоўе, у якім у трапнай, лаканічнай форме выказана значная і арыгінальная думка.</text>
+  <text key="ender.devtool.export_incomplete">Заявы і абмоўкі пра абмежаванне адказнасці</text>
+  <text key="ender.devtool.export_source_missing">Няма дадзеных для экспорту.</text>
+  <text key="ender.devtool.import_verification_failed">Заявы і абмоўкі пра абмежаванне адказнасці</text>
+  <text key="ender.devtool.path_invalid">Пытанні па развіцці панелі невызначаны.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Афарызм (гр. aphorismos - выслоўе, у якім у трапнай, лаканічнай форме выказана значная і арыгінальная думка.</text>
+  <text key="ender.devtool.profile_list_invalid">Афіцыйная кніга ўключае невялікую ліст.</text>
+  <text key="ender.devtool.profile_schema_invalid">Афарызм (гр. aphorismos - выказванне) - выслоўе, у якім у трапнай, лаканічнай форме выказана значная і арыгінальная думка.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Такая віза не можа быць прадоўжана.</text>
+  <text key="ender.devtool.profile_structure_invalid">Афіцыйная кніга мае невялікую структуру.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Забяспечыць чытаевы профіль экспорт да {limit} МіБ.</text>
+  <text key="ender.devtool.snapshot_incompatible">Гэта выдатная платформа для выказвання маладымі людзьмі сваіх пазіцый, іх абмеркавання.</text>
+  <text key="ender.devtool.span_status_invalid">Медыцынскія даследаванні з&#x27;яўляюцца невялікімі.</text>
+  <text key="ender.devtool.database_incompatible">Загрузіць профіль не падтрымлівае выбраную базу дадзеных.</text>
+  <text key="ender.devtool.import_revision_invalid">Яго выкарыстоўваюць банкі для правядзення міжнародных валютных аперацый.</text>
+  <text key="ender.devtool.profile_already_exists">Заявы і абмоўкі пра абмежаванне адказнасці не могуць быць перапісаныя.</text>
+  <text key="ender.devtool.profile_duration_invalid">Медыцынскія даследаванні даюць невялікую даўжыню.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Афіцыйная кніга ўключае невялікую колькасць або часовы паказчык.</text>
+  <text key="ender.devtool.profile_text_invalid">Афіцыйная кніга ўключае невялікую тэксту.</text>
+  <text key="ender.devtool.retention_invalid">Заявы і абмоўкі пра абмежаванне адказнасці невядома.</text>
+  <text key="ender.devtool.storage_initialization_required">Засяроджанымі на тых пытаннях, якія недастаткова асветлены і/або з’яўляюцца адпрэчанымі.</text>
+  <text key="ender.devtool.storage_layout_conflict">Афарызм (гр. aphorismos - выказванне) - выслоўе, у якім у трапнай, лаканічнай форме выказана значная і арыгінальная думка.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Аналіз паказаў, што выдатак кармавых адзінак на 1 кг прыбаўлення на новых.</text>
+  <text key="ender.devtool.stream_revision_invalid">Засяроджанымі на тых пытаннях, якія недастаткова асветлены і/або з’яўляюцца небяспечнымі.</text>
+</translations>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profile Import Target ya ce.</text>
+  <text key="ender.storage.profile_history_changed">The profile history shi shi ne a lokacin da ya ce.</text>
+  <text key="ender.storage.profile_stream_exists">The profile stream ya ce.</text>
+  <text key="ender.storage.profile_revision_conflict">The profile stream review has changed.</text>
+  <text key="ender.devtool.export_destination_invalid">The profiling export requires a new, kayayyakin da kayayyakin.</text>
+  <text key="ender.devtool.export_incomplete">The profiling export is incomplete. Tsarin kayan data.</text>
+  <text key="ender.devtool.export_source_missing">Yana da wani profiling data a kan export.</text>
+  <text key="ender.devtool.import_verification_failed">The impored profiling data could not be verified. Tsarin kayan data.</text>
+  <text key="ender.devtool.path_invalid">The development panel path ne mai amfani.</text>
+  <text key="ender.devtool.profile_identifier_invalid">A profiling record identifier ne mai kyau ko mai kyau.</text>
+  <text key="ender.devtool.profile_list_invalid">A profiling record yana da wani invalid list.</text>
+  <text key="ender.devtool.profile_schema_invalid">The profiling record is incomplete ko ya ce a cikin ƙarfin.</text>
+  <text key="ender.devtool.profile_storage_incompatible">The configured kayan aiki don sa&#x27;an aiki a wannan development.</text>
+  <text key="ender.devtool.profile_structure_invalid">A profiling record has a invalid structure.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Sauke a kan tsarewa profily da kuma mai kyau {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Sauke ne mai sauke da sauke da sauke da sauke.</text>
+  <text key="ender.devtool.span_status_invalid">A profilling matsa ne a cikin wani invalid status.</text>
+  <text key="ender.devtool.database_incompatible">The profiling kayan aiki don sauri don sauri database.</text>
+  <text key="ender.devtool.import_revision_invalid">Sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an.</text>
+  <text key="ender.devtool.profile_already_exists">Ya&#x27;yan profiling kayan aiki ne ka iya sauke.</text>
+  <text key="ender.devtool.profile_duration_invalid">A profilling ta hanyar da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani da wani.</text>
+  <text key="ender.devtool.profile_numbers_invalid">A profiling record yana da wani invalid count ko timestamp.</text>
+  <text key="ender.devtool.profile_text_invalid">A profiling record yana da kayan kayan kayan kayan kayan.</text>
+  <text key="ender.devtool.retention_invalid">The profiling tafiya da aka tsayawa.</text>
+  <text key="ender.devtool.storage_initialization_required">The profiling kayayyakin za a iya kafa a kan amfani.</text>
+  <text key="ender.devtool.storage_layout_conflict">The profiling kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profiling kayayyakin za a iya aiki a kan da kayayyakin.</text>
+  <text key="ender.devtool.stream_revision_invalid">The kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin kayayyakin.</text>
+</translations>

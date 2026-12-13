@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="el" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>Ο στόχος εισαγωγής προφίλ υπάρχει ήδη.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>Το ιστορικό του προφίλ άλλαξε ενώ το διάβαζαν.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>Η ροή του προφίλ υπάρχει ήδη.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>Η αναθεώρηση της ροής του προφίλ έχει αλλάξει.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>Η εξαγωγή προφίλ απαιτεί έναν νέο, εγγράψιμο προορισμό.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>Η εξαγωγή προφίλ είναι ελλιπής.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>Δεν υπάρχουν δεδομένα για την εξαγωγή.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>Τα εισαγόμενα δεδομένα προφίλ δεν ήταν δυνατόν να επαληθευτούν. Διατήρηση των δεδομένων πηγής.</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>Η διαδρομή του πίνακα ανάπτυξης είναι άκυρη.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>Ένα αναγνωριστικό εγγραφής προφίλ είναι άκυρο ή διπλό.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>Μια εγγραφή προφίλ περιέχει μια μη έγκυρη λίστα.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>Το αρχείο προφίλ είναι ελλιπές ή απαιτεί μετατροπή.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>Η διαμορφωμένη αποθήκευση δεν υποστηρίζει αυτή τη λειτουργία ανάπτυξης.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>Ένα αρχείο προφίλ έχει μη έγκυρη δομή.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>Αναγνώσιμη εξαγωγή προφίλ το πολύ {limit} MiB.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>Η εξαγωγή είναι ασύμβατη με το επιλεγμένο προφίλ ανάπτυξης.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>Μια μέτρηση προφίλ έχει άκυρη κατάσταση.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>Η αποθήκευση προφίλ δεν υποστηρίζει την επιλεγμένη βάση δεδομένων.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>Η εισαγόμενη αναθεώρηση προφίλ πρέπει να είναι θετική.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>Ένα υπάρχον αρχείο προφίλ δεν μπορεί να αντικατασταθεί.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>Η μέτρηση προφίλ έχει άκυρη διάρκεια.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>Ένα αρχείο προφίλ περιέχει έναν μη έγκυρο αριθμό ή χρονοσφραγίδα.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>Μια εγγραφή προφίλ περιέχει ένα μη έγκυρο πεδίο κειμένου.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>Οι ρυθμίσεις διατήρησης προφίλ είναι άκυρες.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>Η αποθήκευση προφίλ πρέπει να αρχίσει πριν από τη χρήση.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>Η διάταξη αποθήκευσης προφίλ έρχεται σε αντίθεση με την αναμενόμενη διάταξη.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>Η αποθήκευση προφίλ απαιτεί ανεξάρτητη λειτουργία.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>Η αποθηκευμένη αναθεώρηση προφίλ είναι άκυρη.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

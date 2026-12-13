@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">El destí d&#x27; importació del perfil ja existeix.</text>
+  <text key="ender.storage.profile_history_changed">L&#x27; historial del perfil ha canviat mentre estava sent llegit.</text>
+  <text key="ender.storage.profile_stream_exists">El flux del perfil ja existeix.</text>
+  <text key="ender.storage.profile_revision_conflict">La revisió del flux de perfils ha canviat.</text>
+  <text key="ender.devtool.export_destination_invalid">L&#x27; exportació de perfilat requereix un nou destí i escriptura.</text>
+  <text key="ender.devtool.export_incomplete">L&#x27; exportació del perfilat és incompleta. Informar les dades de la font.</text>
+  <text key="ender.devtool.export_source_missing">No hi ha dades a exportar en fer perfils.</text>
+  <text key="ender.devtool.import_verification_failed">No s&#x27; han pogut verificar les dades importades en fer perfils. Comproveu les dades de la font.</text>
+  <text key="ender.devtool.path_invalid">El plafó de desenvolupament no és vàlid.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Un identificador del registre de perfils no és vàlid o duplicat.</text>
+  <text key="ender.devtool.profile_list_invalid">Un registre de perfils conté una llista no vàlida.</text>
+  <text key="ender.devtool.profile_schema_invalid">El registre del perfilat és incomplet o requereix conversió.</text>
+  <text key="ender.devtool.profile_storage_incompatible">L&#x27; emmagatzematge configurat no permet aquesta operació de desenvolupament.</text>
+  <text key="ender.devtool.profile_structure_invalid">Un registre de perfils té una estructura no vàlida.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Proporciona una exportació del perfil llegible a la majoria de {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">L&#x27; exportació és incompatible amb el perfil de desenvolupament seleccionat.</text>
+  <text key="ender.devtool.span_status_invalid">Una mesura de perfils té un estat no vàlid.</text>
+  <text key="ender.devtool.database_incompatible">L&#x27; emmagatzematge de perfils no permet la base de dades seleccionada.</text>
+  <text key="ender.devtool.import_revision_invalid">La revisió importada en fer perfils ha de ser positiva.</text>
+  <text key="ender.devtool.profile_already_exists">No es pot sobreescriure un registre existent de perfilat.</text>
+  <text key="ender.devtool.profile_duration_invalid">Una mesura de perfilat té una durada no vàlida.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Un registre de perfils conté un comptador o una marca horària incorrecta.</text>
+  <text key="ender.devtool.profile_text_invalid">Un registre de perfils conté un camp de text no vàlid.</text>
+  <text key="ender.devtool.retention_invalid">Els paràmetres de retenció dels perfils no són vàlids.</text>
+  <text key="ender.devtool.storage_initialization_required">Cal inicialitzar l&#x27; emmagatzematge de perfils abans d&#x27; usar- lo.</text>
+  <text key="ender.devtool.storage_layout_conflict">El conflicte de disposició d&#x27; emmagatzematge perfilat amb la disposició esperada.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">L&#x27; emmagatzematge de Proficció requereix una operació independent.</text>
+  <text key="ender.devtool.stream_revision_invalid">La revisió desada en el perfilat no és vàlida.</text>
+</translations>

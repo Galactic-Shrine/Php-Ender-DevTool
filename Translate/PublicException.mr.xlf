@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="mr" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>आता आयात लक्ष्य आहे.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>प्रिंसिपल इतिहास वाचल्यावर बदलला होता.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>प्रोफाइल स्ट्रीम आता आहे.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>प्रोफाइल स्ट्रीम संपादन बदलला आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>प्रोफाइल निर्यात एक नवीन, लिखित स्थिती आवश्यक आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>प्रोफाइल निर्यात पूर्ण आहे. स्रोत डेटा सादर करा.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>निर्यात करण्यासाठी प्रोफाइल डेटा नाही.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>आयातित प्रोफाइल डेटा सत्यापित होऊ शकत नाही. स्रोत डेटा सादर करा.</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>विकास पॅनल मार्ग अयोग्य आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>एक प्रोफाइल रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉर्डिंग रिकॉ</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>एका प्रोफाइल रिकॉर्डमध्ये अयोग्य सूची आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>प्रोफाइल रिकॉर्ड पूर्ण नाही किंवा परिवर्तनाची गरज आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>कॉन्फ़िगर स्टोरेज हा विकास कार्य समर्थन नाही.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>एक प्रोफाइल रिकॉर्ड एक अयोग्य संरचना आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>यासाठी अधिकतम {limit} मिबीचा वाचनीय प्रोफाइल निर्यात करा.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>निर्यात चुनावी विकास प्रोफाइलाशी असंगत आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>एक प्रोफाइल मापदंड अयोग्य आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>प्रोफाइल स्टोरेज चुनावी डेटाबेसचा समर्थन नाही.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>आयातित प्रोफाइलची संशोधना सकारात्मक असेल.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>एक अस्तित्ववादी प्रोफाइल रिकॉर्ड अतिरिक्त लिहिणे शकत नाही.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>एक प्रोफाइल मापदंड अयोग्य अवधि आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>एक प्रोफाइल रिकॉर्ड एक अयोग्य गिनती किंवा टाइमस्टॅम्प आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>एक प्रोफाइल रिकॉर्ड एक अयोग्य टेक्स्ट फ़ॅल्ड आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>प्रोफाइल रेटिंग परिस्थिती अयोग्य आहेत.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>प्रोफाइल स्टोरेज वापरण्यापूर्वी प्रारंभ करावा लागेल.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>प्रोफाइल स्टोरेज लेआउट अपेक्षित लेआउटशी विरोधात आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>प्रोफाइल स्टोरेज एक स्वतंत्र ऑपरेशन आवश्यक आहे.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी, शेवटी.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

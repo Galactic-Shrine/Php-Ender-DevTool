@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Cel importu profilu już istnieje.</text>
+  <text key="ender.storage.profile_history_changed">Historia profilu zmieniła się, gdy była czytana.</text>
+  <text key="ender.storage.profile_stream_exists">Strumień profilu już istnieje.</text>
+  <text key="ender.storage.profile_revision_conflict">Zmieniła się wersja strumienia profilu.</text>
+  <text key="ender.devtool.export_destination_invalid">Eksport profilowania wymaga nowego, zapisanego miejsca przeznaczenia.</text>
+  <text key="ender.devtool.export_incomplete">Eksport profilowania jest niekompletny.</text>
+  <text key="ender.devtool.export_source_missing">Eksportowanie danych profilujących nie istnieje.</text>
+  <text key="ender.devtool.import_verification_failed">Importowane dane profilowania nie mogły zostać zweryfikowane.</text>
+  <text key="ender.devtool.path_invalid">Ścieżka panelu deweloperskiego jest nieprawidłowa.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Identyfikator rekordu profilowania jest nieprawidłowy lub powielony.</text>
+  <text key="ender.devtool.profile_list_invalid">Rekord profilowania zawiera nieprawidłową listę.</text>
+  <text key="ender.devtool.profile_schema_invalid">Rejestr profilowania jest niekompletny lub wymaga konwersji.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Konfigurowana pamięć masowa nie obsługuje tej operacji rozwoju.</text>
+  <text key="ender.devtool.profile_structure_invalid">Rekord profilowania ma nieprawidłową strukturę.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Zapewnienie czytelnego eksportu profilu o wartości nie większej niż {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Eksport jest niezgodny z wybranym profilem rozwoju.</text>
+  <text key="ender.devtool.span_status_invalid">Pomiar profilowania ma niepoprawny status.</text>
+  <text key="ender.devtool.database_incompatible">Magazynowanie profili nie obsługuje wybranej bazy danych.</text>
+  <text key="ender.devtool.import_revision_invalid">Zaimportowana rewizja profilowania musi być pozytywna.</text>
+  <text key="ender.devtool.profile_already_exists">Istniejący zapis profilowania nie może być nadpisany.</text>
+  <text key="ender.devtool.profile_duration_invalid">Pomiar profilowania ma nieprawidłowy czas trwania.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Rekord profilowania zawiera niepoprawną liczbę lub znacznik czasu.</text>
+  <text key="ender.devtool.profile_text_invalid">Rekord profilowania zawiera nieprawidłowe pole tekstowe.</text>
+  <text key="ender.devtool.retention_invalid">Ustawienia retencji profilowania są nieprawidłowe.</text>
+  <text key="ender.devtool.storage_initialization_required">Przed użyciem należy zainicjować przechowywanie profili.</text>
+  <text key="ender.devtool.storage_layout_conflict">Układ zapisu profili jest sprzeczny z przewidywanym układem.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profilowanie pamięci masowej wymaga niezależnej operacji.</text>
+  <text key="ender.devtool.stream_revision_invalid">Zapisana zmiana profilowania jest nieprawidłowa.</text>
+</translations>

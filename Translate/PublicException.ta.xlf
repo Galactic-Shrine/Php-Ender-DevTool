@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ta" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>முன்பதிவு செய்வதற்கான இலக்கு இப்போது உள்ளது.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>முகவரி வரலாறு அது படிக்க போது மாற்றப்பட்டது.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>முன்பதிவு முன்பதிவு இப்போது உள்ளது.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>profile stream மாற்றம் செய்யப்பட்டது.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>ஆங்கிலத்தில் இதை Single Orgasm, Multiple Orgasm என்று கூறுகிறார்கள்.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>பின் Personal Information,Contact Information னை நிரப்பவும் .</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>அதைவிடவரைமுறை விளக்கமும், Technical information உம் பயனுள்ளவை.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>பின் Personal Information,Contact Information னை நிரப்பவும் .</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>The development panel path is invalid என்பார்கள்.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>• இறுதியாக, Reportable status ஐ தேர்ந்தெடுக்கவும் அதாவது Reportable அல்லது Non reportable அல்லது All ஐ தேர்ந்தெடுக்கவும்.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>ஒரு Profile பதிவு ஒரு தவறான பட்டியலை உள்ளது.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>• இறுதியாக, Reportable status ஐ தேர்ந்தெடுக்கவும் அதாவது Reportable அல்லது Non reportable அல்லது All ஐ தேர்ந்தெடுக்கவும்.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>இந்த வடிவமைப்பு செயல்பாடுகளை ஆதரிப்பதில்லை இந்த கட்டமைக்கப்பட்ட சேமிப்பு.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>ஒரு கணக்கெடுப்பு பதிவு ஒரு தவறான கட்டமைப்பு உள்ளது.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>{limit} MiB க்கு ஒரு வாசிக்க முடியும் வடிவமைப்பு வெளியீடு வழங்குங்கள்.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>விபத்துகள், பிரச்சனைகள் தான் முதல் பக்கச் செய்தியாக்கப்பட்டு, exceptions are standardized!</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>ஒரு கணக்கெடுப்பின் நிலை தவறான நிலை உள்ளது.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>மெனுவில் தோன்றும், Staff details ஐ Click செய்யவும்.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>ஆங்கிலத்தில் இதை Single Orgasm, Multiple Orgasm என்றும் கூறுகிறார்கள்.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>ஒரு நிலையான கணக்கெடுப்பு பதிவு எழுத முடியாது.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>ஒரு Profile Measurement ஒரு தவறான காலம் உள்ளது.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>ஒரு கணக்கெடுப்பு பதிவு ஒரு தவறான கணக்கெடுப்பு அல்லது மணி அட்டவணை உள்ளது.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>A profile record contains an invalid text field என்பதன் சுருக்கமாகும்.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>Profiling retention அமைப்புகள் தவறானவை.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>முன்மொழிந்து , வழிமொழிந்துவிட்டால் அதற்குத்தானே first priority.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>The profile storage layout conflicts with the expected layout.தொடர்ந்து படிக்கவும்</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>மெனுவில் தோன்றும், Staff details ஐ Click செய்யவும்.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>பதிவிறக்கம் செய்க Profile Revision is invalid.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

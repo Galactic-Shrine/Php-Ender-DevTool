@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Haku soo xiriir oo ku soo xiriir oo ku soo xiriir.</text>
+  <text key="ender.storage.profile_history_changed">Profil History waxaa ka mid ka mid ka mid ka mid ka mid ka mid ka mid ah.</text>
+  <text key="ender.storage.profile_stream_exists">Profyl Stream ayaa ku saabsan.</text>
+  <text key="ender.storage.profile_revision_conflict">Profyl Stream uu uu uu uu uu uu uu uu uu uu.</text>
+  <text key="ender.devtool.export_destination_invalid">Haku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.</text>
+  <text key="ender.devtool.export_incomplete">Haku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.</text>
+  <text key="ender.devtool.export_source_missing">Ma soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.</text>
+  <text key="ender.devtool.import_verification_failed">Haku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.</text>
+  <text key="ender.devtool.path_invalid">Haku la la la la la la la la la la la la la la la la la la la la la la la.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Haku ku saabsan profiil record is inaal oo ku saabsan inaal oo ku saabsan inaal oo ku saabsan inaal.</text>
+  <text key="ender.devtool.profile_list_invalid">Haku profiil ayaa ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profyling record waa intax oo ku saabsan ama ku saabsan conversion.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Maqaarka ah oo ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan.</text>
+  <text key="ender.devtool.profile_structure_invalid">Haku soo xiriir waa ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</text>
+  <text key="ender.devtool.snapshot_incompatible">Haku soo xiriir waa in ay soo xiriir oo soo xiriir oo soo xiriir.</text>
+  <text key="ender.devtool.span_status_invalid">Haku ku saabsan profiil waa in ay in ay in ay in ay in ay in ay in ay in ay in ay in ay in ay in ay.</text>
+  <text key="ender.devtool.database_incompatible">Haku soo xiriir oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</text>
+  <text key="ender.devtool.import_revision_invalid">Ma soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.</text>
+  <text key="ender.devtool.profile_already_exists">Ma soo xiriir ee profiil waa in ay ka mid ah oo ka mid ah.</text>
+  <text key="ender.devtool.profile_duration_invalid">Haku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Haku profiil ayaa ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</text>
+  <text key="ender.devtool.profile_text_invalid">Haku profiil ayaa ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.</text>
+  <text key="ender.devtool.retention_invalid">Qalabka ah oo ku saabsan profileer waa inaal.</text>
+  <text key="ender.devtool.storage_initialization_required">Haku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.</text>
+  <text key="ender.devtool.storage_layout_conflict">Profileer ah ah ah ah ah ah oo ay soo xiriir ah oo ku saabsan ah.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profiling ah oo ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii ay ku dib markii.</text>
+  <text key="ender.devtool.stream_revision_invalid">Haku soo xiriir ee profiil waa mid ka mid ah.</text>
+</translations>

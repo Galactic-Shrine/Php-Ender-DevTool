@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="yi" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>די פּרייַבן פּרייַבן פּרייַבן פּרייַבן כבר קיים.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>דער פרופיל היסטוריה איז געניגן מיט די קריאה.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>דער פרופיל זען כבר קיים.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>דער פרופיל רייַבן איז שינוי.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>די פרופיל אַצוואַנץ זקוק אַ חדש, כתיבה יעד.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>די פרופיל פון די ייצוא איז אינפלייט. שמור די מקור נתונים.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>אין די פרופיל אַדאַם צו ייצוא.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>די דאַפאַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיוואַטיווייַ.</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>דער פאנל פאנל פאנל פאנל פאנל פאנל פאנל פאנל</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>אַ פרופיל אַ קראָפּ אינדיקטור איז אינטליגנטיע או דיפּליע.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>אַ פרופיל אַ קאַטור אין אַ רשימה אין פאַקל.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>די פרופיל אַפּראָפּ אין אַפּפּראָפּ או זקוק די קונצייטינג.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>די קוואַפאַגריינד שטאַגריינד אין תמיכה אין דעם פיתוח פעולת.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>אַ פרופיל אַ קטע האט אַ פאַקלסטאַסטאַסטאַ.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>סאַציע אַ רייַך פרופיל ייצוא פון עד {limit} MiB.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>די ייצוא איז אינטראקטיבי מיט די נבחן פרופיל פיתוח.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>אַ פרופיל אַ מאַרטען איז אַ אינפלייקט סטאַטיע.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>דער פרופיל אַסטאָגן אין אַ תמיכה פון די באָצוואַנץ אַסטאָגן.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>די פּרייַבן פּרייַבן פּרייַבן פּרייַבן פּרייַבן פּרייַבן פּרייַבן פּרייַבן.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>אין די פרופיל אין די פרופיל אין די פרופיל אין די פרופיל.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>אַ פרופיל אַ מאַרץ האט אַ נייַבן א טמפרטורה.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>אַ פרופיל אַ קראָפּ אין אַ אינפלייקט אַ קראָפּ אָדער אַ טיימסטאַמפ.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>אַ פרופיל אַ קערסט האט אַ אינפלייקט טקסט שדה.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>די פרופיל אַמעטאַנס זענען אפקט.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>די פרופיל אַסטאַגריינג חייב איז יציאליזע לפני שימוש.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>די פרופיל אַסטאַגרייקט איז אַ קונפליקט מיט די צפוי אַסטאַגרייקט.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>די פּרייַבן פּרייַבן איז זקוק לעסק איז געווען א פועל עצמאי.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>די פּרייַבן פּרייַבן פּרייַבן פּרייַבן פּרייַבן פּרייַבן פּרייַבן פּרייַבן פּרייַבן.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

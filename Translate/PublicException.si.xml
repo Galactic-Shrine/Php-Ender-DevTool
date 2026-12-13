@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල</text>
+  <text key="ender.storage.profile_history_changed">ප්රතිඵල ඉතිහාසය කියවීමේදී වෙනස් විය.</text>
+  <text key="ender.storage.profile_stream_exists">ප්රතිඵල ප්රතිඵල ප්රතිඵල දැන් තියෙනවා.</text>
+  <text key="ender.storage.profile_revision_conflict">ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල වෙනස් වී ඇත.</text>
+  <text key="ender.devtool.export_destination_invalid">ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය</text>
+  <text key="ender.devtool.export_incomplete">ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය</text>
+  <text key="ender.devtool.export_source_missing">ප්රතිඵලදායී දත්ත ආකෘති කිරීමට නැත.</text>
+  <text key="ender.devtool.import_verification_failed">ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය</text>
+  <text key="ender.devtool.path_invalid">වර්ධනය ප්රදේශය අසාර්ථකයි.</text>
+  <text key="ender.devtool.profile_identifier_invalid">ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය</text>
+  <text key="ender.devtool.profile_list_invalid">ප්රතිඵල ලැයිස්තුවක් අසාර්ථක ලැයිස්තුවක් ඇතුළත් වේ.</text>
+  <text key="ender.devtool.profile_schema_invalid">ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය.</text>
+  <text key="ender.devtool.profile_storage_incompatible">පරිගණක සැපයුම් මෙම වර්ධනය ක්රියාකාරීත්වය සහාය නොකරයි.</text>
+  <text key="ender.devtool.profile_structure_invalid">ප්රතිඵල ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීම.</text>
+  <text key="ender.devtool.snapshot_file_invalid">වැඩිම වශයෙන් {limit} MiB හි කියවනු ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය.</text>
+  <text key="ender.devtool.snapshot_incompatible">ආදායම තෝරාගත් වර්ධන ප්රතිඵල සමඟ අසාර්ථක වේ.</text>
+  <text key="ender.devtool.span_status_invalid">ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල</text>
+  <text key="ender.devtool.database_incompatible">ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය.</text>
+  <text key="ender.devtool.import_revision_invalid">ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල</text>
+  <text key="ender.devtool.profile_already_exists">සැබෑ ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය නොවේ.</text>
+  <text key="ender.devtool.profile_duration_invalid">ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල</text>
+  <text key="ender.devtool.profile_numbers_invalid">ප්රතිඵල ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීම.</text>
+  <text key="ender.devtool.profile_text_invalid">ප්රතිඵල ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීමේ ලියාපදිංචි කිරීම.</text>
+  <text key="ender.devtool.retention_invalid">ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය</text>
+  <text key="ender.devtool.storage_initialization_required">ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය</text>
+  <text key="ender.devtool.storage_layout_conflict">ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය ප්රතිපත්තිය</text>
+  <text key="ender.devtool.storage_transaction_incompatible">පර්ෆියුම් පර්ෆියුම් පර්ෆියුම් පර්ෆියුම් පර්ෆියුම් පර්ෆියුම් පර්ෆියුම් අවශ්ය වේ.</text>
+  <text key="ender.devtool.stream_revision_invalid">ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල නොවේ.</text>
+</translations>

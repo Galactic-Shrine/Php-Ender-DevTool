@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ne" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>यसका लागि आउटपुटको लक्ष्य हो ।</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>उनका इतिहास परिवर्तन हुन थालेको छ ।</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>अब प्रोफ़ाइल प्रवाह हो ।</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>प्रोफ़ाइल प्रवाह संशोधन परिवर्तन भएको छ ।</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>पुस्तकालय हुनुभन्दा महत्त्वपूर्ण पक्ष हो– त्यहाँ उत्कृष्ट पुस्तक उपलब्ध हुनु ।</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>खुल्ला डाटा प्रत्यक्ष, व्यक्तिगत र स्थान विशेष (जीआइएस) को हुन सक्दछ ।</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>यहाँको प्रोफाइलको डेटा निर्यात हुन नसक्दा ।</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>त्यसैले ‘डेटा डिटेक्टिभ’ का लागि छनोट भएका व्यक्तिले ‘जहाँ डेटा छ, त्यही पुग्ने’ हैसियत राख्नेछन् ।</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>विकास पैनल मार्ग अभाव छ ।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>अट्रावस दास डिस्को को उपयोग गर्न को लागी, यसको उपयोग को रूप मा डिजाइन गर्न को लागि उपयुक्त छ।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>एक सूची र एक सूची र एक सूची र एक सूची र एक सूची र एक सूची।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>अक्सर पार्टनरकाबीचमा एकअर्काको लागि केही किसिमका प्रश्न हुनेगर्छ [...]</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>यसै सिलसिला र प्रक्रियामा यो सहमति अवश्य नयाँ कदम बन्न पुगेको छ ।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>एक प्रिंसिपल रिकॉर्डको असफल संरचना छ ।</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>निर्यातले चयनित विकास प्रोफाइलको साथ असंगत छ।</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>एक प्रिंसिपल मापदण्डको अभाव छ ।</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>त्यसैले ‘डेटा डिटेक्टिभ’ का लागि छनोट भएका व्यक्तिले ‘जहाँ डेटा छ, त्यही पुग्ने’ हैसियत राख्नेछन् ।</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>निर्यातको प्रोफाइलको संशोधन सकारात्मक हो ।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>नयाँ इतिहास रच्दै राणा महासंघको १८औँ अध्यक्षमा निर्वाचित हो ।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>एक अवधिको अवधि अयोग्य छ ।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>एक पदोन्नति गर्नुहोस् ग्लोबल नागरिकताको डेमोक्रेटिक चार्ट, त्यो पूरै मानव अधिकारको घोषणा (नागरिक, राजनीतिक र सामाजिक आर्थिक)।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>एक प्रिंसिपल र एक अयोग्य पाठ क्षेत्र हो ।</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>प्रोफाइल रेटिनेशन रेटिनेशन रेटिनेशन रेटिनेशन अनिल छ ।</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>जसले बढी पैसा दिन्छ, उसैलाई बजेट छुट्याई दिन्थे ।</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>त्यस्तै, कोलेस्टोरका डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल डिजिटल।</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>रिसोर्टको काममा स्वतन्त्र गतिविधि आवश्यक छ ।</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>रिकॉर्ड रिकॉर्ड रिकॉर्ड रिकॉर्ड रिकॉर्ड रिकॉर्ड रिकॉर्ड रिकॉर्ड नै हो ।</target></trans-unit>
+    </body>
+  </file>
+</xliff>

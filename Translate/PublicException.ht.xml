@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profil nan endivèsite eksiste deja.</text>
+  <text key="ender.storage.profile_history_changed">Lojisyèl nan profil yo te modifye pandan ke li te lis.</text>
+  <text key="ender.storage.profile_stream_exists">Li nan profil yo te deja egziste.</text>
+  <text key="ender.storage.profile_revision_conflict">Yon revizyon nan pwopriyete a se modifye.</text>
+  <text key="ender.devtool.export_destination_invalid">Profilasyon ekspòtasyon bezwen yon nouvo, ekri destinasyon.</text>
+  <text key="ender.devtool.export_incomplete">Ekspòtasyon nan profiling se incomplete. Rete done kay la.</text>
+  <text key="ender.devtool.export_source_missing">pa gen done profilasyon pou ekspòte.</text>
+  <text key="ender.devtool.import_verification_failed">Dapilè nan profilè yo importe yo pa ka vwayaj. Rete done kay la.</text>
+  <text key="ender.devtool.path_invalid">Panèl pwòp pwòp pwòp pwòp pwòp pwòp pwòp pwòp pwòp pwòp pwòp pwòp pwòp.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Yon ID rekòmand profil an se invalid oswa duplikat.</text>
+  <text key="ender.devtool.profile_list_invalid">Yon rekòmand profil ki gen yon list invalid.</text>
+  <text key="ender.devtool.profile_schema_invalid">Rekòmand nan profil se incomplete oswa bezwen konvèsyon.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Konfigurasyon an depo pa bay sou operasyon sa a.</text>
+  <text key="ender.devtool.profile_structure_invalid">Yon rekòmand profil ki gen yon konstriksyon invalid.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Pwodwi yon ekspòtasyon pwopriyete lis pou plis pase {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Ekspòtasyon se incompatib ak pwopriyete pwopriyete ki chwazi.</text>
+  <text key="ender.devtool.span_status_invalid">Yon pwopriyete yon pwopriyete gen yon status invalid.</text>
+  <text key="ender.devtool.database_incompatible">Depozitè profil yo pa bay sou baze baze baze ki selekte.</text>
+  <text key="ender.devtool.import_revision_invalid">Yon revizyon nan pwopriyete nan impozite dwe pozitif.</text>
+  <text key="ender.devtool.profile_already_exists">Yon rekòmandasyon profil ki egziste pa ka overwritten.</text>
+  <text key="ender.devtool.profile_duration_invalid">Yon pwopriyete yon pwopriyete gen yon durasyon invalid.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Yon rekòmand profil ki gen yon kont invalid oswa timestamp.</text>
+  <text key="ender.devtool.profile_text_invalid">Yon rekòmand profil ki gen yon kay la nan tèks invalid.</text>
+  <text key="ender.devtool.retention_invalid">Konplèman konfò konfò konfò konfò konfò konfò konfò konfò konfò.</text>
+  <text key="ender.devtool.storage_initialization_required">Depozitasyon nan profil yo dwe initialize prèske sèvi ak.</text>
+  <text key="ender.devtool.storage_layout_conflict">Lojisyèl depans pwopriyete nan konplike ak lojisyèl espesyalize.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profilasyon depann bezwen yon operasyon an independans.</text>
+  <text key="ender.devtool.stream_revision_invalid">Yon revizyon nan pwofil ki te kaybye se invalid.</text>
+</translations>

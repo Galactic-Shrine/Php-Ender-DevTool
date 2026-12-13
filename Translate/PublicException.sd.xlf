@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="sd" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>اُن جو اُميد اُميد اُميد اُميد اُميد موجود آهي.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>ڪتاب جي تاريخ بدلندي آهي جڏهن ان کي پڙهيو وڃي ٿو.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>ان جو پروفائل حالانڪ موجود آهي.</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>پروفيئر سٽنگ جي ترميم بدلندي آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>پر هن لاءِ هڪ جدید، لکيل مقصد ضرورت آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>ان جو اعداد و شمار ڪامل نه آهي، ان جو اعداد و شمار محفوظ آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>اعداد و شمار جي اعداد و شمار جي اعداد و شمار جي اعداد و شمار جي اعداد و شمار جي اعداد و شمار ۾ نه آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد.</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>ان جي پاليندڙ جي پاليندڙ ڪو نه آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>هڪ پروفائلنگ ریکارڈ نمبر معطل آهي يا دوبل ڪيو ويو آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>هڪ پروفائلنگ ریکارڈ ڪوئي ریکارڈ شامل آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>پروفائلنگ ریکارڈ ناقص آهي يا تبدیل ڪرڻ جي ضرورت آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>ان جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخزين جي تخ</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>هڪ پروفائلنگ ریکارڈ هڪ معذور ساختار آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>اُن کي وڌيڪ {limit} ميبل تي پڙھڻ لاءِ اُن جو اُميد ڪرڻ لاءِ آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>ان جي تصدير انتخابي نموني پروفيئر سان متفق نه آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>هڪ پروفائلنگ معيار ڪوئي حالت آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>پروفائلنگ جي ذخائر انتخابي اعداد و شمار جي حمایت نه ڪري ٿو.</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>ان جي تصنيف جي تصنيف جي تصنيف جي تصنيف جي تصنيف مثبت آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>موجودہ پروفائلنگ ریکارڈ کي غالب لاٿو نه آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>هڪ پروفيئرنگ ميشن کي معطل مدت آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>هڪ پروفائلنگ ریکارڈ ڪوئي اعداد و شمار يا وقت نمبر شامل آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>هڪ پروفائلنگ ریکارڈ هڪ معذور نصي فائل شامل آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>پر، پروفائلنگ رڪڻ جي ترتیبات ناممکن آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>پروفيئرنگ جي ذخائر استعمال ڪرڻ کان اڳ شروع ڪرڻ جي ضرورت آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>پروفيئرنگ جي ذخائر جي ترتيب انتظار جي ترتيب سان تناقض آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>پروفيئرنگ جي ذخائر ۾ مستقل عمل جي ضرورت آهي.</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>پر، محفوظ پروفائلنگ جو ترميم ناممکن آهي.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

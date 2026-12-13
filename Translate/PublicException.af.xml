@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Die profiel-importdoel is reeds bestaan.</text>
+  <text key="ender.storage.profile_history_changed">Die profiel geskiedenis verander terwyl dit lees was.</text>
+  <text key="ender.storage.profile_stream_exists">Die profielstrom is reeds bestaan.</text>
+  <text key="ender.storage.profile_revision_conflict">Die profiel-strom-revisie is verander.</text>
+  <text key="ender.devtool.export_destination_invalid">Die profiel-export vereis &#x27;n nuwe, geskryf bestemming.</text>
+  <text key="ender.devtool.export_incomplete">Die profieling eksporteer is onvolledig. bewaar die brongegevens.</text>
+  <text key="ender.devtool.export_source_missing">Daar is geen profiel data vir die uitvoer nie.</text>
+  <text key="ender.devtool.import_verification_failed">Die geïmporteerde profiel data kon nie verifiseer word nie. bewaar die bron data.</text>
+  <text key="ender.devtool.path_invalid">Die ontwikkelingspanel pad is onvoldoende.</text>
+  <text key="ender.devtool.profile_identifier_invalid">&#x27;N profielregister identifiering is onvoldoende of duplikat.</text>
+  <text key="ender.devtool.profile_list_invalid">&#x27;N profielregister bevat &#x27;n ongeleefde lijst.</text>
+  <text key="ender.devtool.profile_schema_invalid">Die profielregister is onvolmaakte of vereis conversie.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Die ingestelde opslag ondersteun nie hierdie ontwikkelingsoperasie nie.</text>
+  <text key="ender.devtool.profile_structure_invalid">&#x27;N profielregister het &#x27;n invalide struktuur.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Gee &#x27;n leesbare profiel eksporteer van tot meer as {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Die uitvoer is onverenigbaar met die geselekte ontwikkelingsprofiel.</text>
+  <text key="ender.devtool.span_status_invalid">&#x27;N profiel meting het &#x27;n invalide status.</text>
+  <text key="ender.devtool.database_incompatible">Die profielopslag ondersteun nie die geselekte database nie.</text>
+  <text key="ender.devtool.import_revision_invalid">Die geïmporteerde profielrevisie moet positief wees.</text>
+  <text key="ender.devtool.profile_already_exists">&#x27;N bestaande profielregister kan nie overspreek word nie.</text>
+  <text key="ender.devtool.profile_duration_invalid">&#x27;N profiel meting het &#x27;n ongeldig duur.</text>
+  <text key="ender.devtool.profile_numbers_invalid">&#x27;N profielregister bevat &#x27;n ongeleefde getal of tydstamp.</text>
+  <text key="ender.devtool.profile_text_invalid">&#x27;N profielregister bevat &#x27;n valse teksveld.</text>
+  <text key="ender.devtool.retention_invalid">Die profielbehoudsinstellings is onvoldoende.</text>
+  <text key="ender.devtool.storage_initialization_required">Die profielopslag moet vóór gebruik begin word.</text>
+  <text key="ender.devtool.storage_layout_conflict">Die profiel opslag ontwerp is in strijd met die verwachte ontwerp.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profielopslag vereis &#x27;n onafhanklike werking.</text>
+  <text key="ender.devtool.stream_revision_invalid">Die beskermde profielrevisie is ongeldig.</text>
+</translations>

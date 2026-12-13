@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">د پروفایل د واردات هدف هم وجود لري.</text>
+  <text key="ender.storage.profile_history_changed">د پروفایل تاریخ په وخت کې د لګښت بدلوي.</text>
+  <text key="ender.storage.profile_stream_exists">د پروفایل د جریان په حال کې موجود دي.</text>
+  <text key="ender.storage.profile_revision_conflict">د پروفایل د جریان ویډیو بدلول شوي دي.</text>
+  <text key="ender.devtool.export_destination_invalid">د پروفایل کولو د صادراتو د نوي، لکھل لپاره اړتیا لري.</text>
+  <text key="ender.devtool.export_incomplete">د پروفایل د صادراتو نامکمل دی. د منبع د معلوماتو حفظ کړئ.</text>
+  <text key="ender.devtool.export_source_missing">د صادراتو لپاره د پروفایل کولو معلوماتو نه لري.</text>
+  <text key="ender.devtool.import_verification_failed">د وارد شوي پروفایل د معلوماتو د تصدیق نه شي. د منبع د معلوماتو حفظ کړئ.</text>
+  <text key="ender.devtool.path_invalid">د پرمختللي پانل پړاو غیرفعال دی.</text>
+  <text key="ender.devtool.profile_identifier_invalid">د پروفایل د ریکارډ شناسې نلري یا دوبله دی.</text>
+  <text key="ender.devtool.profile_list_invalid">د پروفایل د ریکارډ یو غیر فعال ریکارډ شامل دي.</text>
+  <text key="ender.devtool.profile_schema_invalid">د پروفایل د ثبت نام نامو یا د تبدیل اړتیا لري.</text>
+  <text key="ender.devtool.profile_storage_incompatible">د کنفرو د ذخیره کولو د دې پرمختللي عملیات حمایت نه کوي.</text>
+  <text key="ender.devtool.profile_structure_invalid">د پروفایل ریکارډ د ناکام ساختار لري.</text>
+  <text key="ender.devtool.snapshot_file_invalid">د {limit} MiB څخه د لیږد وړ پروفایل صادراتو وړاندې کوي.</text>
+  <text key="ender.devtool.snapshot_incompatible">د صادراتو د انتخاب د پرمختګ پروفایل سره غیرمستقیم دی.</text>
+  <text key="ender.devtool.span_status_invalid">د پروفایل کولو اندازه کولو د ناکام حالت لري.</text>
+  <text key="ender.devtool.database_incompatible">د پروفایل کولو ذخیره کولو د انتخاب د ډاټا د حمایت نه کوي.</text>
+  <text key="ender.devtool.import_revision_invalid">د وارداتو پروفایلونو د تجزیه وده باید مثبت دي.</text>
+  <text key="ender.devtool.profile_already_exists">د موجودي پروفایل ریکارډ پرته نلري.</text>
+  <text key="ender.devtool.profile_duration_invalid">د پروفایل اندازه گیری د ناکام مدت لري.</text>
+  <text key="ender.devtool.profile_numbers_invalid">د پروفایل کولو ریکارډ د غیر فعال حساب یا د وخت شاخص شامل دي.</text>
+  <text key="ender.devtool.profile_text_invalid">د پروفایلونو د فابريکه شامل دي یو غیر فعال متن فابريکه.</text>
+  <text key="ender.devtool.retention_invalid">د پروفایل کولو د ذخیره کولو تنظیمونه غیرفعال دي.</text>
+  <text key="ender.devtool.storage_initialization_required">د پروفایل کولو ذخیره کولو په کارولو لپاره د استعمال لپاره د ابتلا کولو لپاره اړتیا لري.</text>
+  <text key="ender.devtool.storage_layout_conflict">د پروفایل کولو د ذخیره کولو ډیزاین د انتظار د ډیزاین سره نزاع کوي.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">د پروفایل د ذخیره کولو د مستقل عمل اړتیا لري.</text>
+  <text key="ender.devtool.stream_revision_invalid">د ذخیره شوي پروفایل ویډیو نلري.</text>
+</translations>

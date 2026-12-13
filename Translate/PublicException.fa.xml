@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">هدف واردات مشخصات در حال حاضر وجود دارد.</text>
+  <text key="ender.storage.profile_history_changed">تاریخ پروفایل در حالی که خوانده می شود تغییر کرد.</text>
+  <text key="ender.storage.profile_stream_exists">جریان پروفایل در حال حاضر وجود دارد.</text>
+  <text key="ender.storage.profile_revision_conflict">بازبینی شده است.</text>
+  <text key="ender.devtool.export_destination_invalid">صادرات پروفایل نیاز به یک مقصد جدید و قابل توجه دارد.</text>
+  <text key="ender.devtool.export_incomplete">صادرات پروفایل ناقص است. داده های منبع را نگه دارید.</text>
+  <text key="ender.devtool.export_source_missing">هیچ اطلاعات پروفایلی برای صادرات وجود ندارد.</text>
+  <text key="ender.devtool.import_verification_failed">داده های پروفایل وارداتی را نمی توان تایید کرد.</text>
+  <text key="ender.devtool.path_invalid">مسیر پانل توسعه بی اعتبار است.</text>
+  <text key="ender.devtool.profile_identifier_invalid">یک شناسه رکورد پروفایل بی اعتبار یا تکراری است.</text>
+  <text key="ender.devtool.profile_list_invalid">یک رکورد پروفایل شامل یک لیست نامعتبر است.</text>
+  <text key="ender.devtool.profile_schema_invalid">رکورد پروفایل ناقص است یا نیاز به تبدیل دارد.</text>
+  <text key="ender.devtool.profile_storage_incompatible">ذخیره سازی پیکربندی شده از این عملیات توسعه پشتیبانی نمی کند.</text>
+  <text key="ender.devtool.profile_structure_invalid">یک رکورد پروفایل دارای ساختار نامعتبر است.</text>
+  <text key="ender.devtool.snapshot_file_invalid">ارائه یک نمایه قابل خواندن صادرات در بیشتر {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">صادرات با مشخصات توسعه انتخاب شده ناسازگار است.</text>
+  <text key="ender.devtool.span_status_invalid">اندازه گیری پروفایل دارای یک وضعیت نامعتبر است.</text>
+  <text key="ender.devtool.database_incompatible">ذخیره سازی پروفایل از پایگاه داده انتخاب شده پشتیبانی نمی کند.</text>
+  <text key="ender.devtool.import_revision_invalid">تجدید نظر پروفایل وارداتی باید مثبت باشد.</text>
+  <text key="ender.devtool.profile_already_exists">یک رکورد پروفایل موجود نمی تواند بیش از حد نوشته شود.</text>
+  <text key="ender.devtool.profile_duration_invalid">یک اندازه گیری پروفایل دارای مدت بی اعتبار است.</text>
+  <text key="ender.devtool.profile_numbers_invalid">یک رکورد پروفایل شامل شمارش بی اعتبار یا زمان بندی است.</text>
+  <text key="ender.devtool.profile_text_invalid">یک رکورد پروفایل شامل یک فیلد متن نامعتبر است.</text>
+  <text key="ender.devtool.retention_invalid">تنظیمات حفظ پروفایل بی اعتبار است.</text>
+  <text key="ender.devtool.storage_initialization_required">ذخیره سازی پروفایل باید قبل از استفاده اولیه شود.</text>
+  <text key="ender.devtool.storage_layout_conflict">طرح ذخیره سازی پروفایل با طرح مورد انتظار تعارض دارد.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">ذخیره سازی حرفه ای نیاز به یک عملیات مستقل دارد.</text>
+  <text key="ender.devtool.stream_revision_invalid">اصلاح پروفایل ذخیره شده بی اعتبار است.</text>
+</translations>

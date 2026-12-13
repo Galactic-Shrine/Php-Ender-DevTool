@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="bn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.profile_target_exists" xml:space="preserve"><source>The profile import target already exists.</source><target>প্রোফাইল ইতিমধ্যেই বিদ্যমান।</target></trans-unit>
+      <trans-unit id="ender.storage.profile_history_changed" xml:space="preserve"><source>The profile history changed while it was being read.</source><target>পড়ার সময় প্রোফাইলের পূর্ববর্তী তথ্য পরিবর্তিত হয়েছে।</target></trans-unit>
+      <trans-unit id="ender.storage.profile_stream_exists" xml:space="preserve"><source>The profile stream already exists.</source><target>প্রোফাইল ইতিমধ্যেই বিদ্যমান।</target></trans-unit>
+      <trans-unit id="ender.storage.profile_revision_conflict" xml:space="preserve"><source>The profile stream revision has changed.</source><target>প্রোফাইলের পরিবর্তন পরিবর্তিত হয়েছে ।</target></trans-unit>
+      <trans-unit id="ender.devtool.export_destination_invalid" xml:space="preserve"><source>The profiling export requires a new, writable destination.</source><target>প্রোফাইলিং এক্সপোর্ট করার জন্য নতুন কিছু প্রয়োজন হবে, লিখনযোগ্য গন্তব্যস্থল।</target></trans-unit>
+      <trans-unit id="ender.devtool.export_incomplete" xml:space="preserve"><source>The profiling export is incomplete. Retain the source data.</source><target>প্রোফাইলের তথ্য অসম্পূর্ণ।</target></trans-unit>
+      <trans-unit id="ender.devtool.export_source_missing" xml:space="preserve"><source>There is no profiling data to export.</source><target>এক্সপোর্ট করার উদ্দেশ্যে কোনো তথ্য উপস্থিত নেই।</target></trans-unit>
+      <trans-unit id="ender.devtool.import_verification_failed" xml:space="preserve"><source>The imported profiling data could not be verified. Retain the source data.</source><target>ইম্পোর্ট করা প্রোফাইলের তথ্য যাচাই করা যায়নি। উৎসে তথ্য সংরক্ষণ করা যায়নি।</target></trans-unit>
+      <trans-unit id="ender.devtool.path_invalid" xml:space="preserve"><source>The development panel path is invalid.</source><target>প্যানেলের প্যানেলের পাথ বৈধ নয়।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_identifier_invalid" xml:space="preserve"><source>A profiling record identifier is invalid or duplicated.</source><target>প্রোফাইল সংক্রান্ত তথ্য বৈধ নয় অথবা পাঠযোগ্য নয়।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_list_invalid" xml:space="preserve"><source>A profiling record contains an invalid list.</source><target>প্রোফাইলের মধ্যে অবৈধ তালিকার অন্তর্ভুক্ত রয়েছে।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_schema_invalid" xml:space="preserve"><source>The profiling record is incomplete or requires conversion.</source><target>প্রোফাইলিংের রেকর্ড অসম্পূর্ণ অথবা রূপান্তর করা হয়েছে।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_storage_incompatible" xml:space="preserve"><source>The configured storage does not support this development operation.</source><target>কনফিগার করা এই কাজটি সমর্থন করে না ।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_structure_invalid" xml:space="preserve"><source>A profiling record has an invalid structure.</source><target>প্রোফাইলিংের রেকর্ডে অকার্যকর গঠন রয়েছে।</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_file_invalid" xml:space="preserve"><source>Provide a readable profile export of at most {limit} MiB.</source><target>অন্তত {limit} MiB এর একটি পড়াযোগ্য প্রোফাইল উত্পাদন সরবরাহ করুন।</target></trans-unit>
+      <trans-unit id="ender.devtool.snapshot_incompatible" xml:space="preserve"><source>The export is incompatible with the selected development profile.</source><target>নির্বাচিত ডিভেলপমেন্ট প্রোফাইলের সাথে সুসংগত।</target></trans-unit>
+      <trans-unit id="ender.devtool.span_status_invalid" xml:space="preserve"><source>A profiling measurement has an invalid status.</source><target>প্রোফাইলিং পরিমাপের অবৈধ অবস্থা রয়েছে।</target></trans-unit>
+      <trans-unit id="ender.devtool.database_incompatible" xml:space="preserve"><source>The profiling storage does not support the selected database.</source><target>প্রোফাইল সংরক্ষণ ব্যবস্থা দ্বারা নির্বাচিত ডাটাবেস সমর্থন করা হয় না।</target></trans-unit>
+      <trans-unit id="ender.devtool.import_revision_invalid" xml:space="preserve"><source>The imported profiling revision must be positive.</source><target>ইম্পোর্ট করা প্রোফাইলের পরিবর্তন ইতিবাচক হওয়া আবশ্যক।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_already_exists" xml:space="preserve"><source>An existing profiling record cannot be overwritten.</source><target>একটি উপস্থিত প্রোফাইলিং রেকর্ড করা যায় না।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_duration_invalid" xml:space="preserve"><source>A profiling measurement has an invalid duration.</source><target>প্রোফাইলিং পরিমাপের অবৈধ সময়কাল রয়েছে ।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_numbers_invalid" xml:space="preserve"><source>A profiling record contains an invalid count or timestamp.</source><target>প্রোফাইলিংের রেকর্ডে অকার্যকর সংখ্যা অথবা সময়ের চিহ্ন রয়েছে।</target></trans-unit>
+      <trans-unit id="ender.devtool.profile_text_invalid" xml:space="preserve"><source>A profiling record contains an invalid text field.</source><target>প্রোফাইলের মধ্যে অবৈধ টেক্সট ক্ষেত্র উপস্থিত রয়েছে।</target></trans-unit>
+      <trans-unit id="ender.devtool.retention_invalid" xml:space="preserve"><source>The profiling retention settings are invalid.</source><target>প্রোফাইলিং রি-ডাইরেক্ট করার বৈশিষ্ট্য বৈধ নয় ।</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_initialization_required" xml:space="preserve"><source>The profiling storage must be initialized before use.</source><target>প্রোফাইল সংরক্ষণের জন্য প্রোফাইলিংকে ব্যবহার করা আবশ্যক।</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_layout_conflict" xml:space="preserve"><source>The profiling storage layout conflicts with the expected layout.</source><target>সম্ভাবনার বিন্যাসের সাথে দ্বন্দ্বযুক্ত বহির্বিন্যাসের দ্বন্দ্ব দেখা দিয়েছে।</target></trans-unit>
+      <trans-unit id="ender.devtool.storage_transaction_incompatible" xml:space="preserve"><source>Profiling storage requires an independent operation.</source><target>প্রোফাইল সংরক্ষণের জন্য একটি স্বতন্ত্র কর্ম প্রয়োজন।</target></trans-unit>
+      <trans-unit id="ender.devtool.stream_revision_invalid" xml:space="preserve"><source>The saved profiling revision is invalid.</source><target>সংরক্ষণকৃত প্রোফাইল- এর পরিবর্তন অবৈধ ।</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Tha e a tha thu fìor mu dàimh na fìor mu dàimh.</text>
+  <text key="ender.storage.profile_history_changed">Tha an profile a tha mi a dèanamh a tha a tha a read.</text>
+  <text key="ender.storage.profile_stream_exists">Tha e profile a tha e.</text>
+  <text key="ender.storage.profile_revision_conflict">Tha an profile stream review àm.</text>
+  <text key="ender.devtool.export_destination_invalid">Tha e a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s a &#x27;s.</text>
+  <text key="ender.devtool.export_incomplete">The profileing export is incomplete.Dàtachachachachachachachachachachachachachachacha.</text>
+  <text key="ender.devtool.export_source_missing">Tha e a dèanamh data a tha export.</text>
+  <text key="ender.devtool.import_verification_failed">Tha na h-Profiling data a tha thu fìor.Retain the source data.</text>
+  <text key="ender.devtool.profile_identifier_invalid">An profiling record identifier is invalid or duplicate.</text>
+  <text key="ender.devtool.profile_list_invalid">Tha an profiling record a tha an invalid list.</text>
+  <text key="ender.devtool.profile_schema_invalid">The profile record is incomplete or requires conversion.</text>
+  <text key="ender.devtool.profile_structure_invalid">Tha e a dèanamh a &#x27;profiling record an invalid structure.</text>
+  <text key="ender.devtool.snapshot_incompatible">Export is incompatible with the selected development profile.</text>
+  <text key="ender.devtool.span_status_invalid">Tha an profiling a tha an invalid status.</text>
+  <text key="ender.devtool.database_incompatible">The profileing storage does not support the selected database.</text>
+  <text key="ender.devtool.import_revision_invalid">Tha e a &#x27;revising a&#x27; na h-profiling a tha e a &#x27;revising.</text>
+  <text key="ender.devtool.profile_already_exists">Tha e a dèanamh profiles a tha e a dèanamh profiles.</text>
+  <text key="ender.devtool.profile_duration_invalid">Tha an profiling a tha an invalid duration.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Tha an profiling record a tha an invalid count or timestamp.</text>
+  <text key="ender.devtool.profile_text_invalid">Tha an profiling record a tha an invalid text field.</text>
+  <text key="ender.devtool.retention_invalid">The profile retention settings are invalid.</text>
+  <text key="ender.devtool.storage_initialization_required">Tha e a dèanamh na h-Scooter a tha e a dèanamh na h-Scooter.</text>
+  <text key="ender.devtool.storage_layout_conflict">The profileing storage layout is conflicts with the expected layout.</text>
+  <text key="ender.devtool.stream_revision_invalid">Tha an t-àireamh-fòrs an t-àireamh-fòrs an t-àireamh-fòrs.</text>
+</translations>

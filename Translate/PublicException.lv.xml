@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.profile_target_exists">Profila importēšanas mērķis jau eksistē.</text>
+  <text key="ender.storage.profile_history_changed">Profila vēsture tika mainīta lasīšanas laikā.</text>
+  <text key="ender.storage.profile_stream_exists">Profila straume jau eksistē.</text>
+  <text key="ender.storage.profile_revision_conflict">Profila straumes revīzija ir mainījusies.</text>
+  <text key="ender.devtool.export_destination_invalid">Profilēšanas eksportam ir nepieciešams jauns, rakstāms galamērķis.</text>
+  <text key="ender.devtool.export_incomplete">Profilēšanas eksports ir nepilnīgs. Saglabāt avota datus.</text>
+  <text key="ender.devtool.export_source_missing">Eksportam nav profilēšanas datu.</text>
+  <text key="ender.devtool.import_verification_failed">Nevarēja pārbaudīt importētos profilēšanas datus. Saglabāt avota datus.</text>
+  <text key="ender.devtool.path_invalid">Attīstības paneļa ceļš nav derīgs.</text>
+  <text key="ender.devtool.profile_identifier_invalid">Profilēšanas ieraksta identifikators nav derīgs vai atkārtojas.</text>
+  <text key="ender.devtool.profile_list_invalid">Profilēšanas ieraksts satur nederīgu sarakstu.</text>
+  <text key="ender.devtool.profile_schema_invalid">Profilēšanas dati ir nepilnīgi, vai arī tie ir jāpārveido.</text>
+  <text key="ender.devtool.profile_storage_incompatible">Konfigurētā krātuve neatbalsta šo izstrādes darbību.</text>
+  <text key="ender.devtool.profile_structure_invalid">Profilēšanas dokumentācijai ir nederīga struktūra.</text>
+  <text key="ender.devtool.snapshot_file_invalid">Nodrošina lasāmu profila eksportu ne vairāk kā {limit} MiB.</text>
+  <text key="ender.devtool.snapshot_incompatible">Eksports nav savienojams ar izvēlēto izstrādes profilu.</text>
+  <text key="ender.devtool.span_status_invalid">Profilēšanas mērījumam ir nederīgs statuss.</text>
+  <text key="ender.devtool.database_incompatible">Profilēšanas krātuve neatbalsta izvēlēto datubāzi.</text>
+  <text key="ender.devtool.import_revision_invalid">Importēto profilu pārskatīšanai ir jābūt pozitīvai.</text>
+  <text key="ender.devtool.profile_already_exists">Esošu profilu ierakstu nevar pārrakstīt.</text>
+  <text key="ender.devtool.profile_duration_invalid">Profilēšanas mērījumam ir nederīgs ilgums.</text>
+  <text key="ender.devtool.profile_numbers_invalid">Profilēšanas ieraksts satur nederīgu skaitu vai laika zīmogu.</text>
+  <text key="ender.devtool.profile_text_invalid">Profilēšanas ieraksts satur nederīgu teksta lauku.</text>
+  <text key="ender.devtool.retention_invalid">Profilēšanas saglabāšanas iestatījumi nav derīgi.</text>
+  <text key="ender.devtool.storage_initialization_required">Pirms izmantošanas profilēšanas uzglabāšana ir jāsāk.</text>
+  <text key="ender.devtool.storage_layout_conflict">Profilēšana glabāšanas izkārtojums ir pretrunā ar paredzamo izkārtojumu.</text>
+  <text key="ender.devtool.storage_transaction_incompatible">Profiling uzglabāšanai ir nepieciešama neatkarīga darbība.</text>
+  <text key="ender.devtool.stream_revision_invalid">Saglabātā profilēšanas pārskatīšana nav derīga.</text>
+</translations>
