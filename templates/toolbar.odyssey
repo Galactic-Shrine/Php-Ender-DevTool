@@ -4,6 +4,11 @@
 <summary class="ender-devtool-toggle"><span class="ender-devtool-hide">Replier</span><span class="ender-devtool-show">Ouvrir DevTool</span></summary>
 <aside class="ender-devtool-bar" aria-label="Ender DevTool" data-renderer="OdysseyTE">
 <a class="ender-devtool-brand" href="{{ prefix }}/{{ profile.token }}">Ender <strong>DevTool</strong></a>
+<div class="dt-versions">
+{% for version in versions %}
+<span class="dt-badge dt-version">{{ version.label }} {{ version.version }}{% if version.latest_patch %}<strong class="dt-patch"> → {{ version.latest_patch }}</strong>{% endif %}</span>
+{% endfor %}
+</div>
 <a href="{{ prefix }}/{{ profile.token }}#request"><span class="dt-badge {{ profile.status_class }}">{{ profile.status }}</span> {{ profile.method }}</a>
 <a href="{{ prefix }}/{{ profile.token }}#timeline">{{ profile.duration_display }} ms</a>
 <a href="{{ prefix }}/{{ profile.token }}#request">{{ profile.memory_display }} Mo</a>

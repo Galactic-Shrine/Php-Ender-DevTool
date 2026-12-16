@@ -32,7 +32,10 @@ final class DevToolModule implements ModuleInterface
         $Repository = new ProfileRepository($Open, ProfileStorage::Key($Bootstrap),
             $Configuration->Get('devtool.max_profiles', 20), $Configuration->Get('devtool.lifetime', 86400));
         $Recorder = new Recorder();
-        $Dashboard = new Dashboard($Repository, $Configuration->Environment, $Prefix);
+        $Dashboard = new Dashboard(
+            $Repository, $Configuration->Environment, $Prefix,
+            VersionCatalog: VersionCatalog::FromConfiguration($Configuration),
+        );
         $Services->Set(Recorder::class, $Recorder);
         $Services->Set(ProfileRepository::class, $Repository);
         $Kernel = $Services->Get(HttpKernel::class);

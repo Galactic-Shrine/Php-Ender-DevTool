@@ -8,7 +8,7 @@
 <body class="dt-page" data-renderer="OdysseyTE">
 <aside class="dt-sidebar">
 <a class="dt-brand" href="{{ prefix }}">E<span>Ender <strong>DevTool</strong></span></a>
-<span class="dt-environment">● Environnement dev</span>
+<span class="dt-environment">● Environnement dev<br>PHP {{ php_version }}{% for version in installed_versions %}<br>{{ version.label }} {{ version.version }}{% endfor %}</span>
 <nav aria-label="DevTool">
 <a href="{{ prefix }}">Requêtes HTTP</a>
 {% if detail %}
@@ -19,7 +19,7 @@
 </aside>
 <main class="dt-main">
 {% block content %}{% endblock %}
-<footer>DevTool · Rendu OdysseyTE · Mesure du traitement HTTP après le démarrage du noyau · PHP {{ php_version }}</footer>
+<footer>DevTool · Rendu OdysseyTE · Mesure du traitement HTTP après le démarrage du noyau</footer>
 </main>
 </body>
 </html>

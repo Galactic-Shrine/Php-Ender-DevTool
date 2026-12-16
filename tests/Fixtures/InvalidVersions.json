@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "packages": {
+    "php": ["8.4.9"],
+    "ender/framework": ["v1.0.2", false]
+  }
+}

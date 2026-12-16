@@ -24,7 +24,7 @@
 <section id="sql">
 <h2>Requêtes SQL</h2>
 <p class="dt-muted">Les valeurs littérales sont masquées et les paramètres liés ne sont jamais collectés.</p>
-{% component "Components/spans.odyssey" with sql %}
+{% component "components/spans.odyssey" with sql %}
 </section>
 <section id="exceptions"><h2>Exceptions <span class="dt-count">{{ profile.exception_count }}</span></h2>
 {% if profile.exceptions %}
@@ -35,6 +35,6 @@
 {% else %}<p>Aucune exception interceptée.</p>{% endif %}
 </section>
 <section id="timeline"><h2>Mesures personnalisées</h2>
-{% component "Components/spans.odyssey" with custom %}
+{% component "components/spans.odyssey" with custom %}
 </section>
 {% endblock %}

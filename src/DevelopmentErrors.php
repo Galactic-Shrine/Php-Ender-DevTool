@@ -55,7 +55,7 @@ final class DevelopmentErrors
             );
             try { $Caption = $Message->Render($Translator, $Locale); } catch (\Throwable) { /* Keep the localized fallback. */ }
             $Nonce = bin2hex(random_bytes(16));
-            $Templates ??= new Environment(new FilesystemLoader(dirname(__DIR__) . '/Templates'));
+            $Templates ??= new Environment(new FilesystemLoader((is_dir(dirname(__DIR__) . '/templates') ? dirname(__DIR__) . '/templates' : dirname(__DIR__) . '/Templates')));
             $Details = Recorder::ExceptionDetails($Error);
             $Body = $Templates->Render('error.odyssey', [
                 'lang' => $Language, 'labels' => $Labels, 'status' => $Status, 'caption' => $Caption,

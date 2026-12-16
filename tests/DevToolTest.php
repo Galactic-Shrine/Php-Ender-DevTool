@@ -8,7 +8,30 @@ use GalacticShrine\Ender\HttpFoundation\{HttpException, Request, Response};
 use GalacticShrine\Ender\Storage\{JsonStore, VersionedStoreInterface};
 use GalacticShrine\Ender\Storage\Exception\StorageConflictException;
 use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
+
+/**
+ * [EN] Counts HTTP attempts without opening a connection during the test.
+ * [FR] Compte les tentatives HTTP sans ouvrir de connexion pendant le test.
+ */
+final class DevBarNetworkProbe {
+
+    public mixed $context;
+    public static int $Calls = 0;
+
+    public function url_stat(string $Path, int $Flags): false {
+
+        ++self::$Calls;
+        return false;
+    }
+
+    public function stream_open(string $Path, string $Mode, int $Options, ?string &$OpenedPath): false {
+
+        ++self::$Calls;
+        return false;
+    }
+}
 
 final class ProfileController
 {
@@ -40,14 +63,14 @@ final class DevToolTest extends TestCase
         rmdir($this->Root);
     }
     public static function Backends(): array { return [['json'], ['sqlite'], ['yaml']]; }
-    private function Initialize(string $Backend = 'json'): Bootstrap
+    private function Initialize(string $Backend = 'json', array $DevTool = []): Bootstrap
     {
         if ($Backend === 'yaml' && !extension_loaded('yaml')) { $this->markTestSkipped('Optional ext-yaml missing.'); }
         $_SERVER['ENDER_CONFIG_BACKEND'] = $Backend;
         $_SERVER['ENDER_CONFIG_PATH'] = $this->Root . ($Backend === 'sqlite' ? '/settings/config.sqlite' : '/config-store');
         $Bootstrap = Bootstrap::FromDirectory($this->Root);
         $Storage = $Bootstrap->Open(true);
-        $Document = ['schema' => 1, 'parameters' => ['devtool' => ['enabled' => true]], 'modules' => [DevToolModule::class => ['all' => true]],
+        $Document = ['schema' => 1, 'parameters' => ['devtool' => $DevTool + ['enabled' => true]], 'modules' => [DevToolModule::class => ['all' => true]],
             'services' => [ProfileController::class => ['class' => ProfileController::class]], 'commands' => [], 'routes' => []];
         foreach (['html' => ['/hello/{name}', 'Html'], 'json' => ['/json', 'Json'], 'error' => ['/error', 'Error'],
             'unavailable' => ['/unavailable', 'Unavailable'], 'empty' => ['/empty', 'Empty']] as $Name => [$Path, $Action]) {
@@ -126,6 +149,9 @@ final class DevToolTest extends TestCase
         $Page = $Kernel->Handle($this->Request('/_devtool/' . $Token));
         self::assertSame(200, $Page->StatusCode);
         self::assertStringContainsString('Requête et réponse', $Page->Content);
+        self::assertStringContainsString('Environnement dev<br>PHP ' . PHP_VERSION, $Page->Content);
+        self::assertSame(1, substr_count($Page->Content, 'PHP ' . PHP_VERSION));
+        self::assertStringNotContainsString('PHP ' . PHP_VERSION, $Response->Content);
         self::assertSame('private, no-store', $Page->Header('cache-control'));
         self::assertCount(1, $this->Repository($Bootstrap)->Recent());
         self::assertSame(200, $Kernel->Handle($this->Request('/_devtool/assets.css'))->StatusCode);
@@ -161,6 +187,159 @@ final class DevToolTest extends TestCase
         self::assertNull($Kernel->Handle($this->Request('/hello/Luna'))->Header('x-devtool-token'));
         self::assertSame(404, $Kernel->Handle($this->Request('/_devtool'))->StatusCode);
         self::assertSame([], $this->Repository($Bootstrap)->Recent());
+    }
+
+    /**
+     * [EN] A network address supplied as a snapshot never reaches a stream wrapper.
+     * [FR] Une adresse distante fournie comme instantané n’atteint jamais un flux réseau.
+     */
+    #[Test]
+    public function TestDevBarNeverFetchesRemoteVersions(): void {
+
+        $this->Initialize('json', ['version_catalog' => 'https://example.invalid/versions.json']);
+        DevBarNetworkProbe::$Calls = 0;
+        $Replaced = [];
+        try {
+            foreach (['http', 'https'] as $Protocol) {
+                if (!in_array($Protocol, stream_get_wrappers(), true)) {
+                    continue;
+                }
+                self::assertTrue(stream_wrapper_unregister($Protocol));
+                $Replaced[] = $Protocol;
+                self::assertTrue(stream_wrapper_register($Protocol, DevBarNetworkProbe::class));
+            }
+
+            $Kernel = new ApiKernel($this->Root);
+            foreach (['/hello/Luna', '/unavailable'] as $Path) {
+                $Html = $Kernel->Handle($this->Request($Path))->Content;
+                self::assertStringContainsString('ender-devtool-bar', $Html);
+                self::assertStringNotContainsString('PHP ' . PHP_VERSION, $Html);
+                self::assertStringNotContainsString('dt-patch', $Html);
+                self::assertStringNotContainsString('example.invalid', $Html);
+            }
+        } finally {
+            foreach ($Replaced as $Protocol) {
+                stream_wrapper_restore($Protocol);
+            }
+        }
+        self::assertSame(0, DevBarNetworkProbe::$Calls);
+    }
+
+    /**
+     * [EN] A saved request keeps its original PHP version when viewed from another runtime.
+     * [FR] Une requête conservée garde sa version PHP d’origine lors d’une consultation ultérieure.
+     */
+    #[Test]
+    public function TestProfileShowsRecordedPhpOnceInTheEnvironment(): void {
+
+        $Bootstrap = $this->Initialize();
+        $Recorder = new Recorder();
+        $Recorder->Start($this->Request('/archived'));
+        $Profile = $Recorder->Finish(new Response('ok'));
+        $Profile['php'] = PHP_MINOR_VERSION === 4 ? '8.5.10' : '8.4.28';
+        $this->Repository($Bootstrap)->Save($Profile);
+
+        $Page = (new ApiKernel($this->Root))->Handle($this->Request('/_devtool/' . $Profile['token']));
+        self::assertSame(200, $Page->StatusCode);
+        self::assertStringContainsString('Environnement dev<br>PHP ' . $Profile['php'], $Page->Content);
+        self::assertSame(1, substr_count($Page->Content, 'PHP '));
+        self::assertStringNotContainsString('PHP ' . PHP_VERSION, $Page->Content);
+        self::assertMatchesRegularExpression('/<br>Ender(?: Application)? [^<]+<br>Odyssey TE [^<]+<\/span>/', $Page->Content);
+    }
+
+    /**
+     * [EN] Reads the snapshot outside the SQL schema and keeps production responses clean.
+     * [FR] Lit l’instantané hors du schéma SQL et préserve les réponses de production.
+     */
+    #[Test]
+    public function TestVersionSnapshotWithStructuredConfiguration(): void {
+
+        $_SERVER['ENDER_CONFIG_LAYOUT'] = 'tables';
+        $_SERVER['ENDER_DEVTOOL_VERSION_CATALOG'] = 'snapshot.json';
+        $Next = $this->OdysseyPatch(1);
+        file_put_contents($this->Root . '/snapshot.json', json_encode([
+            'schema' => 1, 'packages' => ['galactic-shrine/odyssey' => [$Next ?? '0.1.1'], 'php' => [PHP_VERSION]],
+        ], JSON_THROW_ON_ERROR));
+        $Bootstrap = $this->Initialize('sqlite');
+        $Kernel = new ApiKernel($this->Root);
+        $Html = $Kernel->Handle($this->Request('/hello/Luna'))->Content;
+        self::assertStringNotContainsString('PHP ' . PHP_VERSION, $Html);
+        if ($Next === null) {
+            self::assertStringNotContainsString('dt-patch', $Html);
+        } else {
+            self::assertStringContainsString('<strong class="dt-patch"> → ' . $Next . '</strong>', $Html);
+        }
+
+        $_SERVER['APP_ENV'] = 'prod';
+        $Response = (new ApiKernel($this->Root))->Handle($this->Request('/hello/Luna'));
+        self::assertNull($Response->Header('x-devtool-token'));
+        self::assertStringNotContainsString('ender-devtool-bar', $Response->Content);
+        self::assertStringNotContainsString(PHP_VERSION, $Response->Content);
+        $Dashboard = new \GalacticShrine\Ender\DevTool\Dashboard($this->Repository($Bootstrap), 'prod', '/_devtool');
+        self::assertSame('', $Dashboard->Toolbar([]));
+    }
+
+    /**
+     * [EN] Missing or damaged files leave the installed versions visible.
+     * [FR] Un fichier absent ou endommagé laisse les versions installées visibles.
+     */
+    #[Test]
+    public function TestMissingOrInvalidSnapshotLeavesInstalledVersionsVisible(): void {
+
+        $this->Initialize('json', ['version_catalog' => 'versions.json']);
+        foreach ([null, '{', '{"schema":2,"packages":{}}'] as $Json) {
+            if ($Json !== null) {
+                file_put_contents($this->Root . '/versions.json', $Json);
+            }
+
+            $Html = (new ApiKernel($this->Root))->Handle($this->Request('/hello/Luna'))->Content;
+            self::assertStringNotContainsString('PHP ' . PHP_VERSION, $Html);
+            self::assertStringNotContainsString('dt-patch', $Html);
+            foreach (['ender/framework' => 'Ender', 'galactic-shrine/odyssey' => 'Odyssey TE'] as $Package => $Label) {
+                if (\Composer\InstalledVersions::isInstalled($Package)) {
+                    $Version = \Composer\InstalledVersions::getPrettyVersion($Package);
+                    if ($Version !== null) {
+                        self::assertStringContainsString($Label . ' ' . htmlspecialchars($Version), $Html);
+                    }
+                }
+            }
+        }
+    }
+
+    /**
+     * [EN] An inline list takes priority over a local snapshot without modifying either source.
+     * [FR] Une liste intégrée prime sur l’instantané local sans modifier les deux sources.
+     */
+    #[Test]
+    public function TestInlineVersionsStillWorkWithAConfiguredFile(): void {
+
+        $_SERVER['ENDER_DEVTOOL_VERSION_CATALOG'] = 'versions.json';
+        $FilePatch = $this->OdysseyPatch(1) ?? '0.1.1';
+        $InlinePatch = $this->OdysseyPatch(2);
+        $Catalog = ['schema' => 1, 'packages' => ['galactic-shrine/odyssey' => [$FilePatch]]];
+        file_put_contents($this->Root . '/versions.json', json_encode($Catalog, JSON_THROW_ON_ERROR));
+        $this->Initialize('json', ['version_catalog' => ['galactic-shrine/odyssey' => [$InlinePatch ?? '0.1.2']]]);
+        $Html = (new ApiKernel($this->Root))->Handle($this->Request('/hello/Luna'))->Content;
+        if ($InlinePatch === null) {
+            self::assertStringNotContainsString('dt-patch', $Html);
+        } else {
+            self::assertStringContainsString(' → ' . $InlinePatch . '</strong>', $Html);
+        }
+        self::assertStringNotContainsString(' → ' . $FilePatch . '</strong>', $Html);
+    }
+
+    /**
+     * [EN] Generates a synthetic next patch only for a stable Composer version.
+     * [FR] Génère un correctif fictif uniquement pour une version Composer stable.
+     */
+    private function OdysseyPatch(int $Offset): ?string {
+
+        $Version = \Composer\InstalledVersions::getPrettyVersion('galactic-shrine/odyssey');
+        if ($Version === null || !preg_match('/\Av?(\d+\.\d+\.)(\d+)\z/D', $Version, $Parts)) {
+            return null;
+        }
+
+        return $Parts[1] . ((int) $Parts[2] + $Offset);
     }
 
     public function testUnavailablePageUsesTheActiveLocaleAndKeepsTheToolbarInDevelopmentOnly(): void
@@ -241,5 +420,10 @@ final class DevToolTest extends TestCase
         self::assertSame('ODYSSEY HISTORY &lt;img src=x&gt;', $Dashboard->Process($Request, $Next)->Content);
         $Response = (new ApiKernel($this->Root))->Handle($this->Request('/hello/Luna'));
         self::assertStringContainsString('data-renderer="OdysseyTE"', $Response->Content);
+        self::assertStringNotContainsString('PHP', $Response->Content);
+        self::assertStringNotContainsString(PHP_VERSION, $Response->Content);
+        $History = (new ApiKernel($this->Root))->Handle($this->Request('/_devtool'));
+        self::assertStringContainsString('Environnement dev<br>PHP ' . PHP_VERSION, $History->Content);
+        self::assertSame(1, substr_count($History->Content, 'PHP ' . PHP_VERSION));
     }
 }

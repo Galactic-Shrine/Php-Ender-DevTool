@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "packages": {
+    "php": ["8.4.9", "8.5.0", "8.4.12", "8.4.13-RC1"],
+    "ender/framework": ["v1.0.2", "v1.0.10", "v1.1.0", "v2.0.0"],
+    "ender/application": ["1.0.8", "1.1.0"],
+    "galactic-shrine/odyssey": ["0.1.4", "0.1.6-alpha.1", "0.2.0"]
+  }
+}

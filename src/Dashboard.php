@@ -13,9 +13,25 @@ use GalacticShrine\Odyssey\Loader\FilesystemLoader;
 final readonly class Dashboard implements MiddlewareInterface
 {
     private Environment $Templates;
-    public function __construct(private ProfileRepository $Profiles, private string $Environment, private string $Prefix, ?Environment $Templates = null)
-    {
-        $this->Templates = $Templates ?? new Environment(new FilesystemLoader(dirname(__DIR__) . '/Templates'));
+
+    /**
+     * [EN] Uses the project's renderer or the local views supplied with DevTool.
+     * [FR] Utilise le moteur du projet ou les vues locales fournies par DevTool.
+     *
+     * @param array<string, list<string>> $VersionCatalog
+     */
+    public function __construct(
+        private ProfileRepository $Profiles,
+        private string $Environment,
+        private string $Prefix,
+        ?Environment $Templates = null,
+        private array $VersionCatalog = [],
+    ) {
+
+        $Root = dirname(__DIR__);
+        $this->Templates = $Templates ?? new Environment(new FilesystemLoader(
+            is_dir($Root . '/Templates') ? $Root . '/Templates' : $Root . '/templates',
+        ));
     }
 
     public function Process(Request $Request, RequestHandlerInterface $Handler): Response
@@ -38,7 +54,7 @@ final readonly class Dashboard implements MiddlewareInterface
             $Profile = $this->Profiles->Find($Token);
             if ($Profile === null) { return $this->View('missing.odyssey', 'Profil absent', [], 404); }
             $View = $this->ProfileView($Profile);
-            return $this->View('profile.odyssey', $Profile['method'] . ' ' . $Profile['path'], ['detail' => true, 'profile' => $View,
+            return $this->View('profile.odyssey', $Profile['method'] . ' ' . $Profile['path'], ['detail' => true, 'profile' => $View, 'php_version' => $Profile['php'],
                 'sql' => ['rows' => array_values(array_filter($View['spans'], static fn ($S) => $S['category'] === 'sql')), 'empty' => 'Aucune requête SQL collectée. Le bridge Doctrine est optionnel.'],
                 'custom' => ['rows' => array_values(array_filter($View['spans'], static fn ($S) => $S['category'] !== 'sql')), 'empty' => 'Aucune mesure personnalisée pour cette requête.']]);
         } catch (\Throwable) { return $this->Response('DevTool rendering or storage unavailable.', 503, 'text/plain'); }
@@ -47,7 +63,7 @@ final readonly class Dashboard implements MiddlewareInterface
     private function View(string $Template, string $Title, array $Context = [], int $Status = 200): Response
     {
         return $this->Response($this->Templates->Render($Template, array_replace(
-            ['title' => $Title, 'prefix' => $this->Prefix, 'php_version' => PHP_VERSION, 'detail' => false], $Context)), $Status);
+            ['title' => $Title, 'prefix' => $this->Prefix, 'php_version' => PHP_VERSION, 'detail' => false, 'installed_versions' => VersionBadges::Read()], $Context)), $Status);
     }
 
     private function ProfileView(array $P): array
@@ -78,8 +94,20 @@ final readonly class Dashboard implements MiddlewareInterface
     }
 
     public static function SqlCount(array $P): int { return count(array_filter($P['spans'], static fn ($S) => $S['category'] === 'sql')); }
-    public function Toolbar(array $P): string
-    {
-        return $this->Templates->Render('toolbar.odyssey', ['prefix' => $this->Prefix, 'profile' => $this->ProfileView($P)]);
+    /**
+     * [EN] Renders installed versions and optional patch comparisons in development only.
+     * [FR] Affiche les versions installées et les correctifs éventuels en développement uniquement.
+     */
+    public function Toolbar(array $P): string {
+
+        if ($this->Environment !== 'dev') {
+            return '';
+        }
+
+        return $this->Templates->Render('toolbar.odyssey', [
+            'prefix' => $this->Prefix,
+            'profile' => $this->ProfileView($P),
+            'versions' => VersionBadges::Read($this->VersionCatalog),
+        ]);
     }
 }

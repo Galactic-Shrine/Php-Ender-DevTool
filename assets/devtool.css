@@ -22,9 +22,19 @@
 .ender-devtool-show,.ender-devtool-shell:not([open]) .ender-devtool-hide{display:none}
 .ender-devtool-shell:not([open]) .ender-devtool-show{display:inline}
 .ender-devtool-toggle:hover{background:#324b70}
+.ender-devtool-bar .dt-versions{display:flex;flex:none;align-items:center}
+.ender-devtool-bar .dt-version{flex:none;margin-inline:4px;padding:3px 8px;border:1px solid #405573;background:#1a293e;color:#dfebff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ender-devtool-bar .dt-patch{color:#8ce8b9}
 .ender-devtool-toggle:focus-visible{outline:2px solid #9cc5ff;outline-offset:-4px}
 .ender-devtool-bar{box-sizing:border-box;display:flex;align-items:center;gap:0;background:#121b2b;border-top:1px solid #405573;box-shadow:0 -4px 20px #0004;color:#dfebff;font:12px/1.5 system-ui;height:48px;padding-right:80px;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
 .ender-devtool-bar a{color:#d3e2fa!important;text-decoration:none!important;padding:10px 16px;border-right:1px solid #32425b}.ender-devtool-bar a:hover{background:#253754}.ender-devtool-brand{color:#8dbbff!important}.ender-devtool-brand strong{color:#fff}
 .dt-page a:focus-visible,.dt-page input:focus-visible,.dt-page button:focus-visible,.ender-devtool-bar a:focus-visible{outline:2px solid #9cc5ff;outline-offset:3px}
+@media(max-width:720px){
+  .ender-devtool-reserve:has(+.ender-devtool-shell[open]){height:94px;min-height:94px}
+  .ender-devtool-bar{margin-right:76px;padding-right:0;box-shadow:none}
+  .ender-devtool-bar a{padding-inline:10px}
+  .ender-devtool-bar .dt-versions{position:absolute;inset:auto 0 48px;box-sizing:border-box;height:40px;padding-inline:4px;background:#121b2b;border-top:1px solid #405573;overflow-x:auto;scrollbar-width:thin}
+  .ender-devtool-bar .dt-version{margin-inline:3px;padding:2px 6px}
+}
 @media(max-width:900px){.dt-sidebar{position:static;width:auto;padding:18px 22px}.dt-sidebar nav{display:flex;flex-wrap:wrap}.dt-environment{margin:12px 0}.dt-sidebar-note{display:none}.dt-main{margin:0;padding:24px 20px}.dt-metrics{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:500px){.dt-page h1{font-size:25px}.dt-metrics{gap:8px}.dt-metrics article{padding:14px}.dt-page dl{grid-template-columns:1fr;gap:4px}.dt-page dd{margin-bottom:10px}.dt-search div{flex-direction:column}.dt-page section{padding:16px}}
