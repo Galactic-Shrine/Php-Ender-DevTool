@@ -1,33 +1,40 @@
-# Ender DevTool
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Bannière Ender Framework, lettrage argenté et orbite violette" /></p>
 
-Profiler HTTP et barre de débogage, activés uniquement en développement local. Ce projet est autonome ; Doctrine est optionnel dans Php-Ender-DevToolDoctrine.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Emblème violet d’Ender Framework" /> Galactic Shrine Ender DevTool</h1>
 
-L'historique utilise le stockage sélectionné par l'application : MySQL, SQLite, JSON ou YAML. Paramètres et activation restent dans la configuration persistée. Les dépendances sont installées dans le squelette et les démonstrations HTTP ; la recette ender/devtool permet de les activer.
+<p align="center"><strong>Nom court</strong> Ender DevTool<br />
+<strong>Langage</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 et 8.5<br />
+<strong>Dépôt</strong> Php-Ender-DevTool<br />
+<strong>Paquet Composer</strong> ender/devtool</p>
 
-[Guide complet et adresses locales](../Php-Ender-Documentation/DEVTOOL.md) · [Recettes](../Php-Ender-Documentation/RECIPES.md)
+<p align="center"><a href="README.en.md">English</a> | <strong>Français</strong></p>
 
-Tests depuis Php-Ender-QualityAssurance :
+<p align="center">
+  <img src="https://img.shields.io/badge/Statut-Alpha-805500?style=flat-square" alt="Statut · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/Licence-BSD--3--Clause-21604A?style=flat-square" alt="Licence · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributeurs"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-    php vendor/bin/phpunit --configuration phpunit.xml --filter DevToolTest
+<p align="center">Ender DevTool associe une barre de débogage à un profileur HTTP pour le développement local. La barre affiche les versions installées d’Ender et, si présent, d’Odyssey TE. Le profileur indique aussi la version de PHP. <a href="GUIDE.md">Guide technique</a>. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
 
-L’interface complète, y compris la barre, est rendue par **OdysseyTE** à partir du dossier templates. Le contrôleur prépare uniquement les données des vues ; les tests vérifient le rendu Odyssey et l’échappement automatique.
+<h2 align="center"><a name="contributeurs"></a>Contributeurs</h2>
 
-La barre propose « Replier » puis « Ouvrir DevTool », à la souris ou au clavier (Entrée/Espace). Elle réserve un espace dans la page pour rendre le pied de page accessible jusqu'en bas. Le contrôle utilise les éléments HTML natifs `details`/`summary`, sans JavaScript, et s'ouvre par défaut à chaque navigation. Sur une fenêtre étroite, les liens de la barre défilent horizontalement.
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-DevTool/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-Les erreurs HTTP 5xx de développement local utilisent `templates/error.odyssey`. Le bandeau, l’origine de l’exception et les douze premiers appels restent lisibles sur écran étroit. Le style embarqué est autorisé par un nonce CSP, ce qui permet aussi d’afficher les erreurs interceptées avant le démarrage du noyau. La barre apparaît lorsque le profil DevTool a pu être enregistré. Le noyau fournit la locale active à la page (français ou anglais) et le statut HTTP ainsi que l’en-tête `Retry-After` sont conservés.
+<h2 align="center">Licence</h2>
 
-La page affiche seulement un libellé HTTP public, les noms techniques, les noms de fichier et les lignes. Les messages bruts, arguments et chemins absolus ne sont pas inclus. Si Odyssey est indisponible, la réponse locale retombe sur une seule ligne de texte avec le statut et son libellé.
-
-### Configuration SQL par tables
-
-Depuis la correction du 12 décembre 2026, MySQL et SQLite utilisent exclusivement les tables relationnelles `devtool_*`, quel que soit le layout de configuration. Le runtime DevTool ne lit ni n'écrit `ender_documents`. JSON et YAML conservent leurs adaptateurs de fichiers.
-
-`devtool_profile` contient les colonnes typées de chaque requête; `devtool_request_query_key`, `devtool_route_parameter`, `devtool_exception`, `devtool_exception_frame` et `devtool_span` conservent les collections et relations. `devtool_stream` porte la révision de l'historique, indépendante de la configuration; `devtool_schema` contrôle la propriété du schéma. Aucune colonne `payload`, JSON de profil complet, ni objet sérialisé n'est stocké dans ces tables.
-
-Avec le module activé en développement, `php bin/console devtool:storage` affiche un plan sans écriture; ajouter `--execute` pour provisionner explicitement. Aucune table n'est créée pendant une requête HTTP. La connexion doit avoir un backend SQL et le composant `ender/doctrine-dbal` installé, comme pour le stockage SQL de configuration.
-
-Pour reprendre un historique, exporter dans un nouveau fichier privé la forme `{ "key": "devtool.…", "revision": 36, "data": { "profiles": [] } }`, en conservant tous les profils et les fractions des nombres flottants. Planifier avec `devtool:storage --file=export.json`, puis ajouter `--execute` après sauvegarde. Toute collision, champ inconnu ou cible occupée bloque l'import. Les jetons, dates, types, ordre et révision sont comparés après insertion transactionnelle. Le fichier et la table source restent intacts. Le DDL MySQL n'est pas transactionnel : après une interruption, inspecter les tables déjà créées avant toute reprise.
-
-`devtool:storage --export=nouveau-fichier.json` exporte la totalité de l'historique SQL avec sa révision, sans modifier la base; le fichier doit être absent et son dossier privé. Un retour à l'ancien adaptateur nécessite une restauration explicite de cet export dans une cible vide, puis de l'ancien paquet. Cette conversion inverse est testée sur des bases jetables; aucune restauration ni suppression de table réelle n'est automatique. L'ancienne table peut rester visible mais inutilisée, jusqu'à une décision d'archivage réversible après inventaire de ses autres consommateurs.
-
-L'import ne purge aucun profil, même expiré. Ensuite, les limites existantes de durée, nombre et taille de l'historique restent applicables aux écritures normales. Les suppressions de profils devenus hors rétention ne concernent que les nouvelles tables, avec cascade des lignes liées. Les profils déjà présents sont immuables; les écritures concurrentes utilisent leur propre comparaison de révision et transaction.
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
