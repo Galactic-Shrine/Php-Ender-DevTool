@@ -3,6 +3,7 @@
 <h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Purple Ender Framework emblem" /> Galactic Shrine Ender DevTool</h1>
 
 <p align="center"><strong>Short name</strong> Ender DevTool<br />
+<strong>Acronym</strong> G.S.E.D.T.<br />
 <strong>Language</strong> PHP 8.4 minimum<br />
 <strong>Ender 1.x</strong> PHP 8.4 and 8.5<br />
 <strong>Repository</strong> Php-Ender-DevTool<br />
