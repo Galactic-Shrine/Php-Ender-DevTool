@@ -1,0 +1,19 @@
+{% extends "layout.odyssey" %}
+{% block content %}
+<section id="sql">
+<h2>{{ labels.sql_activity }} <span class="dt-count">{{ profile.sql_count }}</span></h2>
+<p class="dt-muted">{{ labels.sql_privacy }}</p>
+{% if sql_chart.rows %}
+<h3>{{ labels.slow_sql }}</h3>
+<p class="dt-muted">{{ labels.sql_total }} {{ sql_chart.total_display }} {{ labels.sql_grouping }}</p>
+<ol class="dt-chart">
+{% for row in sql_chart.rows %}
+<li><code>{{ row.label }}</code><span>{{ row.source }}</span><span>{{ row.peak_display }} {{ labels.peak_ms }} {{ row.count }} {{ labels.executions }} {{ row.total_display }} {{ labels.total_ms }}{% if row.errors %} · {{ row.errors }} {{ labels.errors_count }}{% endif %}</span>
+<svg aria-hidden="true" focusable="false" viewBox="0 0 1000 12" preserveAspectRatio="none"><rect x="0" y="0" width="{{ row.width }}" height="12" class="dt-chart-sql"/></svg></li>
+{% endfor %}
+</ol>
+{% endif %}
+{% if sql.rows %}<h3>{{ labels.collection_order }}</h3>{% endif %}
+{% component "components/spans.odyssey" with sql %}
+</section>
+{% endblock %}

@@ -1,0 +1,11 @@
+{
+  "name": "ender-devtool-assets",
+  "private": true,
+  "scripts": {
+    "build": "node frontend/build.mjs"
+  },
+  "devDependencies": {
+    "echarts": "6.1.0",
+    "esbuild": "0.28.2"
+  }
+}

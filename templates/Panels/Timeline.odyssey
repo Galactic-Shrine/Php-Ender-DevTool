@@ -1,0 +1,37 @@
+{% extends "layout.odyssey" %}
+{% block content %}
+<section id="timeline"><h2>{{ labels.timeline }} <span class="dt-count">{{ profile.duration_display }} ms</span></h2>
+{% if timeline %}
+<p class="dt-muted">{{ labels.timeline_hint }}</p>
+{% if timeline_interactive %}
+<div class="dt-timeline-live" data-dt-interactive data-duration="{{ timeline_duration }}" data-range-separator="{{ labels.range_separator }}" data-start-label="{{ labels.start }}" data-duration-label="{{ labels.duration }}" data-error-label="{{ labels.error }}" data-detail-prompt="{{ labels.detail_prompt }}" data-operations-label="{{ labels.operations }}" data-choose-operation="{{ labels.choose_operation }}" data-empty-filter="{{ labels.empty_filter }}" hidden>
+<div class="dt-timeline-controls">
+<label>{{ labels.operations }} <select data-dt-filter><option value="all">{{ labels.all }}</option><option value="routing">{{ labels.routing }}</option><option value="controller">{{ labels.controller }}</option><option value="odyssey">Odyssey</option><option value="sql">SQL</option><option value="custom">{{ labels.other }}</option></select></label>
+<label>{{ labels.threshold }} <input data-dt-minimum type="number" min="0" step="any" value="0"></label>
+<button type="button" data-dt-zoom-in>{{ labels.zoom_in }}</button><button type="button" data-dt-zoom-out>{{ labels.zoom_out }}</button><button type="button" data-dt-reset>{{ labels.reset }}</button>
+</div>
+<p class="dt-muted">{{ labels.window }} <span data-dt-window></span> · <span data-dt-count aria-live="polite"></span></p>
+<div data-dt-plot class="dt-timeline-plot" role="img" aria-label="{{ labels.interactive_timeline }}"></div>
+<label>{{ labels.inspect_operation }} <select data-dt-selection></select></label>
+<p data-dt-detail class="dt-muted" aria-live="polite"></p>
+</div>
+{% endif %}
+<h3>{{ labels.timed_operations }}</h3>
+<div class="dt-table" tabindex="0" role="region" aria-label="{{ labels.full_timeline }}"><table>
+<thead><tr><th>{{ labels.operation }}</th><th>{{ labels.start }}</th><th>{{ labels.duration }}</th><th>{{ labels.request_position }}</th></tr></thead>
+<tbody data-dt-timeline-rows>
+{% for row in timeline %}
+<tr data-dt-start="{{ row.start_display }}" data-dt-duration="{{ row.duration_display }}" data-dt-kind="{{ row.kind }}" data-dt-success="{% if row.success %}1{% else %}0{% endif %}">
+<th scope="row"><span data-dt-type>{{ row.label }}</span>{% if row.subject %}<br/><code data-dt-subject>{{ row.subject }}</code>{% endif %}{% if row.source %}<br/><small data-dt-source>{{ row.source }}</small>{% endif %}</th><td>{{ row.start_display }} ms</td><td>{{ row.duration_display }} ms{% if not row.success %} {{ labels.error_suffix }}{% endif %}</td>
+<td><svg class="dt-timeline-static" aria-hidden="true" focusable="false" viewBox="0 0 1000 12" preserveAspectRatio="none"><rect x="{{ row.x }}" y="0" width="{{ row.width }}" height="12" {% if row.success %}class="dt-chart-phase"{% else %}class="dt-chart-error"{% endif %}/></svg></td></tr>
+{% endfor %}
+</tbody></table></div>
+{% else %}<p>{{ labels.no_timed_operation }}</p>{% endif %}
+{% if untimed.rows %}
+<h3>{{ labels.untimed_operations }}</h3>
+{% component "components/spans.odyssey" with untimed %}
+{% endif %}
+<h3>{{ labels.custom_measurements }}</h3>
+{% component "components/spans.odyssey" with custom %}
+</section>
+{% endblock %}

@@ -21,9 +21,15 @@ final class VersionBadges {
      *                                                                           [FR] Badges de version.
      */
     public static function Read(array $Catalog = []): array {
+        $Versions = self::Capture();
+        return self::Build(null, $Versions['ender'], $Versions['odyssey'], $Catalog, $Versions['ender_package']);
+    }
+
+    /** @return array{ender: ?string, odyssey: ?string, ender_package: string} */
+    public static function Capture(): array {
         $Ender = self::Installed('ender/framework');
         $EnderPackage = $Ender === null ? 'ender/application' : 'ender/framework';
-        return self::Build(null, $Ender ?? self::Installed($EnderPackage), self::Installed('galactic-shrine/odyssey'), $Catalog, $EnderPackage);
+        return ['ender' => $Ender ?? self::Installed($EnderPackage), 'odyssey' => self::Installed('galactic-shrine/odyssey'), 'ender_package' => $EnderPackage];
     }
 
     /**

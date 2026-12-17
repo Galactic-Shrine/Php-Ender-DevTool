@@ -5,9 +5,8 @@ declare(strict_types=1);
 namespace GalacticShrine\Ender\DevTool\Tests;
 
 use GalacticShrine\Ender\Application\Configuration;
-use GalacticShrine\Ender\DevTool\{VersionBadges, VersionCatalog};
+use GalacticShrine\Ender\DevTool\{DashboardTemplates, DevToolLocale, VersionBadges, VersionCatalog};
 use GalacticShrine\Odyssey\Environment\Environment;
-use GalacticShrine\Odyssey\Loader\FilesystemLoader;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
 
@@ -52,12 +51,11 @@ final class VersionCatalogTest extends TestCase {
     #[Test]
     public function TestNoOdysseyBadgeWithoutInstalledVersion(): void {
 
-        $Root = dirname(__DIR__);
-        $Views = new Environment(new FilesystemLoader(
-            is_dir($Root . '/Templates') ? $Root . '/Templates' : $Root . '/templates',
-        ));
-        $Html = $Views->Render('toolbar.odyssey', [
+        $Views = new Environment(new DashboardTemplates());
+        $Html = $Views->Render('toolbar.odyssey', DevToolLocale::Read('en') + [
+            'theme' => 'blue',
             'prefix' => '/_devtool',
+            'panels' => ['request' => true, 'timeline' => false, 'route' => false, 'sql' => false, 'exceptions' => false],
             'versions' => VersionBadges::Build(null, 'dev-main', null, $this->Load('Fixtures/Versions.json')),
             'profile' => [
                 'token' => 'demo', 'status_class' => 'dt-ok', 'status' => 200, 'method' => 'GET',
@@ -69,6 +67,11 @@ final class VersionCatalogTest extends TestCase {
         self::assertStringNotContainsString('Odyssey TE', $Html);
         self::assertStringNotContainsString('PHP', $Html);
         self::assertStringNotContainsString('dt-patch', $Html);
+        self::assertStringContainsString('href="/_devtool/demo/request"', $Html);
+        self::assertStringNotContainsString('/demo/timeline', $Html);
+        self::assertStringNotContainsString('/demo/route', $Html);
+        self::assertStringNotContainsString('/demo/sql', $Html);
+        self::assertStringNotContainsString('/demo/exceptions', $Html);
     }
 
     /**

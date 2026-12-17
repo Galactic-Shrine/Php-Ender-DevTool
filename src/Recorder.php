@@ -11,8 +11,9 @@ final class Recorder
 {
     private ?array $Profile = null;
     private int $Started = 0;
+    private array $Scopes = [];
 
-    public function Reset(): void { $this->Profile = null; }
+    public function Reset(): void { $this->Profile = null; $this->Scopes = []; }
     public function Start(Request $Request): void
     {
         $this->Started = hrtime(true);
@@ -63,18 +64,74 @@ final class Recorder
         ];
     }
 
-    public function Measure(string $Category, string $Label, \Closure $Operation): mixed
+    public function MeasurePhase(string $Operation, \Closure $Run, string|\Closure|null $Subject = null): mixed
     {
-        $Started = hrtime(true); $Success = false;
-        try { $Result = $Operation(); $Success = true; return $Result; }
-        finally { $this->Span($Category, $Label, (hrtime(true) - $Started) / 1e6, $Success); }
+        if ($this->Profile === null) { return $Run(); }
+        $Token = $this->Profile['token'];
+        $Started = hrtime(true); $Success = false; $Result = null;
+        $SubjectLabel = is_string($Subject) ? $Subject : $Operation;
+        $Parent = $this->Scopes;
+        if ($Operation === 'controller' && $this->Profile['route'] !== null) {
+            $Route = $this->Profile['route'];
+            $Parent[] = implode(' · ', array_filter([$Route['name'], $Route['pattern']], static fn ($Name) => $Name !== null && $Name !== ''));
+        }
+        $this->Scopes[] = $SubjectLabel;
+        try { $Result = $Run(); $Success = true; return $Result; }
+        finally {
+            if (($this->Profile['token'] ?? null) === $Token) {
+                array_pop($this->Scopes);
+                if ($Subject instanceof \Closure) { $SubjectLabel = $Subject($Result); }
+                $this->SpanAt($Operation, $SubjectLabel, $Started, hrtime(true), $Success, $Parent === [] ? null : implode(' > ', $Parent));
+            }
+        }
     }
 
-    public function Span(string $Category, string $Label, float $Milliseconds, bool $Success): void
+    public function Measure(string $Category, string $Label, \Closure $Operation, ?string $Source = null): mixed
+    {
+        $Token = $this->Profile['token'] ?? null;
+        if ($Token === null) { return $Operation(); }
+        $Started = hrtime(true); $Success = false;
+        $Source = $Category === 'sql' ? $this->SqlSource($Source) : $Source;
+        try { $Result = $Operation(); $Success = true; return $Result; }
+        finally {
+            if (($this->Profile['token'] ?? null) === $Token) {
+                $this->SpanAt($Category, $Label, $Started, hrtime(true), $Success, $Source);
+            }
+        }
+    }
+
+    public function FailedSql(string $Label, int $Started, ?string $Connection): void
+    {
+        $this->SpanAt('sql', $Label, $Started, hrtime(true), false, $this->SqlSource($Connection));
+    }
+
+    private function SqlSource(?string $Connection): ?string
+    {
+        $Path = $this->Scopes;
+        if ($Connection !== null && $Connection !== '') { array_unshift($Path, $Connection); }
+        return $Path === [] ? null : implode(' > ', $Path);
+    }
+
+    public function SpanAt(string $Category, string $Label, int $Started, int $Ended, bool $Success, ?string $Source = null): void
+    {
+        if ($this->Profile === null || $Started < $this->Started) { return; }
+        $this->Span($Category, $Label, ($Ended - $Started) / 1e6, $Success, ($Started - $this->Started) / 1e6, $Source);
+    }
+
+    public function Span(string $Category, string $Label, float $Milliseconds, bool $Success, ?float $Offset = null, ?string $Source = null): void
     {
         if ($this->Profile === null || count($this->Profile['spans']) >= 40) { return; }
         $this->Profile['spans'][] = ['category' => substr($Category, 0, 32), 'label' => substr($Label, 0, 512),
             'duration_ms' => round(max(0, $Milliseconds), 3), 'success' => $Success];
+        if ($Offset !== null) {
+            $Index = array_key_last($this->Profile['spans']);
+            $this->Profile['spans'][$Index]['start_ms'] = round(max(0, $Offset), 3);
+            if ($Source !== null) {
+                $Clean = substr(str_replace("\0", '', $Source), 0, 512);
+                while ($Clean !== '' && preg_match('//u', $Clean) !== 1) { $Clean = substr($Clean, 0, -1); }
+                if ($Clean !== '') { $this->Profile['spans'][$Index]['source'] = $Clean; }
+            }
+        }
     }
 
     public static function SqlLabel(string $Sql): string
@@ -86,15 +143,21 @@ final class Recorder
         return substr(preg_replace('/\s+/', ' ', trim($Sql)) ?? '', 0, 512);
     }
 
-    public function Finish(Response $Response): ?array
+    public function Finish(Response $Response, bool $MeasureHttp = false): ?array
     {
         if ($this->Profile === null) { return null; }
+        $Duration = round((hrtime(true) - $this->Started) / 1e6, 3);
+        // [EN] Older kernels expose request/response events, but no detailed timing hook.
+        // [FR] Les anciens noyaux exposent les événements HTTP, sans mesure détaillée.
+        if ($MeasureHttp) { $this->Span('phase', 'http', $Duration, $Response->StatusCode < 500, 0.0); }
         $Profile = $this->Profile;
         $Profile['status'] = $Response->StatusCode;
-        $Profile['duration_ms'] = round((hrtime(true) - $this->Started) / 1e6, 3);
+        $Profile['duration_ms'] = $Duration;
         $Profile['memory_bytes'] = memory_get_peak_usage(true);
         $Profile['response_bytes'] = strlen($Response->Content);
         $Profile['php'] = PHP_VERSION;
+        $Versions = VersionBadges::Capture();
+        $Profile['versions'] = ['ender' => $Versions['ender'], 'odyssey' => $Versions['odyssey']];
         $this->Reset();
         return $Profile;
     }

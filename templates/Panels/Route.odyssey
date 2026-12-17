@@ -1,0 +1,18 @@
+{% extends "layout.odyssey" %}
+{% block content %}
+<section id="route"><h2>{{ labels.match }}</h2>
+{% if profile.route %}
+<dl>
+<dt>{{ labels.name }}</dt><dd>{% if profile.route.name %}<code>{{ profile.route.name }}</code>{% else %}{{ labels.unnamed_route }}{% endif %}</dd>
+<dt>{{ labels.pattern }}</dt><dd>{% if profile.route.pattern %}<code>{{ profile.route.pattern }}</code>{% else %}{{ labels.not_recorded }}{% endif %}</dd>
+<dt>{{ labels.received_method }}</dt><dd>{{ profile.method }}</dd>
+<dt>{{ labels.parameter_names }}</dt><dd>{% if route_parameters %}{{ route_parameters }}{% else %}{{ labels.none }}{% endif %}</dd>
+</dl>
+{% else %}<p>{{ labels.no_route }}</p>{% endif %}
+</section>
+<section><h2>{{ labels.handler }}</h2>
+{% if handlers %}{% for handler in handlers %}
+<p><code>{{ handler.label }}</code> · {{ handler.duration_display }} ms{% if not handler.success %} {{ labels.error_suffix }}{% endif %}</p>
+{% endfor %}{% else %}<p>{{ labels.no_controller }}</p>{% endif %}
+</section>
+{% endblock %}

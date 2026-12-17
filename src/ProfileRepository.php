@@ -42,6 +42,13 @@ final readonly class ProfileRepository
     {
         $Storage = ($this->Open)();
         try {
+            if ($Storage->Store instanceof SqlProfileStore && !$Storage->Store->SupportsSpanTiming()) {
+                foreach ($Profile['spans'] as &$Span) { unset($Span['start_ms'], $Span['source']); }
+                unset($Span);
+            }
+            if (isset($Profile['versions']) && $Storage->Store instanceof SqlProfileStore && !$Storage->Store->SupportsProfileVersions()) {
+                unset($Profile['versions']);
+            }
             for ($Attempt = 0; $Attempt < 5; ++$Attempt) {
                 $Snapshot = $Storage->Store->Load($this->Key);
                 $Profiles = array_values(array_filter($Snapshot['data']['profiles'] ?? [],

@@ -1,0 +1,17 @@
+{% extends "layout.odyssey" %}
+{% block content %}
+<section id="environment"><h2>{{ labels.capture_context }}</h2>
+<dl>
+<dt>{{ labels.runtime }}</dt><dd>PHP {{ profile.php }}</dd>
+<dt>{{ labels.captured_at }}</dt><dd>{{ profile.date_display }} · {{ profile.time_display }}</dd>
+<dt>{{ labels.peak_memory }}</dt><dd>{{ profile.memory_display }} {{ labels.megabytes_separator }} {{ profile.memory_bytes }} {{ labels.bytes }}</dd>
+</dl>
+</section>
+<section id="runtime-settings"><h2>{{ labels.current_settings }}</h2>
+<p class="dt-muted">{{ labels.current_settings_hint }}</p>
+<dl>
+{% for version in installed_versions %}<dt>{{ version.label }}</dt><dd>{{ version.version }}</dd>{% endfor %}
+{% for setting in runtime_settings %}<dt>{{ setting.label }}</dt><dd>{{ setting.value }}</dd>{% endfor %}
+</dl>
+</section>
+{% endblock %}

@@ -1,0 +1,43 @@
+{% extends "layout.odyssey" %}
+{% block content %}
+<p class="dt-eyebrow">{{ labels.dev_space }}</p>
+<h1>{{ labels.profiler_settings }}</h1>
+{% if return_context %}<p><a class="dt-back" href="{{ return_context.url }}">{{ labels.back_to_profile }} {{ return_context.label }}</a></p>{% endif %}
+<p class="dt-muted">{{ labels.preferences_hint }}</p>
+{% if saved %}<p role="status">{{ labels.preferences_saved }}</p>{% endif %}
+<form class="dt-settings" method="post" action="{{ prefix }}/settings">
+<input type="hidden" name="token" value="{{ form_token }}">
+{% if return_context %}
+<input type="hidden" name="return_profile" value="{{ return_context.profile }}">
+<input type="hidden" name="return_panel" value="{{ return_context.panel }}">
+{% endif %}
+<fieldset><legend>{{ labels.width }}</legend>
+<label><input type="radio" name="width" value="fixed" {% if not preferences.fluid %}checked{% endif %}> {{ labels.fixed_width }}</label>
+<label><input type="radio" name="width" value="fluid" {% if preferences.fluid %}checked{% endif %}> {{ labels.fit_window }}</label>
+<p class="dt-muted">{{ labels.fluid_hint }}</p>
+</fieldset>
+<fieldset><legend>{{ labels.theme }}</legend>
+<label for="dt-theme">{{ labels.palette }}</label>
+<select id="dt-theme" name="theme">
+{% for choice in theme_choices %}
+<option value="{{ choice.value }}" {% if choice.selected %}selected{% endif %}>{{ choice.label }}</option>
+{% endfor %}
+</select>
+</fieldset>
+<fieldset><legend>{{ labels.display }}</legend>
+<label><input type="checkbox" name="toolbar" value="1" {% if preferences.toolbar %}checked{% endif %}> {{ labels.show_toolbar }}</label>
+<label for="history-limit">{{ labels.history_limit }}</label>
+<select id="history-limit" name="history_limit">
+{% for choice in history_choices %}
+<option value="{{ choice.value }}" {% if choice.selected %}selected{% endif %}>{{ choice.label }}</option>
+{% endfor %}
+</select>
+</fieldset>
+<fieldset><legend>{{ labels.profile_panels }}</legend>
+{% for panel in panel_choices %}
+<label><input type="checkbox" name="{{ panel.name }}" value="1" {% if panel.checked %}checked{% endif %}> {{ panel.label }}</label>
+{% endfor %}
+</fieldset>
+<div class="dt-settings-actions"><button type="submit" name="action" value="save">{{ labels.save }}</button><button type="submit" name="action" value="reset">{{ labels.restore_defaults }}</button></div>
+</form>
+{% endblock %}

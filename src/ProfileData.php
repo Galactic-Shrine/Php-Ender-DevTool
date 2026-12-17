@@ -20,7 +20,13 @@ final class ProfileData
                     'ender.devtool.profile_structure_invalid',
                 );
             }
-            self::Keys($Profile, ['token', 'created_at', 'method', 'path', 'request', 'route', 'exceptions', 'spans', 'status', 'duration_ms', 'memory_bytes', 'response_bytes', 'php']);
+            $Fields = ['token', 'created_at', 'method', 'path', 'request', 'route', 'exceptions', 'spans', 'status', 'duration_ms', 'memory_bytes', 'response_bytes', 'php'];
+            if (array_key_exists('versions', $Profile)) {
+                $Fields[] = 'versions';
+                self::Keys($Profile['versions'], ['ender', 'odyssey']);
+                foreach ($Profile['versions'] as $Version) { if ($Version !== null) { self::Text($Version); } }
+            }
+            self::Keys($Profile, $Fields);
             foreach (['token', 'method', 'path', 'php'] as $Field) { self::Text($Profile[$Field]); }
             if (preg_match('/\A[a-f0-9]{32}\z/D', $Profile['token']) !== 1 || isset($Tokens[$Profile['token']])) {
                 throw ExceptionMessages::Attach(
@@ -49,7 +55,10 @@ final class ProfileData
             }
             self::List($Profile['spans']);
             foreach ($Profile['spans'] as $Span) {
-                self::Keys($Span, ['category', 'label', 'duration_ms', 'success']);
+                $Keys = ['category', 'label', 'duration_ms', 'success'];
+                if (is_array($Span) && array_key_exists('start_ms', $Span)) { $Keys[] = 'start_ms'; self::Duration($Span['start_ms']); }
+                if (is_array($Span) && array_key_exists('source', $Span) && in_array('start_ms', $Keys, true)) { $Keys[] = 'source'; self::Text($Span['source']); }
+                self::Keys($Span, $Keys);
                 self::Text($Span['category']); self::Text($Span['label']); self::Duration($Span['duration_ms']);
                 if (!is_bool($Span['success'])) {
                     throw ExceptionMessages::Attach(

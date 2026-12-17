@@ -1,6 +1,9 @@
 {% extends "layout.odyssey" %}
 {% block content %}
-<h1>Profil introuvable</h1>
-<p>Il a pu expirer ou sortir de la limite de conservation.</p>
-<a href="{{ prefix }}">Retour à l’historique</a>
+{% if missing_panel %}
+<h1>{{ labels.panel_unavailable }}</h1>
+<p>{{ labels.check_panel }} <a href="{{ prefix }}/settings">{{ labels.settings_inline }}</a>.</p>
+{% else %}<h1>{{ labels.profile_not_found }}</h1>
+<p>{{ labels.profile_expired }}</p>{% endif %}
+<a href="{{ prefix }}">{{ labels.back_history }}</a>
 {% endblock %}

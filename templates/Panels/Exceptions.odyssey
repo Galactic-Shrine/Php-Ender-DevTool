@@ -1,0 +1,20 @@
+{% extends "layout.odyssey" %}
+{% block content %}
+<section id="exceptions"><h2>{{ labels.caught_exceptions }} <span class="dt-count">{{ profile.exception_count }}</span></h2>
+{% if profile.exceptions %}
+{% for error in profile.exceptions %}
+<h3>{{ error.class }}</h3>
+<p><code>{{ error.file }}:{{ error.line }}</code></p>
+{% if error.trace %}
+<div class="dt-table" tabindex="0" role="region" aria-label="{{ labels.call_stack }}"><table>
+<thead><tr><th>{{ labels.call }}</th><th>{{ labels.file }}</th><th>{{ labels.line }}</th></tr></thead>
+<tbody>{% for frame in error.trace %}
+<tr><td><code>{{ frame.call }}</code></td><td>{{ frame.file }}</td><td>{{ frame.line }}</td></tr>
+{% endfor %}</tbody>
+</table></div>
+{% else %}<p>{{ labels.no_calls }}</p>{% endif %}
+{% endfor %}
+<p class="dt-muted">{{ labels.exception_privacy }}</p>
+{% else %}<p>{{ labels.no_exceptions }}</p>{% endif %}
+</section>
+{% endblock %}

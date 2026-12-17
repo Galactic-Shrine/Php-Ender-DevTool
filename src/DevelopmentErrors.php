@@ -11,21 +11,6 @@ use GalacticShrine\Translation\Contracts\{TranslatableMessage, TranslatorInterfa
 /** Local development diagnostics. Never renders arguments, raw exception messages or environment values. */
 final class DevelopmentErrors
 {
-    private const Labels = [
-        'fr' => [
-            'title' => 'Erreur de développement', 'origin' => 'Origine de l’exception', 'file' => 'Fichier',
-            'line' => 'ligne', 'stack' => 'Pile d’appels', 'jump' => 'Voir la pile d’appels',
-            'no_frames' => 'Aucun appel enregistré.', 'internal_call' => 'Appel interne',
-            'server_error' => 'Erreur interne du serveur', 'unavailable' => 'Service indisponible',
-        ],
-        'en' => [
-            'title' => 'Development error', 'origin' => 'Exception origin', 'file' => 'File',
-            'line' => 'line', 'stack' => 'Call stack', 'jump' => 'View call stack',
-            'no_frames' => 'No calls recorded.', 'internal_call' => 'Internal call',
-            'server_error' => 'Internal Server Error', 'unavailable' => 'Service Unavailable',
-        ],
-    ];
-
     public static function Response(
         \Throwable $Error,
         Request $Request,
@@ -44,8 +29,17 @@ final class DevelopmentErrors
             return null;
         }
 
-        $Language = strtolower(explode('-', str_replace('_', '-', $Locale), 2)[0]) === 'fr' ? 'fr' : 'en';
-        $Labels = self::Labels[$Language];
+        $Ui = DevToolLocale::Read($Locale);
+        $Language = $Ui['lang'];
+        $Labels = [];
+        foreach ([
+            'title' => 'dev_error', 'origin' => 'exception_origin', 'file' => 'file',
+            'line' => 'line_inline', 'stack' => 'call_stack', 'jump' => 'view_call_stack',
+            'no_frames' => 'no_calls', 'internal_call' => 'internal_call',
+            'server_error' => 'server_error', 'unavailable' => 'service_unavailable',
+        ] as $Key => $Translation) {
+            $Labels[$Key] = $Ui['labels'][$Translation];
+        }
         $Caption = $Status === 503 ? $Labels['unavailable'] : $Labels['server_error'];
         $Policy = "default-src 'none'; base-uri 'none'; frame-ancestors 'none'";
         try {

@@ -13,6 +13,8 @@ use GalacticShrine\Ender\Storage\Exception\StorageConflictException;
 final class SqlProfileStore implements RevisionAwareStoreInterface
 {
     private bool $Checked = false;
+    private bool $SpanTiming = false;
+    private bool $ProfileVersions = false;
     private readonly bool $Mysql;
     public function __construct(private readonly Connection $Database)
     {
@@ -49,10 +51,12 @@ final class SqlProfileStore implements RevisionAwareStoreInterface
             'devtool_stream' => "CREATE TABLE devtool_stream (stream_key $Key PRIMARY KEY NOT NULL, revision BIGINT NOT NULL CHECK (revision > 0))" . $Suffix,
             'devtool_profile' => "CREATE TABLE devtool_profile ($ProfileKey, position_index BIGINT NOT NULL, created_at BIGINT NOT NULL, method $Text NOT NULL, path $Text NOT NULL, status INTEGER NOT NULL, duration_ms DOUBLE NOT NULL, memory_bytes BIGINT NOT NULL, response_bytes BIGINT NOT NULL, php_version $Text NOT NULL, request_content_type $Text NOT NULL, request_body_bytes BIGINT NOT NULL, route_present BOOLEAN NOT NULL, route_name $Text NULL, route_pattern $Text NULL, PRIMARY KEY (stream_key, token), FOREIGN KEY (stream_key) REFERENCES devtool_stream(stream_key) ON DELETE CASCADE)" . $Suffix,
             'devtool_request_query_key' => "CREATE TABLE devtool_request_query_key ($ProfileKey, position_index BIGINT NOT NULL, name $Text NOT NULL, PRIMARY KEY (stream_key, token, position_index), $ProfileReference)" . $Suffix,
+            'devtool_profile_versions' => "CREATE TABLE devtool_profile_versions ($ProfileKey, ender_version $Text NULL, odyssey_version $Text NULL, PRIMARY KEY (stream_key, token), $ProfileReference)" . $Suffix,
             'devtool_route_parameter' => "CREATE TABLE devtool_route_parameter ($ProfileKey, position_index BIGINT NOT NULL, name $Text NOT NULL, PRIMARY KEY (stream_key, token, position_index), $ProfileReference)" . $Suffix,
             'devtool_exception' => "CREATE TABLE devtool_exception ($ProfileKey, position_index BIGINT NOT NULL, exception_class $Text NOT NULL, file_name $Text NOT NULL, line_number BIGINT NOT NULL, PRIMARY KEY (stream_key, token, position_index), $ProfileReference)" . $Suffix,
             'devtool_exception_frame' => "CREATE TABLE devtool_exception_frame ($ProfileKey, exception_index BIGINT NOT NULL, position_index BIGINT NOT NULL, file_name $Text NOT NULL, line_number BIGINT NOT NULL, call_name $Text NOT NULL, PRIMARY KEY (stream_key, token, exception_index, position_index), FOREIGN KEY (stream_key, token, exception_index) REFERENCES devtool_exception(stream_key, token, position_index) ON DELETE CASCADE)" . $Suffix,
             'devtool_span' => "CREATE TABLE devtool_span ($ProfileKey, position_index BIGINT NOT NULL, category $Text NOT NULL, label $Text NOT NULL, duration_ms DOUBLE NOT NULL, success BOOLEAN NOT NULL, PRIMARY KEY (stream_key, token, position_index), $ProfileReference)" . $Suffix,
+            'devtool_span_timing' => "CREATE TABLE devtool_span_timing ($ProfileKey, position_index BIGINT NOT NULL, start_ms DOUBLE NOT NULL, source_name $Text NULL, PRIMARY KEY (stream_key, token, position_index), FOREIGN KEY (stream_key, token, position_index) REFERENCES devtool_span(stream_key, token, position_index) ON DELETE CASCADE)" . $Suffix,
         ];
     }
     /** Read-only ownership/collision check, before any DDL. */
@@ -81,12 +85,26 @@ final class SqlProfileStore implements RevisionAwareStoreInterface
             $this->Database->executeStatement($Sql); // No IF NOT EXISTS: concurrent ownership cannot be silently assumed.
             $this->Database->insert('devtool_schema', ['table_name' => $Name, 'definition_hash' => hash('sha256', $Sql)]);
         }
+        $this->SpanTiming = true;
+        $this->ProfileVersions = true;
         $this->Checked = true;
+    }
+    public function SupportsSpanTiming(): bool
+    {
+        $this->CheckSchema(); return $this->SpanTiming;
+    }
+    public function SupportsProfileVersions(): bool
+    {
+        $this->CheckSchema(); return $this->ProfileVersions;
     }
     private function CheckSchema(): void
     {
         if (!$this->Checked) {
-            if ($this->SchemaPlan() !== []) {
+            $Plan = $this->SchemaPlan();
+            $this->SpanTiming = !isset($Plan['devtool_span_timing']);
+            $this->ProfileVersions = !isset($Plan['devtool_profile_versions']);
+            unset($Plan['devtool_span_timing'], $Plan['devtool_profile_versions']);
+            if ($Plan !== []) {
                 throw ExceptionMessages::Attach(
                     new \RuntimeException('DevTool tables must be provisioned explicitly with devtool:storage.'),
                     'ender.devtool.storage_initialization_required',
@@ -150,6 +168,17 @@ final class SqlProfileStore implements RevisionAwareStoreInterface
         foreach ($this->Database->fetchAllAssociative('SELECT * FROM devtool_span WHERE stream_key = ? ORDER BY token, position_index', [$Key]) as $Row) {
             $Profiles[$Row['token']]['spans'][] = ['category' => $Row['category'], 'label' => $Row['label'], 'duration_ms' => (float)$Row['duration_ms'], 'success' => (bool)$Row['success']];
         }
+        if ($this->SpanTiming) {
+            foreach ($this->Database->fetchAllAssociative('SELECT token, position_index, start_ms, source_name FROM devtool_span_timing WHERE stream_key = ?', [$Key]) as $Row) {
+                $Profiles[$Row['token']]['spans'][(int)$Row['position_index']]['start_ms'] = (float)$Row['start_ms'];
+                if ($Row['source_name'] !== null) { $Profiles[$Row['token']]['spans'][(int)$Row['position_index']]['source'] = $Row['source_name']; }
+            }
+        }
+        if ($this->ProfileVersions) {
+            foreach ($this->Database->fetchAllAssociative('SELECT token, ender_version, odyssey_version FROM devtool_profile_versions WHERE stream_key = ?', [$Key]) as $Row) {
+                $Profiles[$Row['token']]['versions'] = ['ender' => $Row['ender_version'], 'odyssey' => $Row['odyssey_version']];
+            }
+        }
         return $Profiles;
     }
     private function InsertProfile(string $Key, int $Position, array $Profile): void
@@ -162,6 +191,12 @@ final class SqlProfileStore implements RevisionAwareStoreInterface
             'request_content_type' => $Profile['request']['content_type'], 'request_body_bytes' => $Profile['request']['body_bytes'],
             'route_present' => (int)($Profile['route'] !== null), 'route_name' => $Profile['route']['name'] ?? null, 'route_pattern' => $Profile['route']['pattern'] ?? null,
         ]);
+        if (isset($Profile['versions'])) {
+            if (!$this->ProfileVersions) { throw new \RuntimeException('Provision DevTool profile versions before importing versioned profiles.'); }
+            $this->Database->insert('devtool_profile_versions', $Identity + [
+                'ender_version' => $Profile['versions']['ender'], 'odyssey_version' => $Profile['versions']['odyssey'],
+            ]);
+        }
         foreach ($Profile['request']['query_keys'] as $Index => $Name) { $this->Database->insert('devtool_request_query_key', $Identity + ['position_index' => $Index, 'name' => $Name]); }
         foreach ($Profile['route']['parameter_names'] ?? [] as $Index => $Name) { $this->Database->insert('devtool_route_parameter', $Identity + ['position_index' => $Index, 'name' => $Name]); }
         foreach ($Profile['exceptions'] as $Index => $Error) {
@@ -173,6 +208,11 @@ final class SqlProfileStore implements RevisionAwareStoreInterface
         foreach ($Profile['spans'] as $Index => $Span) {
             $this->Database->insert('devtool_span', $Identity + ['position_index' => $Index, 'category' => $Span['category'], 'label' => $Span['label'],
                 'duration_ms' => json_encode($Span['duration_ms'], JSON_THROW_ON_ERROR | JSON_PRESERVE_ZERO_FRACTION), 'success' => (int)$Span['success']]);
+            if (isset($Span['start_ms'])) {
+                if (!$this->SpanTiming) { throw new \RuntimeException('Provision DevTool span timing before importing timed profiles.'); }
+                $this->Database->insert('devtool_span_timing', $Identity + ['position_index' => $Index, 'start_ms' => json_encode($Span['start_ms'], JSON_THROW_ON_ERROR | JSON_PRESERVE_ZERO_FRACTION),
+                    'source_name' => $Span['source'] ?? null]);
+            }
         }
     }
     public function Save(string $Key, int $ExpectedRevision, array $Data): int

@@ -60,6 +60,10 @@ final class SqlProfileStoreTest extends TestCase
         [$Db, $Store, $Key] = $this->Open($Backend);
         try {
             $Data = ['profiles' => [$this->Profile(1), $this->Profile(2, 1), $this->Profile(3)]];
+            $Data['profiles'][0]['versions'] = ['ender' => '0.1.0', 'odyssey' => '0.2.0'];
+            $Data['profiles'][2]['versions'] = ['ender' => '0.2.0', 'odyssey' => null];
+            $Data['profiles'][0]['spans'][0]['start_ms'] = 0.125;
+            $Data['profiles'][0]['spans'][0]['source'] = 'cms > DemoController::Index';
             $Data['profiles'][1]['route'] = null;
             $Data['profiles'][2]['route'] = ['name' => null, 'pattern' => null, 'parameter_names' => []];
             $Legacy = new DocumentStore($Db); $Legacy->InitializeSchema();
@@ -86,6 +90,33 @@ final class SqlProfileStoreTest extends TestCase
             catch (StorageConflictException) { self::assertTrue(ProfileData::Equivalent($Read, $Store->Load($Key))); }
         } finally { $Db->close(); }
     }
+    public function testExistingSqlHistorySurvivesOptionalTimingProvision(): void
+    {
+        [$Db, $Store, $Key] = $this->Open('sqlite');
+        try {
+            $Legacy = $this->Profile(41);
+            $Store->Save($Key, 0, ['profiles' => [$Legacy]]);
+            // This database exists only in this test process.
+            $Db->executeStatement('DROP TABLE devtool_span_timing');
+            $Db->delete('devtool_schema', ['table_name' => 'devtool_span_timing']);
+            $OldLayout = new SqlProfileStore($Db);
+            self::assertFalse($OldLayout->SupportsSpanTiming());
+            self::assertSame(['devtool_span_timing'], array_keys($OldLayout->SchemaPlan()));
+            $Timed = $this->Profile(42);
+            $Timed['spans'][0]['start_ms'] = 0.125;
+            $Repository = new ProfileRepository(static fn () => new ConfigurationStorage($OldLayout), $Key);
+            $Repository->Save($Timed);
+            self::assertArrayNotHasKey('start_ms', $Repository->Find($Timed['token'])['spans'][0]);
+            $OldLayout->InitializeSchema();
+            self::assertTrue($OldLayout->SupportsSpanTiming());
+            $New = $this->Profile(43);
+            $New['spans'][0]['start_ms'] = 0.25;
+            $Repository->Save($New);
+            self::assertSame(0.25, $Repository->Find($New['token'])['spans'][0]['start_ms']);
+            self::assertTrue(ProfileData::Equivalent($Legacy, $Repository->Find($Legacy['token'])));
+        } finally { $Db->close(); }
+    }
+
     #[DataProvider('Backends')]
     public function testAtomicFailuresStaleWritersAndImmutableProfiles(string $Backend): void
     {
@@ -136,7 +167,7 @@ final class SqlProfileStoreTest extends TestCase
     {
         $Db = ConnectionFactory::Create($this->Parameters('sqlite'));
         try {
-            $Store = new SqlProfileStore($Db); self::assertCount(8, $Store->SchemaPlan());
+            $Store = new SqlProfileStore($Db); self::assertCount(10, $Store->SchemaPlan());
             self::assertSame([], $Db->createSchemaManager()->listTableNames());
             try { $Store->Load('test'); self::fail('Runtime implicitly provisioned.'); }
             catch (\RuntimeException) { self::assertSame([], $Db->createSchemaManager()->listTableNames()); }

@@ -1,7 +1,7 @@
 <link rel="stylesheet" href="{{ prefix }}/assets.css">
 <div class="ender-devtool-reserve" aria-hidden="true"></div>
-<details class="ender-devtool-shell" open>
-<summary class="ender-devtool-toggle"><span class="ender-devtool-hide">Replier</span><span class="ender-devtool-show">Ouvrir DevTool</span></summary>
+<details class="ender-devtool-shell dt-theme-{{ theme }}" open>
+<summary class="ender-devtool-toggle"><span class="ender-devtool-hide">{{ labels.collapse }}</span><span class="ender-devtool-show">{{ labels.open_devtool }}</span></summary>
 <aside class="ender-devtool-bar" aria-label="Ender DevTool" data-renderer="OdysseyTE">
 <a class="ender-devtool-brand" href="{{ prefix }}/{{ profile.token }}">Ender <strong>DevTool</strong></a>
 <div class="dt-versions">
@@ -9,11 +9,12 @@
 <span class="dt-badge dt-version">{{ version.label }} {{ version.version }}{% if version.latest_patch %}<strong class="dt-patch"> → {{ version.latest_patch }}</strong>{% endif %}</span>
 {% endfor %}
 </div>
-<a href="{{ prefix }}/{{ profile.token }}#request"><span class="dt-badge {{ profile.status_class }}">{{ profile.status }}</span> {{ profile.method }}</a>
-<a href="{{ prefix }}/{{ profile.token }}#timeline">{{ profile.duration_display }} ms</a>
-<a href="{{ prefix }}/{{ profile.token }}#request">{{ profile.memory_display }} Mo</a>
-<a href="{{ prefix }}/{{ profile.token }}#sql">SQL {{ profile.sql_count }}</a>
-<a href="{{ prefix }}/{{ profile.token }}#exceptions">Exceptions {{ profile.exception_count }}</a>
-<a href="{{ prefix }}">Historique →</a>
+<a href="{{ prefix }}/{{ profile.token }}{% if panels.request %}/request{% endif %}"><span class="dt-badge {{ profile.status_class }}">{{ profile.status }}</span> {{ profile.method }}</a>
+<a href="{{ prefix }}/{{ profile.token }}{% if panels.timeline %}/timeline{% endif %}">{{ profile.duration_display }} ms</a>
+<a href="{{ prefix }}/{{ profile.token }}/environment">{{ profile.memory_display }} {{ labels.megabytes }}</a>
+<a href="{{ prefix }}/{{ profile.token }}{% if panels.sql %}/sql{% endif %}">SQL {{ profile.sql_count }}</a>
+<a href="{{ prefix }}/{{ profile.token }}{% if panels.exceptions %}/exceptions{% endif %}">{{ labels.exceptions }} {{ profile.exception_count }}</a>
+{% if panels.route %}<a href="{{ prefix }}/{{ profile.token }}/route">{{ labels.routing }}</a>{% endif %}
+<a href="{{ prefix }}">{{ labels.history_link }}</a>
 </aside>
 </details>

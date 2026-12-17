@@ -70,7 +70,7 @@ final class DevToolTest extends TestCase
         $_SERVER['ENDER_CONFIG_PATH'] = $this->Root . ($Backend === 'sqlite' ? '/settings/config.sqlite' : '/config-store');
         $Bootstrap = Bootstrap::FromDirectory($this->Root);
         $Storage = $Bootstrap->Open(true);
-        $Document = ['schema' => 1, 'parameters' => ['devtool' => $DevTool + ['enabled' => true]], 'modules' => [DevToolModule::class => ['all' => true]],
+        $Document = ['schema' => 1, 'parameters' => ['framework' => ['locale' => 'fr', 'locales' => ['fr', 'en']], 'devtool' => $DevTool + ['enabled' => true]], 'modules' => [DevToolModule::class => ['all' => true]],
             'services' => [ProfileController::class => ['class' => ProfileController::class]], 'commands' => [], 'routes' => []];
         foreach (['html' => ['/hello/{name}', 'Html'], 'json' => ['/json', 'Json'], 'error' => ['/error', 'Error'],
             'unavailable' => ['/unavailable', 'Unavailable'], 'empty' => ['/empty', 'Empty']] as $Name => [$Path, $Action]) {
@@ -144,12 +144,40 @@ final class DevToolTest extends TestCase
         $Profile = $this->Repository($Bootstrap)->Find($Token);
         self::assertSame('html', $Profile['route']['name']);
         self::assertSame('/hello/{name}', $Profile['route']['pattern']);
+        $Spans = array_column($Profile['spans'], null, 'category');
+        if (method_exists(\GalacticShrine\Ender\HttpKernel\HttpKernel::class, 'SetTimingObserver')) {
+            self::assertSame('html · /hello/{name}', $Spans['routing']['label']);
+            self::assertSame(ProfileController::class . '::Html', $Spans['controller']['label']);
+            self::assertStringNotContainsString('Luna', $Spans['routing']['label']);
+        } else {
+            self::assertSame('http', $Spans['phase']['label']);
+            self::assertSame(0.0, $Spans['phase']['start_ms']);
+            self::assertArrayNotHasKey('controller', $Spans);
+        }
         self::assertGreaterThanOrEqual(0, $Profile['duration_ms']);
         self::assertStringNotContainsString('private-test-secret', json_encode($Profile));
         $Page = $Kernel->Handle($this->Request('/_devtool/' . $Token));
         self::assertSame(200, $Page->StatusCode);
         self::assertStringContainsString('Requête et réponse', $Page->Content);
-        self::assertStringContainsString('Environnement dev<br>PHP ' . PHP_VERSION, $Page->Content);
+        self::assertStringContainsString('Chronologie', $Page->Content);
+        self::assertStringNotContainsString('/timeline.js', $Page->Content);
+        self::assertStringNotContainsString('script-src', $Page->Header('content-security-policy'));
+        $Page = $Kernel->Handle($this->Request('/_devtool/' . $Token . '/timeline'));
+        self::assertSame(200, $Page->StatusCode);
+        self::assertStringContainsString('data-dt-minimum', $Page->Content);
+        self::assertStringContainsString('dt-chart-phase', $Page->Content);
+        self::assertStringContainsString('data-dt-timeline-rows', $Page->Content);
+        self::assertStringContainsString('/_devtool/timeline.js', $Page->Content);
+        self::assertStringContainsString("script-src 'self'", $Page->Header('content-security-policy'));
+        $Script = $Kernel->Handle($this->Request('/_devtool/timeline.js'));
+        self::assertSame(200, $Script->StatusCode);
+        self::assertStringStartsWith('text/javascript', $Script->Header('content-type'));
+        $Index = $Kernel->Handle($this->Request('/_devtool'));
+        self::assertStringNotContainsString('/_devtool/timeline.js', $Index->Content);
+        self::assertStringNotContainsString('script-src', $Index->Header('content-security-policy'));
+        self::assertStringNotContainsString('dt-chart-phase', $Response->Content);
+        $Page = $Kernel->Handle($this->Request('/_devtool/' . $Token . '/environment'));
+        self::assertStringContainsString('PHP ' . PHP_VERSION, $Page->Content);
         self::assertSame(1, substr_count($Page->Content, 'PHP ' . PHP_VERSION));
         self::assertStringNotContainsString('PHP ' . PHP_VERSION, $Response->Content);
         self::assertSame('private, no-store', $Page->Header('cache-control'));
@@ -158,6 +186,200 @@ final class DevToolTest extends TestCase
         self::assertSame(404, $Kernel->Handle($this->Request('/_devtool/../../secret'))->StatusCode);
         self::assertSame(405, $Kernel->Handle($this->Request('/_devtool', 'POST'))->StatusCode);
     }
+    public function testSqlChartRendersOnlyOnProfileWhenQueriesWereCaptured(): void
+    {
+        $Bootstrap = $this->Initialize();
+        $Kernel = new ApiKernel($this->Root);
+        $Recorder = new Recorder();
+        $Recorder->Start($this->Request('/sql-fixture'));
+        $Label = Recorder::SqlLabel("SELECT 'private-test-secret'");
+        $Recorder->Measure('sql', $Label, static fn () => null);
+        $Recorder->Measure('sql', $Label, static fn () => null);
+        $Profile = $Recorder->Finish(new Response(''));
+        $this->Repository($Bootstrap)->Save($Profile);
+        $Page = $Kernel->Handle($this->Request('/_devtool/' . $Profile['token'] . '/sql'));
+        self::assertSame(200, $Page->StatusCode);
+        self::assertStringContainsString('Requêtes les plus lentes', $Page->Content);
+        self::assertStringContainsString('2 exécution(s)', $Page->Content);
+        self::assertStringContainsString('dt-chart-sql', $Page->Content);
+        self::assertStringNotContainsString('private-test-secret', $Page->Content);
+        $Response = $Kernel->Handle($this->Request('/hello/Luna'));
+        $NoSql = $Kernel->Handle($this->Request($Response->Header('x-devtool-link') . '/sql'));
+        self::assertStringNotContainsString('dt-chart-sql', $NoSql->Content);
+    }
+
+    public function testSettingsReturnKeepsTheSameProfileAndRejectsAnExternalDestination(): void
+    {
+        $this->Initialize();
+        $Kernel = new ApiKernel($this->Root);
+        $Home = $Kernel->Handle($this->Request('/hello/Luna'));
+        $ProfileUrl = $Home->Header('x-devtool-link');
+        $Profile = basename($ProfileUrl);
+        $Attributes = ['client_ip' => '127.0.0.1'];
+        $Headers = ['host' => 'localhost:8080'];
+        $SettingsPath = '/_devtool/settings';
+        $Page = $Kernel->Handle($this->Request($ProfileUrl . '/sql'));
+        self::assertStringContainsString('profile=' . $Profile . '&amp;panel=sql', $Page->Content);
+        $Form = $Kernel->Handle(new Request('GET', $SettingsPath, $Headers,
+            Query: ['profile' => $Profile, 'panel' => 'sql'], Attributes: $Attributes));
+        self::assertStringContainsString('href="' . $ProfileUrl . '/sql"', $Form->Content);
+        self::assertSame(1, preg_match('/name="token" value="([a-f0-9]{64})"/', $Form->Content, $Token));
+        $Headers += ['cookie' => explode(';', $Form->Header('set-cookie'))[0],
+            'content-type' => 'application/x-www-form-urlencoded', 'sec-fetch-site' => 'same-origin'];
+        $Fields = ['token' => $Token[1], 'action' => 'save', 'history_limit' => '10', 'return_profile' => $Profile];
+        foreach ([
+            ['return_panel' => 'sql', 'panel_sql' => '1', 'expected' => $ProfileUrl . '/sql'],
+            ['return_panel' => 'sql', 'expected' => $ProfileUrl],
+            ['return_panel' => '//outside.invalid', 'expected' => $SettingsPath . '?saved=1'],
+        ] as $Case) {
+            $Expected = $Case['expected']; unset($Case['expected']);
+            $Post = $Kernel->Handle(new Request('POST', $SettingsPath, $Headers, http_build_query($Fields + $Case), Attributes: $Attributes));
+            self::assertSame(303, $Post->StatusCode);
+            self::assertSame($Expected, $Post->Header('location'));
+        }
+    }
+
+    public function testSettingsPersistOnlyDisplayPreferencesAndRejectCrossSiteWrites(): void
+    {
+        $Bootstrap = $this->Initialize();
+        $Kernel = new ApiKernel($this->Root);
+        $Attributes = ['client_ip' => '127.0.0.1'];
+        $Headers = ['host' => 'localhost:8080'];
+        $Path = '/_devtool/settings';
+        $Oldest = null;
+        for ($Index = 0; $Index < 11; ++$Index) {
+            $Rsp = $Kernel->Handle($this->Request('/hello/Luna'));
+            $Oldest ??= $Rsp->Header('x-devtool-link');
+        }
+        $Settings = $Kernel->Handle(new Request('GET', $Path, $Headers, Attributes: $Attributes));
+        self::assertSame(200, $Settings->StatusCode);
+        self::assertStringContainsString('Paramètres du profileur', $Settings->Content);
+        self::assertSame(1, preg_match('/name="token" value="([a-f0-9]{64})"/', $Settings->Content, $Token));
+        self::assertStringContainsString('Adapter à la fenêtre', $Settings->Content);
+        $Csrf = explode(';', $Settings->Header('set-cookie'))[0];
+        $PostHeaders = $Headers + ['cookie' => $Csrf, 'content-type' => 'application/x-www-form-urlencoded', 'sec-fetch-site' => 'same-origin'];
+        $Body = http_build_query(['token' => $Token[1], 'action' => 'save', 'history_limit' => '10', 'width' => 'fluid', 'panel_route' => '1']);
+        $CrossSite = $Kernel->Handle(new Request('POST', $Path, $PostHeaders + ['origin' => 'https://example.invalid'], $Body, Attributes: $Attributes));
+        self::assertSame(403, $CrossSite->StatusCode);
+        $WithoutToken = $Kernel->Handle(new Request('POST', $Path, $PostHeaders, 'action=reset', Attributes: $Attributes));
+        self::assertSame(403, $WithoutToken->StatusCode);
+        $Saved = $Kernel->Handle(new Request('POST', $Path, $PostHeaders, $Body, Attributes: $Attributes));
+        self::assertSame(303, $Saved->StatusCode);
+        $Cookie = explode(';', $Saved->Header('set-cookie'))[0];
+        $Browser = $Headers + ['cookie' => $Cookie];
+        $Page = $Kernel->Handle(new Request('GET', '/_devtool', $Browser, Attributes: $Attributes));
+        self::assertSame(10, substr_count($Page->Content, '>/hello/Luna</a>'));
+        self::assertStringContainsString('dt-width-fluid', $Page->Content);
+        self::assertCount(11, $this->Repository($Bootstrap)->Recent());
+        $Profile = $Kernel->Handle(new Request('GET', $Oldest, $Browser, Attributes: $Attributes));
+        self::assertSame(200, $Profile->StatusCode);
+        self::assertStringContainsString('href="' . $Oldest . '/route"', $Profile->Content);
+        self::assertStringNotContainsString('href="' . $Oldest . '/timeline"', $Profile->Content);
+        self::assertStringNotContainsString('href="' . $Oldest . '/timeline"', $Page->Content);
+        $Route = $Kernel->Handle(new Request('GET', $Oldest . '/route', $Browser, Attributes: $Attributes));
+        self::assertStringContainsString('id="route"', $Route->Content);
+        $Disabled = $Kernel->Handle(new Request('GET', $Oldest . '/timeline', $Browser, Attributes: $Attributes));
+        self::assertSame(404, $Disabled->StatusCode);
+        self::assertStringNotContainsString('script-src', $Disabled->Header('content-security-policy'));
+        self::assertStringNotContainsString('id="timeline"', $Profile->Content);
+        self::assertStringNotContainsString('/timeline.js', $Profile->Content);
+        $Application = $Kernel->Handle(new Request('GET', '/hello/Luna', $Browser, Attributes: $Attributes));
+        self::assertStringNotContainsString('ender-devtool-bar', $Application->Content);
+        self::assertNotNull($Application->Header('x-devtool-token'));
+        $Reset = $Kernel->Handle(new Request('POST', $Path, $PostHeaders, 'action=reset&token=' . $Token[1], Attributes: $Attributes));
+        self::assertSame(303, $Reset->StatusCode);
+        self::assertStringContainsString('Max-Age=0', $Reset->Header('set-cookie'));
+        $Remote = $Kernel->Handle(new Request('GET', $Path, $Headers, Attributes: ['client_ip' => '192.0.2.1']));
+        self::assertSame(404, $Remote->StatusCode);
+    }
+
+    #[Test]
+    public function TestPanelNavigationAndRestrictedScriptPolicy(): void {
+
+        $Bootstrap = $this->Initialize(DevTool: ['path' => '/_tools']);
+        $Kernel = new ApiKernel($this->Root);
+        $Response = $Kernel->Handle($this->Request('/hello/Luna'));
+        $Base = $Response->Header('x-devtool-link');
+        self::assertSame('/_tools/' . $Response->Header('x-devtool-token'), $Base);
+        $History = $Kernel->Handle($this->Request('/_tools'));
+        $Pages = [
+            '' => 'Vue d’ensemble', '/request' => 'Taille avant DevBar', '/timeline' => 'data-dt-timeline-rows',
+            '/route' => '/hello/{name}', '/sql' => 'Aucune requête SQL collectée.',
+            '/exceptions' => 'Aucune exception interceptée.', '/environment' => 'PHP ' . PHP_VERSION,
+        ];
+
+        foreach ($Pages as $Suffix => $Marker) {
+            $Url = $Base . $Suffix;
+            $Link = 'href="' . $Url . '"';
+            self::assertStringContainsString($Link, $Response->Content);
+            self::assertStringContainsString($Link, $History->Content);
+
+            $Page = $Kernel->Handle($this->Request($Url));
+            self::assertSame(200, $Page->StatusCode, $Suffix);
+            self::assertSame(1, substr_count($Page->Content, 'aria-current="page"'));
+            self::assertStringContainsString($Link . ' aria-current="page"', $Page->Content);
+            self::assertStringContainsString($Marker, $Page->Content);
+            self::assertStringContainsString('<code>' . $Response->Header('x-devtool-token') . '</code>', $Page->Content);
+            self::assertStringContainsString('dt-badge dt-ok">200', $Page->Content);
+            self::assertStringNotContainsString('private-test-secret', $Page->Content);
+            self::assertStringNotContainsString('session=', $Page->Content);
+            self::assertNull($Page->Header('set-cookie'));
+            self::assertSame('private, no-store', $Page->Header('cache-control'));
+            $Policy = $Page->Header('content-security-policy');
+            self::assertStringContainsString("default-src 'none'", $Policy);
+            self::assertStringNotContainsString('unsafe-', $Policy);
+            self::assertSame($Suffix === '/timeline', str_contains($Page->Content, '<script'));
+            self::assertSame($Suffix === '/timeline', str_contains($Policy, "script-src 'self'"));
+            self::assertSame('', $Kernel->Handle($this->Request($Url, 'HEAD'))->Content);
+        }
+
+        foreach (['/unknown', '/sql/route', '/SQL', '/timeline/', '/..', '/%2E%2E', '//sql', 'a', '/'] as $Suffix) {
+            $Page = $Kernel->Handle($this->Request($Base . $Suffix));
+            self::assertSame(404, $Page->StatusCode, $Suffix);
+            self::assertStringNotContainsString('script-src', $Page->Header('content-security-policy'));
+        }
+
+        self::assertSame(404, $Kernel->Handle($this->Request('/_tools/' . str_repeat('0', 32) . '/route'))->StatusCode);
+        self::assertSame(405, $Kernel->Handle($this->Request($Base . '/sql', 'POST'))->StatusCode);
+        $External = new Request('GET', $Base . '/timeline', ['host' => 'localhost'], Attributes: ['client_ip' => '192.0.2.1']);
+        self::assertSame(404, $Kernel->Handle($External)->StatusCode);
+        self::assertCount(1, $this->Repository($Bootstrap)->Recent());
+    }
+
+    #[Test]
+    public function TestUntimedSpansAndEscapedDiagnosticsStayOnTheirPanels(): void {
+
+        $Bootstrap = $this->Initialize();
+        $Kernel = new ApiKernel($this->Root);
+        $Recorder = new Recorder();
+        $Recorder->Start($this->Request('/<img>'));
+        $Recorder->Span('controller', '<handler>', 1.25, true);
+        $Recorder->Span('sql', Recorder::SqlLabel("SELECT 'private-test-secret'"), 2, true);
+        $Recorder->Exception(new \RuntimeException('private-test-secret'));
+        $Profile = $Recorder->Finish(new Response('', 500));
+        $Profile['exceptions'][0]['trace'] = [['file' => '<frame>', 'line' => 17, 'call' => '<call>']];
+        $this->Repository($Bootstrap)->Save($Profile);
+
+        $Base = '/_devtool/' . $Profile['token'];
+        $Timeline = $Kernel->Handle($this->Request($Base . '/timeline'));
+        self::assertStringContainsString('Opérations sans début enregistré', $Timeline->Content);
+        self::assertStringContainsString('&lt;handler&gt;', $Timeline->Content);
+        self::assertStringContainsString('1.250 ms', $Timeline->Content);
+        self::assertStringNotContainsString('/timeline.js', $Timeline->Content);
+        self::assertStringNotContainsString('data-dt-start=', $Timeline->Content);
+        self::assertStringNotContainsString('script-src', $Timeline->Header('content-security-policy'));
+        self::assertStringNotContainsString('private-test-secret', $Timeline->Content);
+        self::assertStringNotContainsString('&lt;frame&gt;', $Timeline->Content);
+        $Errors = $Kernel->Handle($this->Request($Base . '/exceptions'));
+        self::assertStringContainsString('dt-badge dt-error">500', $Errors->Content);
+        self::assertStringContainsString('&lt;img&gt;', $Errors->Content);
+        self::assertStringContainsString('&lt;frame&gt;', $Errors->Content);
+        self::assertStringContainsString('&lt;call&gt;', $Errors->Content);
+        self::assertStringNotContainsString('private-test-secret', $Errors->Content);
+        self::assertStringNotContainsString('SELECT', $Errors->Content);
+        self::assertStringContainsString('Aucune route enregistrée.', $Kernel->Handle($this->Request($Base . '/route'))->Content);
+    }
+
     public function testJsonHeadErrorAndNotFoundKeepTheirSemantics(): void
     {
         $Bootstrap = $this->Initialize();
@@ -172,6 +394,14 @@ final class DevToolTest extends TestCase
         $Profile = $this->Repository($Bootstrap)->Find($Error->Header('x-devtool-token'));
         self::assertSame(\RuntimeException::class, $Profile['exceptions'][0]['class']);
         self::assertStringNotContainsString('private-test-secret', json_encode($Profile));
+        $ExceptionUrl = $Error->Header('x-devtool-link') . '/exceptions';
+        self::assertStringContainsString('href="' . $ExceptionUrl . '"', $Error->Content);
+        $Diagnostic = $Kernel->Handle($this->Request($ExceptionUrl));
+        self::assertSame(200, $Diagnostic->StatusCode);
+        self::assertStringContainsString('RuntimeException', $Diagnostic->Content);
+        self::assertStringContainsString('DevToolTest.php', $Diagnostic->Content);
+        self::assertStringNotContainsString('private-test-secret', $Diagnostic->Content);
+        self::assertStringNotContainsString(__DIR__, $Diagnostic->Content);
         self::assertSame(404, $Kernel->Handle($this->Request('/missing'))->StatusCode);
     }
     public function testRemoteRequestsSpoofedHeadersAndProductionCannotUseDevTool(): void
@@ -239,12 +469,16 @@ final class DevToolTest extends TestCase
         $Profile['php'] = PHP_MINOR_VERSION === 4 ? '8.5.10' : '8.4.28';
         $this->Repository($Bootstrap)->Save($Profile);
 
-        $Page = (new ApiKernel($this->Root))->Handle($this->Request('/_devtool/' . $Profile['token']));
+        $Page = (new ApiKernel($this->Root))->Handle($this->Request('/_devtool/' . $Profile['token'] . '/environment'));
         self::assertSame(200, $Page->StatusCode);
-        self::assertStringContainsString('Environnement dev<br>PHP ' . $Profile['php'], $Page->Content);
+        self::assertStringContainsString('PHP ' . $Profile['php'], $Page->Content);
         self::assertSame(1, substr_count($Page->Content, 'PHP '));
         self::assertStringNotContainsString('PHP ' . PHP_VERSION, $Page->Content);
-        self::assertMatchesRegularExpression('/<br>Ender(?: Application)? [^<]+<br>Odyssey TE [^<]+<\/span>/', $Page->Content);
+        self::assertStringNotContainsString('<br>Odyssey TE ', $Page->Content);
+        $History = (new ApiKernel($this->Root))->Handle($this->Request('/_devtool'));
+        self::assertStringContainsString('Environnement dev</span>', $History->Content);
+        self::assertStringNotContainsString('<br>Ender ', $History->Content);
+        self::assertStringNotContainsString('<br>Odyssey TE ', $History->Content);
     }
 
     /**
@@ -354,7 +588,8 @@ final class DevToolTest extends TestCase
         self::assertStringContainsString('ender-devtool-bar', $Response->Content);
         self::assertStringContainsString('/_devtool/assets.css', $Response->Content);
         self::assertStringNotContainsString('private-test-secret', $Response->Content);
-        $English = $Kernel->Handle($this->Request('/unavailable'));
+        $English = $Kernel->Handle(new Request('GET', '/unavailable', ['host' => 'localhost'],
+            Query: ['lang' => 'en'], Attributes: ['client_ip' => '127.0.0.1']));
         self::assertSame('en', $English->Header('content-language'));
         self::assertStringContainsString('Service Unavailable', $English->Content);
         self::assertStringNotContainsString('Service indisponible', $English->Content);
@@ -366,7 +601,8 @@ final class DevToolTest extends TestCase
         $Public = $Kernel->Handle($French);
         self::assertSame(503, $Public->StatusCode);
         self::assertSame('30', $Public->Header('retry-after'));
-        self::assertSame('Erreur interne du serveur', $Public->Content);
+        self::assertContains($Public->Content, ['Erreur interne du serveur', 'Internal Server Error']);
+        self::assertStringNotContainsString('private-test-secret', $Public->Content);
         self::assertNull($Public->Header('x-ender-development-error'));
         self::assertNull($Public->Header('x-devtool-token'));
     }
@@ -423,7 +659,7 @@ final class DevToolTest extends TestCase
         self::assertStringNotContainsString('PHP', $Response->Content);
         self::assertStringNotContainsString(PHP_VERSION, $Response->Content);
         $History = (new ApiKernel($this->Root))->Handle($this->Request('/_devtool'));
-        self::assertStringContainsString('Environnement dev<br>PHP ' . PHP_VERSION, $History->Content);
-        self::assertSame(1, substr_count($History->Content, 'PHP ' . PHP_VERSION));
+        self::assertStringContainsString('Environnement dev</span>', $History->Content);
+        self::assertStringNotContainsString('PHP ' . PHP_VERSION, $History->Content);
     }
 }

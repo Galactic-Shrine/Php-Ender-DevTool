@@ -1,9 +1,9 @@
 {% if rows %}
-<div class="dt-table"><table>
-<thead><tr><th>Opération</th><th>Durée</th><th>Résultat</th></tr></thead>
+<div class="dt-table" tabindex="0" role="region" aria-label="{{ labels.captured_operations }}"><table>
+<thead><tr><th>{{ labels.operation }}</th><th>{{ labels.duration }}</th><th>{{ labels.result }}</th></tr></thead>
 <tbody>
 {% for span in rows %}
-<tr><td><code>{{ span.label }}</code></td><td>{{ span.duration_display }} ms</td><td>{% if span.success %}OK{% else %}Erreur{% endif %}</td></tr>
+<tr><td><code>{{ span.label }}</code>{% if span.source %}<br/><small>{{ span.source }}</small>{% endif %}</td><td>{{ span.duration_display }} ms</td><td>{% if span.success %}OK{% else %}{{ labels.error }}{% endif %}</td></tr>
 {% endfor %}
 </tbody></table></div>
 {% else %}<p>{{ empty }}</p>{% endif %}

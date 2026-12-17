@@ -1,0 +1,20 @@
+{% extends "layout.odyssey" %}
+{% block content %}
+<section id="request"><h2>{{ labels.incoming_request }}</h2>
+<dl>
+<dt>{{ labels.method }}</dt><dd>{{ profile.method }}</dd>
+<dt>{{ labels.path }}</dt><dd><code>{{ profile.path }}</code></dd>
+<dt>{{ labels.body_type }}</dt><dd>{{ profile.request.content_type_display }}</dd>
+<dt>{{ labels.received_size }}</dt><dd>{{ profile.request.body_bytes }} {{ labels.bytes }}</dd>
+<dt>{{ labels.url_parameters }}</dt><dd>{{ profile.request.query_keys_display }}</dd>
+</dl>
+</section>
+<section><h2>{{ labels.http_response }}</h2>
+<dl>
+<dt>{{ labels.status }}</dt><dd><span class="dt-badge {{ profile.status_class }}">{{ profile.status }}</span></dd>
+<dt>{{ labels.size_before_toolbar }}</dt><dd>{{ profile.response_bytes }} {{ labels.bytes }}</dd>
+<dt>{{ labels.measured_duration }}</dt><dd>{{ profile.duration_display }} ms</dd>
+</dl>
+</section>
+<p class="dt-muted">{{ labels.request_privacy }}</p>
+{% endblock %}
